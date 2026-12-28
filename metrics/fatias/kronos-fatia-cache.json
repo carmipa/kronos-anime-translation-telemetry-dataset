@@ -1,0 +1,2128 @@
+{
+  "fatia" : "cache",
+  "schemaVersion" : "2.0",
+  "operacoes" : [ {
+    "tipo" : "Correção Google (cache)",
+    "contextoId" : null,
+    "tempoTotalMs" : 3,
+    "arquivosProcessados" : 0,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T19:07:31.410277200Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Limpeza de Cache",
+    "contextoId" : null,
+    "tempoTotalMs" : 3,
+    "arquivosProcessados" : 0,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T19:10:33.397173600Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Correção Google (cache)",
+    "contextoId" : null,
+    "tempoTotalMs" : 2,
+    "arquivosProcessados" : 0,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T19:10:33.416935600Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Limpeza de Cache",
+    "contextoId" : null,
+    "tempoTotalMs" : 4,
+    "arquivosProcessados" : 0,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T19:21:29.198169800Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Correção Google (cache)",
+    "contextoId" : null,
+    "tempoTotalMs" : 2,
+    "arquivosProcessados" : 0,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T19:21:29.220579900Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Limpeza de Cache",
+    "contextoId" : null,
+    "tempoTotalMs" : 4,
+    "arquivosProcessados" : 0,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T19:27:27.925270600Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Correção Google (cache)",
+    "contextoId" : null,
+    "tempoTotalMs" : 3,
+    "arquivosProcessados" : 0,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T19:27:27.947558500Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Limpeza de Cache",
+    "contextoId" : null,
+    "tempoTotalMs" : 3,
+    "arquivosProcessados" : 0,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T19:40:01.794400Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Correção Google (cache)",
+    "contextoId" : null,
+    "tempoTotalMs" : 3,
+    "arquivosProcessados" : 0,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T19:40:01.816644700Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Limpeza de Cache",
+    "contextoId" : null,
+    "tempoTotalMs" : 3,
+    "arquivosProcessados" : 0,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T19:49:11.507437200Z",
+    "medidas" : {
+      "status" : "NENHUM_CACHE_ENCONTRADO",
+      "falhas" : 0
+    }
+  }, {
+    "tipo" : "Correção Google (cache)",
+    "contextoId" : null,
+    "tempoTotalMs" : 2,
+    "arquivosProcessados" : 0,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T19:49:11.549673500Z",
+    "medidas" : {
+      "status" : "NENHUM_CACHE_ENCONTRADO",
+      "falhas" : 0
+    }
+  }, {
+    "tipo" : "Limpeza de Cache",
+    "contextoId" : null,
+    "tempoTotalMs" : 3,
+    "arquivosProcessados" : 0,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T19:52:01.931540100Z",
+    "medidas" : {
+      "status" : "NENHUM_CACHE_ENCONTRADO",
+      "falhas" : 0
+    }
+  }, {
+    "tipo" : "Correção Google (cache)",
+    "contextoId" : null,
+    "tempoTotalMs" : 2,
+    "arquivosProcessados" : 0,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T19:52:01.953409100Z",
+    "medidas" : {
+      "status" : "NENHUM_CACHE_ENCONTRADO",
+      "falhas" : 0
+    }
+  }, {
+    "tipo" : "Limpeza de Cache",
+    "contextoId" : null,
+    "tempoTotalMs" : 3,
+    "arquivosProcessados" : 0,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T19:55:30.290314Z",
+    "medidas" : {
+      "status" : "NENHUM_CACHE_ENCONTRADO",
+      "falhas" : 0
+    }
+  }, {
+    "tipo" : "Correção Google (cache)",
+    "contextoId" : null,
+    "tempoTotalMs" : 2,
+    "arquivosProcessados" : 0,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T19:55:30.305852200Z",
+    "medidas" : {
+      "status" : "NENHUM_CACHE_ENCONTRADO",
+      "falhas" : 0
+    }
+  }, {
+    "tipo" : "Limpeza de Cache",
+    "contextoId" : null,
+    "tempoTotalMs" : 3,
+    "arquivosProcessados" : 0,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T19:57:05.879833200Z",
+    "medidas" : {
+      "status" : "NENHUM_CACHE_ENCONTRADO",
+      "falhas" : 0
+    }
+  }, {
+    "tipo" : "Correção Google (cache)",
+    "contextoId" : null,
+    "tempoTotalMs" : 1,
+    "arquivosProcessados" : 0,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T19:57:05.896670600Z",
+    "medidas" : {
+      "status" : "NENHUM_CACHE_ENCONTRADO",
+      "falhas" : 0
+    }
+  }, {
+    "tipo" : "Limpeza de Cache",
+    "contextoId" : null,
+    "tempoTotalMs" : 378,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 357,
+    "itensCorrigidos" : 357,
+    "registradoEm" : "2026-07-13T20:10:02.214983900Z",
+    "medidas" : {
+      "status" : "CONCLUIDO",
+      "falhas" : 0
+    }
+  }, {
+    "tipo" : "Limpeza de Cache",
+    "contextoId" : null,
+    "tempoTotalMs" : 229,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 357,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T20:21:46.914467100Z",
+    "medidas" : {
+      "status" : "CONCLUIDO",
+      "falhas" : 0
+    }
+  }, {
+    "tipo" : "Correção Google (cache)",
+    "contextoId" : null,
+    "tempoTotalMs" : 2168,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 4,
+    "itensCorrigidos" : 4,
+    "registradoEm" : "2026-07-13T20:21:49.091554100Z",
+    "medidas" : {
+      "status" : "CANCELADO",
+      "falhas" : 0
+    }
+  }, {
+    "tipo" : "Limpeza de Cache",
+    "contextoId" : null,
+    "tempoTotalMs" : 219,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 353,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T20:25:00.100216100Z",
+    "medidas" : {
+      "status" : "CONCLUIDO",
+      "falhas" : 0
+    }
+  }, {
+    "tipo" : "Limpeza de Cache",
+    "contextoId" : null,
+    "tempoTotalMs" : 245,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 350,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T20:28:09.893277400Z",
+    "medidas" : {
+      "status" : "CONCLUIDO",
+      "falhas" : 0
+    }
+  }, {
+    "tipo" : "Revisão Gramatical (cache LLM)",
+    "contextoId" : null,
+    "tempoTotalMs" : 3511,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 3,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T20:28:24.456298300Z",
+    "medidas" : {
+      "status" : "CONCLUIDO",
+      "falhas" : 0
+    }
+  }, {
+    "tipo" : "Correção Google (cache)",
+    "contextoId" : null,
+    "tempoTotalMs" : 199568,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 350,
+    "itensCorrigidos" : 348,
+    "registradoEm" : "2026-07-13T20:31:54.982348800Z",
+    "medidas" : {
+      "status" : "CONCLUIDO",
+      "falhas" : 0
+    }
+  }, {
+    "tipo" : "Limpeza de Cache",
+    "contextoId" : null,
+    "tempoTotalMs" : 116,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 2,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T20:32:16.222137Z",
+    "medidas" : {
+      "status" : "CANCELADO",
+      "falhas" : 0
+    }
+  }, {
+    "tipo" : "Limpeza de Cache",
+    "contextoId" : null,
+    "tempoTotalMs" : 122,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 2,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T20:52:02.370095200Z",
+    "medidas" : {
+      "status" : "CONCLUIDO_COM_PENDENCIAS",
+      "falhas" : 0
+    }
+  }, {
+    "tipo" : "Correção Google (cache)",
+    "contextoId" : null,
+    "tempoTotalMs" : 1488,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 2,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T20:52:03.874557600Z",
+    "medidas" : {
+      "status" : "CONCLUIDO_COM_PENDENCIAS",
+      "pendentes" : 2,
+      "falhas" : 0
+    }
+  }, {
+    "tipo" : "Limpeza de Cache",
+    "contextoId" : null,
+    "tempoTotalMs" : 137,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 2,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T20:53:14.814142900Z",
+    "medidas" : {
+      "status" : "CONCLUIDO",
+      "falhas" : 0
+    }
+  }, {
+    "tipo" : "Correção Google (cache)",
+    "contextoId" : null,
+    "tempoTotalMs" : 1559,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 2,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T20:53:16.391606500Z",
+    "medidas" : {
+      "status" : "CONCLUIDO_COM_PENDENCIAS",
+      "pendentes" : 2,
+      "falhas" : 0
+    }
+  }, {
+    "tipo" : "Limpeza de Cache",
+    "contextoId" : null,
+    "tempoTotalMs" : 137,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 2,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T20:58:47.383420800Z",
+    "medidas" : {
+      "status" : "CONCLUIDO",
+      "falhas" : 0
+    }
+  }, {
+    "tipo" : "Revisão Gramatical (cache LLM)",
+    "contextoId" : null,
+    "tempoTotalMs" : 6429,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 8,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T20:59:31.830268500Z",
+    "medidas" : {
+      "status" : "CONCLUIDO_COM_PENDENCIAS",
+      "falhas" : 0
+    }
+  }, {
+    "tipo" : "Limpeza de Cache",
+    "contextoId" : null,
+    "tempoTotalMs" : 114,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 2,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T20:59:42.435022200Z",
+    "medidas" : {
+      "status" : "CONCLUIDO",
+      "falhas" : 0
+    }
+  }, {
+    "tipo" : "Revisão Gramatical (cache LLM)",
+    "contextoId" : null,
+    "tempoTotalMs" : 4043,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 8,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T20:59:48.592221800Z",
+    "medidas" : {
+      "status" : "CONCLUIDO_COM_PENDENCIAS",
+      "falhas" : 0
+    }
+  }, {
+    "tipo" : "Correção Google (cache)",
+    "contextoId" : null,
+    "tempoTotalMs" : 1404,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 2,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T21:00:02.868099800Z",
+    "medidas" : {
+      "status" : "CONCLUIDO_COM_PENDENCIAS",
+      "pendentes" : 2,
+      "falhas" : 0
+    }
+  }, {
+    "tipo" : "Limpeza de Cache",
+    "contextoId" : null,
+    "tempoTotalMs" : 169,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 2,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T21:00:43.764301500Z",
+    "medidas" : {
+      "status" : "CONCLUIDO",
+      "falhas" : 0
+    }
+  }, {
+    "tipo" : "Revisão Gramatical (cache LLM)",
+    "contextoId" : null,
+    "tempoTotalMs" : 11009,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 8,
+    "itensCorrigidos" : 4,
+    "registradoEm" : "2026-07-13T21:01:00.381544100Z",
+    "medidas" : {
+      "status" : "CONCLUIDO_COM_PENDENCIAS",
+      "falhas" : 0
+    }
+  }, {
+    "tipo" : "Correção Google (cache)",
+    "contextoId" : null,
+    "tempoTotalMs" : 1377,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 2,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T21:01:10.849553800Z",
+    "medidas" : {
+      "status" : "CONCLUIDO_COM_PENDENCIAS",
+      "pendentes" : 2,
+      "falhas" : 0
+    }
+  }, {
+    "tipo" : "Limpeza de Cache",
+    "contextoId" : null,
+    "tempoTotalMs" : 120,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 2,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T21:06:35.072810200Z",
+    "medidas" : {
+      "status" : "CONCLUIDO",
+      "falhas" : 0
+    }
+  }, {
+    "tipo" : "Correção Google (cache)",
+    "contextoId" : null,
+    "tempoTotalMs" : 1478,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 2,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T21:06:36.565887300Z",
+    "medidas" : {
+      "status" : "CONCLUIDO_COM_PENDENCIAS",
+      "pendentes" : 2,
+      "falhas" : 0
+    }
+  }, {
+    "tipo" : "Limpeza de Cache",
+    "contextoId" : null,
+    "tempoTotalMs" : 130,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 2,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T21:08:37.676707200Z",
+    "medidas" : {
+      "status" : "CONCLUIDO",
+      "falhas" : 0
+    }
+  }, {
+    "tipo" : "Revisão Gramatical (cache LLM)",
+    "contextoId" : null,
+    "tempoTotalMs" : 3804,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 4,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T21:08:50.963646Z",
+    "medidas" : {
+      "status" : "CONCLUIDO_COM_PENDENCIAS",
+      "falhas" : 0
+    }
+  }, {
+    "tipo" : "Correção Google (cache)",
+    "contextoId" : null,
+    "tempoTotalMs" : 1319,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 2,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T21:09:03.636493Z",
+    "medidas" : {
+      "status" : "CONCLUIDO_COM_PENDENCIAS",
+      "pendentes" : 2,
+      "falhas" : 0
+    }
+  }, {
+    "tipo" : "Limpeza de Cache",
+    "contextoId" : null,
+    "tempoTotalMs" : 119,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 2,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T21:10:07.270549700Z",
+    "medidas" : {
+      "status" : "CONCLUIDO",
+      "falhas" : 0
+    }
+  }, {
+    "tipo" : "Revisão Gramatical (cache LLM)",
+    "contextoId" : null,
+    "tempoTotalMs" : 51404,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 4,
+    "itensCorrigidos" : 3,
+    "registradoEm" : "2026-07-13T21:11:00.270593400Z",
+    "medidas" : {
+      "status" : "CONCLUIDO_COM_PENDENCIAS",
+      "falhas" : 0
+    }
+  }, {
+    "tipo" : "Correção Google (cache)",
+    "contextoId" : null,
+    "tempoTotalMs" : 1342,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 2,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T21:11:05.972248600Z",
+    "medidas" : {
+      "status" : "CONCLUIDO_COM_PENDENCIAS",
+      "pendentes" : 2,
+      "falhas" : 0
+    }
+  }, {
+    "tipo" : "Limpeza de Cache",
+    "contextoId" : null,
+    "tempoTotalMs" : 114,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 2,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T21:15:14.863637100Z",
+    "medidas" : {
+      "status" : "CONCLUIDO",
+      "falhas" : 0
+    }
+  }, {
+    "tipo" : "Correção Google (cache)",
+    "contextoId" : null,
+    "tempoTotalMs" : 1445,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 2,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T21:15:16.321310300Z",
+    "medidas" : {
+      "status" : "CONCLUIDO_COM_PENDENCIAS",
+      "pendentes" : 2,
+      "falhas" : 0
+    }
+  }, {
+    "tipo" : "Limpeza de Cache",
+    "contextoId" : null,
+    "tempoTotalMs" : 123,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 2,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T21:17:03.670700800Z",
+    "medidas" : {
+      "status" : "CONCLUIDO",
+      "falhas" : 0
+    }
+  }, {
+    "tipo" : "Revisão Gramatical (cache LLM)",
+    "contextoId" : null,
+    "tempoTotalMs" : 375,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T21:17:07.119718600Z",
+    "medidas" : {
+      "status" : "CONCLUIDO",
+      "falhas" : 0
+    }
+  }, {
+    "tipo" : "Correção Google (cache)",
+    "contextoId" : null,
+    "tempoTotalMs" : 1356,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 2,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T21:17:13.605124200Z",
+    "medidas" : {
+      "status" : "CONCLUIDO_COM_PENDENCIAS",
+      "pendentes" : 2,
+      "falhas" : 0
+    }
+  }, {
+    "tipo" : "Limpeza de Cache",
+    "contextoId" : null,
+    "tempoTotalMs" : 113,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 2,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T21:30:17.070580Z",
+    "medidas" : {
+      "status" : "CONCLUIDO",
+      "falhas" : 0
+    }
+  }, {
+    "tipo" : "Limpeza de Cache",
+    "contextoId" : null,
+    "tempoTotalMs" : 111,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 2,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T21:31:19.385612Z",
+    "medidas" : {
+      "status" : "CONCLUIDO",
+      "falhas" : 0
+    }
+  }, {
+    "tipo" : "Correção Google (cache)",
+    "contextoId" : null,
+    "tempoTotalMs" : 1406,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 2,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T21:31:20.805683900Z",
+    "medidas" : {
+      "status" : "CONCLUIDO_COM_PENDENCIAS",
+      "pendentes" : 2,
+      "falhas" : 0
+    }
+  }, {
+    "tipo" : "Limpeza de Cache",
+    "contextoId" : null,
+    "tempoTotalMs" : 99,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 2,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T21:34:51.213438900Z",
+    "medidas" : {
+      "status" : "CONCLUIDO",
+      "falhas" : 0
+    }
+  }, {
+    "tipo" : "Correção Google (cache)",
+    "contextoId" : null,
+    "tempoTotalMs" : 1424,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 2,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T21:34:52.651630100Z",
+    "medidas" : {
+      "status" : "CONCLUIDO_COM_PENDENCIAS",
+      "pendentes" : 2,
+      "falhas" : 0
+    }
+  }, {
+    "tipo" : "Limpeza de Cache",
+    "contextoId" : null,
+    "tempoTotalMs" : 120,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 2,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T21:48:18.778145300Z",
+    "medidas" : {
+      "status" : "CONCLUIDO",
+      "falhas" : 0
+    }
+  }, {
+    "tipo" : "Correção Google (cache)",
+    "contextoId" : null,
+    "tempoTotalMs" : 1466,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 2,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T21:48:20.259486800Z",
+    "medidas" : {
+      "status" : "CONCLUIDO_COM_PENDENCIAS",
+      "pendentes" : 2,
+      "falhas" : 0
+    }
+  }, {
+    "tipo" : "Limpeza de Cache",
+    "contextoId" : null,
+    "tempoTotalMs" : 125,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 2,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T21:59:19.405973900Z",
+    "medidas" : {
+      "status" : "CONCLUIDO",
+      "falhas" : 0
+    }
+  }, {
+    "tipo" : "Correção Google (cache)",
+    "contextoId" : null,
+    "tempoTotalMs" : 1760,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 2,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T21:59:21.182172800Z",
+    "medidas" : {
+      "status" : "CONCLUIDO_COM_PENDENCIAS",
+      "pendentes" : 2,
+      "falhas" : 0
+    }
+  }, {
+    "tipo" : "Limpeza de Cache",
+    "contextoId" : null,
+    "tempoTotalMs" : 106,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 2,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T22:02:03.104231Z",
+    "medidas" : {
+      "status" : "CONCLUIDO",
+      "falhas" : 0
+    }
+  }, {
+    "tipo" : "Correção Google (cache)",
+    "contextoId" : null,
+    "tempoTotalMs" : 1389,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 2,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T22:02:04.506281800Z",
+    "medidas" : {
+      "status" : "CONCLUIDO_COM_PENDENCIAS",
+      "pendentes" : 2,
+      "falhas" : 0
+    }
+  }, {
+    "tipo" : "Limpeza de Cache",
+    "contextoId" : null,
+    "tempoTotalMs" : 108,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 2,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T22:02:58.367812800Z",
+    "medidas" : {
+      "status" : "CONCLUIDO",
+      "falhas" : 0
+    }
+  }, {
+    "tipo" : "Correção Google (cache)",
+    "contextoId" : null,
+    "tempoTotalMs" : 1369,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 2,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T22:02:59.752485800Z",
+    "medidas" : {
+      "status" : "CONCLUIDO_COM_PENDENCIAS",
+      "pendentes" : 2,
+      "falhas" : 0
+    }
+  }, {
+    "tipo" : "Limpeza de Cache",
+    "contextoId" : null,
+    "tempoTotalMs" : 107,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 2,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T22:10:23.723160300Z",
+    "medidas" : {
+      "status" : "CONCLUIDO",
+      "falhas" : 0
+    }
+  }, {
+    "tipo" : "Correção Google (cache)",
+    "contextoId" : null,
+    "tempoTotalMs" : 1480,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 2,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T22:10:25.216752100Z",
+    "medidas" : {
+      "status" : "CONCLUIDO_COM_PENDENCIAS",
+      "pendentes" : 2,
+      "falhas" : 0
+    }
+  }, {
+    "tipo" : "Limpeza de Cache",
+    "contextoId" : null,
+    "tempoTotalMs" : 122,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 2,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T22:11:01.367216300Z",
+    "medidas" : {
+      "status" : "CONCLUIDO",
+      "falhas" : 0
+    }
+  }, {
+    "tipo" : "Correção Google (cache)",
+    "contextoId" : null,
+    "tempoTotalMs" : 1496,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 2,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T22:11:02.878526300Z",
+    "medidas" : {
+      "status" : "CONCLUIDO_COM_PENDENCIAS",
+      "pendentes" : 2,
+      "falhas" : 0
+    }
+  }, {
+    "tipo" : "Limpeza de Cache",
+    "contextoId" : null,
+    "tempoTotalMs" : 109,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 2,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T22:18:24.962504800Z",
+    "medidas" : {
+      "status" : "CONCLUIDO",
+      "falhas" : 0
+    }
+  }, {
+    "tipo" : "Correção Google (cache)",
+    "contextoId" : null,
+    "tempoTotalMs" : 1436,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 2,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T22:18:26.413925200Z",
+    "medidas" : {
+      "status" : "CONCLUIDO_COM_PENDENCIAS",
+      "pendentes" : 2,
+      "falhas" : 0
+    }
+  }, {
+    "tipo" : "Limpeza de Cache",
+    "contextoId" : null,
+    "tempoTotalMs" : 112,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 2,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T22:35:04.412140400Z",
+    "medidas" : {
+      "status" : "CONCLUIDO",
+      "falhas" : 0
+    }
+  }, {
+    "tipo" : "Correção Google (cache)",
+    "contextoId" : null,
+    "tempoTotalMs" : 1485,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 2,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T22:35:05.915988900Z",
+    "medidas" : {
+      "status" : "CONCLUIDO_COM_PENDENCIAS",
+      "pendentes" : 2,
+      "falhas" : 0
+    }
+  }, {
+    "tipo" : "Limpeza de Cache",
+    "contextoId" : null,
+    "tempoTotalMs" : 146,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 7,
+    "itensCorrigidos" : 5,
+    "registradoEm" : "2026-07-13T22:47:26.984986300Z",
+    "medidas" : {
+      "status" : "CONCLUIDO",
+      "falhas" : 0
+    }
+  }, {
+    "tipo" : "Correção Google (cache)",
+    "contextoId" : null,
+    "tempoTotalMs" : 2529,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 2,
+    "itensCorrigidos" : 1,
+    "registradoEm" : "2026-07-13T22:47:29.528518700Z",
+    "medidas" : {
+      "status" : "CANCELADO",
+      "pendentes" : 1,
+      "falhas" : 0
+    }
+  }, {
+    "tipo" : "Limpeza de Cache",
+    "contextoId" : null,
+    "tempoTotalMs" : 118,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 6,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T23:07:52.122131600Z",
+    "medidas" : {
+      "status" : "CONCLUIDO",
+      "falhas" : 0
+    }
+  }, {
+    "tipo" : "Correção Google (cache)",
+    "contextoId" : null,
+    "tempoTotalMs" : 2663,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 5,
+    "itensCorrigidos" : 3,
+    "registradoEm" : "2026-07-13T23:07:54.798258800Z",
+    "medidas" : {
+      "status" : "CANCELADO",
+      "pendentes" : 2,
+      "falhas" : 0
+    }
+  }, {
+    "tipo" : "Limpeza de Cache",
+    "contextoId" : null,
+    "tempoTotalMs" : 160,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 3,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T23:31:42.288431800Z",
+    "medidas" : {
+      "status" : "CONCLUIDO",
+      "falhas" : 0
+    }
+  }, {
+    "tipo" : "Correção Google (cache)",
+    "contextoId" : null,
+    "tempoTotalMs" : 2398,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 3,
+    "itensCorrigidos" : 1,
+    "registradoEm" : "2026-07-13T23:31:44.711127900Z",
+    "medidas" : {
+      "status" : "CONCLUIDO_COM_PENDENCIAS",
+      "pendentes" : 2,
+      "falhas" : 0
+    }
+  }, {
+    "tipo" : "Limpeza de Cache",
+    "contextoId" : null,
+    "tempoTotalMs" : 130,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 2,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T23:31:56.436170900Z",
+    "medidas" : {
+      "status" : "CONCLUIDO",
+      "falhas" : 0
+    }
+  }, {
+    "tipo" : "Correção Google (cache)",
+    "contextoId" : null,
+    "tempoTotalMs" : 1372,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 2,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T23:31:57.824099900Z",
+    "medidas" : {
+      "status" : "CONCLUIDO_COM_PENDENCIAS",
+      "pendentes" : 2,
+      "falhas" : 0
+    }
+  }, {
+    "tipo" : "Limpeza de Cache",
+    "contextoId" : null,
+    "tempoTotalMs" : 107,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 2,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T23:32:30.589663900Z",
+    "medidas" : {
+      "status" : "CONCLUIDO",
+      "falhas" : 0
+    }
+  }, {
+    "tipo" : "Correção Google (cache)",
+    "contextoId" : null,
+    "tempoTotalMs" : 1391,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 2,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T23:32:31.994485200Z",
+    "medidas" : {
+      "status" : "CONCLUIDO_COM_PENDENCIAS",
+      "pendentes" : 2,
+      "falhas" : 0
+    }
+  }, {
+    "tipo" : "Limpeza de Cache",
+    "contextoId" : null,
+    "tempoTotalMs" : 111,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 2,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T23:34:03.894791700Z",
+    "medidas" : {
+      "status" : "CONCLUIDO",
+      "falhas" : 0
+    }
+  }, {
+    "tipo" : "Correção Google (cache)",
+    "contextoId" : null,
+    "tempoTotalMs" : 1482,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 2,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T23:34:05.392492Z",
+    "medidas" : {
+      "status" : "CONCLUIDO_COM_PENDENCIAS",
+      "pendentes" : 2,
+      "falhas" : 0
+    }
+  }, {
+    "tipo" : "Limpeza de Cache",
+    "contextoId" : null,
+    "tempoTotalMs" : 380,
+    "arquivosProcessados" : 14,
+    "itensDetectados" : 9,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-14T09:39:41.373360800Z",
+    "medidas" : {
+      "status" : "CONCLUIDO",
+      "falhas" : 0
+    }
+  }, {
+    "tipo" : "Correção Google (cache)",
+    "contextoId" : null,
+    "tempoTotalMs" : 2764,
+    "arquivosProcessados" : 10,
+    "itensDetectados" : 4,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-14T09:39:44.172263300Z",
+    "medidas" : {
+      "status" : "CANCELADO",
+      "pendentes" : 4,
+      "falhas" : 0
+    }
+  }, {
+    "tipo" : "Limpeza de Cache",
+    "contextoId" : null,
+    "tempoTotalMs" : 314,
+    "arquivosProcessados" : 14,
+    "itensDetectados" : 9,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-14T09:39:54.322489400Z",
+    "medidas" : {
+      "status" : "CONCLUIDO",
+      "falhas" : 0
+    }
+  }, {
+    "tipo" : "Correção Google (cache)",
+    "contextoId" : null,
+    "tempoTotalMs" : 2529,
+    "arquivosProcessados" : 9,
+    "itensDetectados" : 4,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-14T09:39:56.876876400Z",
+    "medidas" : {
+      "status" : "CANCELADO",
+      "pendentes" : 4,
+      "falhas" : 0
+    }
+  }, {
+    "tipo" : "Limpeza de Cache",
+    "contextoId" : null,
+    "tempoTotalMs" : 320,
+    "arquivosProcessados" : 14,
+    "itensDetectados" : 9,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-14T09:53:29.623382300Z",
+    "medidas" : {
+      "status" : "CONCLUIDO",
+      "falhas" : 0
+    }
+  }, {
+    "tipo" : "Limpeza de Cache",
+    "contextoId" : null,
+    "tempoTotalMs" : 314,
+    "arquivosProcessados" : 14,
+    "itensDetectados" : 9,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-14T10:42:33.457014Z",
+    "medidas" : {
+      "status" : "CONCLUIDO",
+      "falhas" : 0
+    }
+  }, {
+    "tipo" : "Correção Google (cache)",
+    "contextoId" : null,
+    "tempoTotalMs" : 899,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 1,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-14T10:42:34.371358700Z",
+    "medidas" : {
+      "status" : "CANCELADO",
+      "pendentes" : 1,
+      "falhas" : 0
+    }
+  }, {
+    "tipo" : "Limpeza de Cache",
+    "contextoId" : null,
+    "tempoTotalMs" : 306,
+    "arquivosProcessados" : 14,
+    "itensDetectados" : 9,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-14T10:55:28.341448600Z",
+    "medidas" : {
+      "status" : "CONCLUIDO",
+      "falhas" : 0
+    }
+  }, {
+    "tipo" : "Correção Google (cache)",
+    "contextoId" : null,
+    "tempoTotalMs" : 672,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 1,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-14T10:55:29.026689200Z",
+    "medidas" : {
+      "status" : "CANCELADO",
+      "pendentes" : 1,
+      "falhas" : 0
+    }
+  }, {
+    "tipo" : "Limpeza de Cache",
+    "contextoId" : null,
+    "tempoTotalMs" : 308,
+    "arquivosProcessados" : 14,
+    "itensDetectados" : 9,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-14T11:04:25.433504800Z",
+    "medidas" : {
+      "status" : "CONCLUIDO",
+      "falhas" : 0
+    }
+  }, {
+    "tipo" : "Correção Google (cache)",
+    "contextoId" : null,
+    "tempoTotalMs" : 2645,
+    "arquivosProcessados" : 10,
+    "itensDetectados" : 4,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-14T11:04:28.094337500Z",
+    "medidas" : {
+      "status" : "CANCELADO",
+      "pendentes" : 4,
+      "falhas" : 0
+    }
+  }, {
+    "tipo" : "Limpeza de Cache",
+    "contextoId" : null,
+    "tempoTotalMs" : 296,
+    "arquivosProcessados" : 14,
+    "itensDetectados" : 9,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-14T11:38:44.394758800Z",
+    "medidas" : {
+      "status" : "CONCLUIDO",
+      "falhas" : 0
+    }
+  }, {
+    "tipo" : "Limpeza de Cache",
+    "contextoId" : null,
+    "tempoTotalMs" : 293,
+    "arquivosProcessados" : 14,
+    "itensDetectados" : 9,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-14T11:46:37.237309100Z",
+    "medidas" : {
+      "status" : "CONCLUIDO",
+      "falhas" : 0
+    }
+  }, {
+    "tipo" : "Correção Google (cache)",
+    "contextoId" : null,
+    "tempoTotalMs" : 4029,
+    "arquivosProcessados" : 13,
+    "itensDetectados" : 7,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-14T11:46:41.279034200Z",
+    "medidas" : {
+      "status" : "CANCELADO",
+      "pendentes" : 7,
+      "falhas" : 0
+    }
+  }, {
+    "tipo" : "Limpeza de Cache",
+    "contextoId" : null,
+    "tempoTotalMs" : 320,
+    "arquivosProcessados" : 14,
+    "itensDetectados" : 9,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-14T12:07:43.335484600Z",
+    "medidas" : {
+      "status" : "CONCLUIDO",
+      "falhas" : 0
+    }
+  }, {
+    "tipo" : "Correção Google (cache)",
+    "contextoId" : null,
+    "tempoTotalMs" : 2823,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 5,
+    "itensCorrigidos" : 2,
+    "registradoEm" : "2026-07-14T12:07:46.176398900Z",
+    "medidas" : {
+      "status" : "CANCELADO",
+      "pendentes" : 3,
+      "falhas" : 0
+    }
+  }, {
+    "tipo" : "Limpeza de Cache",
+    "contextoId" : null,
+    "tempoTotalMs" : 402,
+    "arquivosProcessados" : 14,
+    "itensDetectados" : 9,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-14T12:37:45.084041500Z",
+    "medidas" : {
+      "status" : "CONCLUIDO",
+      "falhas" : 0
+    }
+  }, {
+    "tipo" : "Limpeza de Cache",
+    "contextoId" : null,
+    "tempoTotalMs" : 312,
+    "arquivosProcessados" : 14,
+    "itensDetectados" : 9,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-14T12:38:21.074346700Z",
+    "medidas" : {
+      "status" : "CONCLUIDO",
+      "falhas" : 0
+    }
+  }, {
+    "tipo" : "Limpeza de Cache",
+    "contextoId" : null,
+    "tempoTotalMs" : 727,
+    "arquivosProcessados" : 13,
+    "itensDetectados" : 1818,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-14T22:54:13.365201600Z",
+    "medidas" : {
+      "status" : "CONCLUIDO",
+      "falhas" : 0
+    }
+  }, {
+    "tipo" : "Revisão Gramatical (cache LLM)",
+    "contextoId" : null,
+    "tempoTotalMs" : 476,
+    "arquivosProcessados" : 13,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-14T22:54:18.721932700Z",
+    "medidas" : {
+      "status" : "CONCLUIDO",
+      "falhas" : 0
+    }
+  }, {
+    "tipo" : "Correção Google (cache)",
+    "contextoId" : null,
+    "tempoTotalMs" : 771777,
+    "arquivosProcessados" : 13,
+    "itensDetectados" : 1349,
+    "itensCorrigidos" : 1342,
+    "registradoEm" : "2026-07-14T23:07:13.195887900Z",
+    "medidas" : {
+      "status" : "CONCLUIDO_COM_PENDENCIAS",
+      "pendentes" : 7,
+      "falhas" : 0
+    }
+  }, {
+    "tipo" : "Limpeza de Cache",
+    "contextoId" : null,
+    "tempoTotalMs" : 1829,
+    "arquivosProcessados" : 13,
+    "itensDetectados" : 41,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-15T00:35:22.698660300Z",
+    "medidas" : {
+      "status" : "CONCLUIDO",
+      "falhas" : 0
+    }
+  }, {
+    "tipo" : "Revisão Gramatical (cache LLM)",
+    "contextoId" : null,
+    "tempoTotalMs" : 7520,
+    "arquivosProcessados" : 13,
+    "itensDetectados" : 3,
+    "itensCorrigidos" : 3,
+    "registradoEm" : "2026-07-15T00:35:40.767722400Z",
+    "medidas" : {
+      "status" : "CONCLUIDO",
+      "falhas" : 0
+    }
+  }, {
+    "tipo" : "Correção Google (cache)",
+    "contextoId" : null,
+    "tempoTotalMs" : 26069,
+    "arquivosProcessados" : 13,
+    "itensDetectados" : 41,
+    "itensCorrigidos" : 34,
+    "registradoEm" : "2026-07-15T00:36:13.019552600Z",
+    "medidas" : {
+      "status" : "CONCLUIDO_COM_PENDENCIAS",
+      "pendentes" : 7,
+      "falhas" : 0
+    }
+  }, {
+    "tipo" : "Limpeza de Cache",
+    "contextoId" : null,
+    "tempoTotalMs" : 1784,
+    "arquivosProcessados" : 13,
+    "itensDetectados" : 7,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-15T00:36:24.391035500Z",
+    "medidas" : {
+      "status" : "CONCLUIDO",
+      "falhas" : 0
+    }
+  }, {
+    "tipo" : "Limpeza de Cache",
+    "contextoId" : null,
+    "tempoTotalMs" : 1617,
+    "arquivosProcessados" : 13,
+    "itensDetectados" : 7,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-15T00:51:22.402870400Z",
+    "medidas" : {
+      "status" : "CONCLUIDO",
+      "falhas" : 0
+    }
+  }, {
+    "tipo" : "Correção Google (cache)",
+    "contextoId" : null,
+    "tempoTotalMs" : 6922,
+    "arquivosProcessados" : 13,
+    "itensDetectados" : 7,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-15T00:51:31.473921600Z",
+    "medidas" : {
+      "status" : "CONCLUIDO_COM_PENDENCIAS",
+      "pendentes" : 7,
+      "falhas" : 0
+    }
+  }, {
+    "tipo" : "Limpeza de Cache",
+    "contextoId" : null,
+    "tempoTotalMs" : 1127,
+    "arquivosProcessados" : 14,
+    "itensDetectados" : 1408,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-18T01:12:02.758133200Z",
+    "medidas" : {
+      "status" : "CONCLUIDO",
+      "falhas" : 0
+    }
+  }, {
+    "tipo" : "Revisão Gramatical (cache LLM)",
+    "contextoId" : null,
+    "tempoTotalMs" : 3330,
+    "arquivosProcessados" : 14,
+    "itensDetectados" : 4,
+    "itensCorrigidos" : 2,
+    "registradoEm" : "2026-07-18T01:12:15.537997100Z",
+    "medidas" : {
+      "status" : "CONCLUIDO_COM_PENDENCIAS",
+      "falhas" : 0
+    }
+  }, {
+    "tipo" : "Correção Google (cache)",
+    "contextoId" : null,
+    "tempoTotalMs" : 1027720,
+    "arquivosProcessados" : 14,
+    "itensDetectados" : 1408,
+    "itensCorrigidos" : 1401,
+    "registradoEm" : "2026-07-18T01:38:00.202452Z",
+    "medidas" : {
+      "status" : "CONCLUIDO_COM_PENDENCIAS",
+      "pendentes" : 7,
+      "falhas" : 0
+    }
+  }, {
+    "tipo" : "Limpeza de Cache",
+    "contextoId" : null,
+    "tempoTotalMs" : 650,
+    "arquivosProcessados" : 13,
+    "itensDetectados" : 217,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-20T14:33:39.087528Z",
+    "medidas" : {
+      "status" : "CONCLUIDO",
+      "falhas" : 0
+    }
+  }, {
+    "tipo" : "Revisão Gramatical (cache LLM)",
+    "contextoId" : null,
+    "tempoTotalMs" : 3687,
+    "arquivosProcessados" : 13,
+    "itensDetectados" : 2,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-20T14:33:53.273245100Z",
+    "medidas" : {
+      "status" : "CONCLUIDO_COM_PENDENCIAS",
+      "falhas" : 0
+    }
+  }, {
+    "tipo" : "Correção Google (cache)",
+    "contextoId" : null,
+    "tempoTotalMs" : 121916,
+    "arquivosProcessados" : 13,
+    "itensDetectados" : 217,
+    "itensCorrigidos" : 213,
+    "registradoEm" : "2026-07-20T14:36:12.823513200Z",
+    "medidas" : {
+      "status" : "CONCLUIDO_COM_PENDENCIAS",
+      "pendentes" : 4,
+      "falhas" : 0
+    }
+  }, {
+    "tipo" : "Limpeza de Cache",
+    "contextoId" : null,
+    "tempoTotalMs" : 522,
+    "arquivosProcessados" : 13,
+    "itensDetectados" : 4,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-21T01:33:04.968303400Z",
+    "medidas" : {
+      "status" : "CONCLUIDO",
+      "falhas" : 0
+    }
+  }, {
+    "tipo" : "Revisão Gramatical (cache LLM)",
+    "contextoId" : null,
+    "tempoTotalMs" : 3536,
+    "arquivosProcessados" : 13,
+    "itensDetectados" : 2,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-21T01:33:14.030240800Z",
+    "medidas" : {
+      "status" : "CONCLUIDO_COM_PENDENCIAS",
+      "falhas" : 0
+    }
+  }, {
+    "tipo" : "Correção Google (cache)",
+    "contextoId" : null,
+    "tempoTotalMs" : 3156,
+    "arquivosProcessados" : 13,
+    "itensDetectados" : 4,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-21T01:33:32.181289300Z",
+    "medidas" : {
+      "status" : "CONCLUIDO_COM_PENDENCIAS",
+      "pendentes" : 4,
+      "falhas" : 0
+    }
+  }, {
+    "tipo" : "Limpeza de Cache",
+    "contextoId" : null,
+    "tempoTotalMs" : 143,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 2,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-21T01:43:41.540142Z",
+    "medidas" : {
+      "status" : "CONCLUIDO",
+      "falhas" : 0
+    }
+  }, {
+    "tipo" : "Revisão Gramatical (cache LLM)",
+    "contextoId" : null,
+    "tempoTotalMs" : 442,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-21T01:43:44.128442500Z",
+    "medidas" : {
+      "status" : "CONCLUIDO",
+      "falhas" : 0
+    }
+  }, {
+    "tipo" : "Correção Google (cache)",
+    "contextoId" : null,
+    "tempoTotalMs" : 1356,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 2,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-21T01:43:47.598424Z",
+    "medidas" : {
+      "status" : "CONCLUIDO_COM_PENDENCIAS",
+      "pendentes" : 2,
+      "falhas" : 0
+    }
+  }, {
+    "tipo" : "Limpeza de Cache",
+    "contextoId" : null,
+    "tempoTotalMs" : 4,
+    "arquivosProcessados" : 0,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T14:18:37.493141200Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Correção Google (cache)",
+    "contextoId" : null,
+    "tempoTotalMs" : 3,
+    "arquivosProcessados" : 0,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T14:18:37.520811600Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Limpeza de Cache",
+    "contextoId" : null,
+    "tempoTotalMs" : 4,
+    "arquivosProcessados" : 0,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T14:25:44.821993400Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Correção Google (cache)",
+    "contextoId" : null,
+    "tempoTotalMs" : 4,
+    "arquivosProcessados" : 0,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T14:25:44.843201100Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Limpeza de Cache",
+    "contextoId" : null,
+    "tempoTotalMs" : 2,
+    "arquivosProcessados" : 0,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T14:34:09.124682600Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Correção Google (cache)",
+    "contextoId" : null,
+    "tempoTotalMs" : 2,
+    "arquivosProcessados" : 0,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T14:34:09.144954400Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Limpeza de Cache",
+    "contextoId" : null,
+    "tempoTotalMs" : 3,
+    "arquivosProcessados" : 0,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T14:39:02.951735500Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Correção Google (cache)",
+    "contextoId" : null,
+    "tempoTotalMs" : 3,
+    "arquivosProcessados" : 0,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T14:39:02.972786300Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Limpeza de Cache",
+    "contextoId" : null,
+    "tempoTotalMs" : 3,
+    "arquivosProcessados" : 0,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T14:41:02.408408300Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Correção Google (cache)",
+    "contextoId" : null,
+    "tempoTotalMs" : 2,
+    "arquivosProcessados" : 0,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T14:41:02.423551300Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Limpeza de Cache",
+    "contextoId" : null,
+    "tempoTotalMs" : 5,
+    "arquivosProcessados" : 0,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T14:45:28.313055500Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Correção Google (cache)",
+    "contextoId" : null,
+    "tempoTotalMs" : 4,
+    "arquivosProcessados" : 0,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T14:45:28.338621200Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Limpeza de Cache",
+    "contextoId" : null,
+    "tempoTotalMs" : 4,
+    "arquivosProcessados" : 0,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T14:47:23.800525800Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Correção Google (cache)",
+    "contextoId" : null,
+    "tempoTotalMs" : 3,
+    "arquivosProcessados" : 0,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T14:47:23.822668200Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Limpeza de Cache",
+    "contextoId" : null,
+    "tempoTotalMs" : 4,
+    "arquivosProcessados" : 0,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T15:02:51.525598800Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Correção Google (cache)",
+    "contextoId" : null,
+    "tempoTotalMs" : 3,
+    "arquivosProcessados" : 0,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T15:02:51.554693100Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Limpeza de Cache",
+    "contextoId" : null,
+    "tempoTotalMs" : 4,
+    "arquivosProcessados" : 0,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T15:57:48.050160300Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Correção Google (cache)",
+    "contextoId" : null,
+    "tempoTotalMs" : 3,
+    "arquivosProcessados" : 0,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T15:57:48.074103Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Limpeza de Cache",
+    "contextoId" : null,
+    "tempoTotalMs" : 3,
+    "arquivosProcessados" : 0,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T16:08:42.586263200Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Correção Google (cache)",
+    "contextoId" : null,
+    "tempoTotalMs" : 2,
+    "arquivosProcessados" : 0,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T16:08:42.603871900Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Limpeza de Cache",
+    "contextoId" : null,
+    "tempoTotalMs" : 4,
+    "arquivosProcessados" : 0,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T16:17:08.936642800Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Correção Google (cache)",
+    "contextoId" : null,
+    "tempoTotalMs" : 3,
+    "arquivosProcessados" : 0,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T16:17:08.960188Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Limpeza de Cache",
+    "contextoId" : null,
+    "tempoTotalMs" : 4,
+    "arquivosProcessados" : 0,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T16:18:37.667759200Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Correção Google (cache)",
+    "contextoId" : null,
+    "tempoTotalMs" : 4,
+    "arquivosProcessados" : 0,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T16:18:37.690322200Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Limpeza de Cache",
+    "contextoId" : null,
+    "tempoTotalMs" : 4,
+    "arquivosProcessados" : 0,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T16:41:53.335369200Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Correção Google (cache)",
+    "contextoId" : null,
+    "tempoTotalMs" : 3,
+    "arquivosProcessados" : 0,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T16:41:53.351414100Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Limpeza de Cache",
+    "contextoId" : null,
+    "tempoTotalMs" : 5,
+    "arquivosProcessados" : 0,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T17:10:31.060290Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Correção Google (cache)",
+    "contextoId" : null,
+    "tempoTotalMs" : 3,
+    "arquivosProcessados" : 0,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T17:10:31.086880400Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Limpeza de Cache",
+    "contextoId" : null,
+    "tempoTotalMs" : 4,
+    "arquivosProcessados" : 0,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T17:19:21.293370Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Correção Google (cache)",
+    "contextoId" : null,
+    "tempoTotalMs" : 2,
+    "arquivosProcessados" : 0,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T17:19:21.319898700Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Limpeza de Cache",
+    "contextoId" : null,
+    "tempoTotalMs" : 4,
+    "arquivosProcessados" : 0,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T17:24:59.346120300Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Correção Google (cache)",
+    "contextoId" : null,
+    "tempoTotalMs" : 4,
+    "arquivosProcessados" : 0,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T17:24:59.372407200Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Limpeza de Cache",
+    "contextoId" : null,
+    "tempoTotalMs" : 4,
+    "arquivosProcessados" : 0,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T17:33:47.474619100Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Correção Google (cache)",
+    "contextoId" : null,
+    "tempoTotalMs" : 4,
+    "arquivosProcessados" : 0,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T17:33:47.501777100Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Limpeza de Cache",
+    "contextoId" : null,
+    "tempoTotalMs" : 4,
+    "arquivosProcessados" : 0,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T17:38:48.568153100Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Correção Google (cache)",
+    "contextoId" : null,
+    "tempoTotalMs" : 3,
+    "arquivosProcessados" : 0,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T17:38:48.592432700Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Limpeza de Cache",
+    "contextoId" : null,
+    "tempoTotalMs" : 4,
+    "arquivosProcessados" : 0,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T18:10:10.501076500Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Correção Google (cache)",
+    "contextoId" : null,
+    "tempoTotalMs" : 3,
+    "arquivosProcessados" : 0,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T18:10:10.522143800Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Limpeza de Cache",
+    "contextoId" : null,
+    "tempoTotalMs" : 2,
+    "arquivosProcessados" : 0,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T19:07:31.388716Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Limpeza de Cache",
+    "contextoId" : null,
+    "tempoTotalMs" : 470,
+    "arquivosProcessados" : 23,
+    "itensDetectados" : 26,
+    "itensCorrigidos" : 3,
+    "registradoEm" : "2026-07-28T16:41:53.207588200Z",
+    "medidas" : {
+      "status" : "CONCLUIDO",
+      "falhas" : 0
+    }
+  }, {
+    "tipo" : "Correção Google (cache)",
+    "contextoId" : null,
+    "tempoTotalMs" : 23085,
+    "arquivosProcessados" : 23,
+    "itensDetectados" : 26,
+    "itensCorrigidos" : 14,
+    "registradoEm" : "2026-07-28T16:42:42.569350500Z",
+    "medidas" : {
+      "status" : "CONCLUIDO_COM_PENDENCIAS",
+      "pendentes" : 12,
+      "falhas" : 0
+    }
+  }, {
+    "tipo" : "Revisão Gramatical (cache LLM)",
+    "contextoId" : null,
+    "tempoTotalMs" : 11386,
+    "arquivosProcessados" : 23,
+    "itensDetectados" : 6,
+    "itensCorrigidos" : 3,
+    "registradoEm" : "2026-07-28T16:43:18.839971800Z",
+    "medidas" : {
+      "status" : "CONCLUIDO_COM_PENDENCIAS",
+      "falhas" : 0
+    }
+  }, {
+    "tipo" : "Limpeza de Cache",
+    "contextoId" : null,
+    "tempoTotalMs" : 510,
+    "arquivosProcessados" : 23,
+    "itensDetectados" : 13,
+    "itensCorrigidos" : 1,
+    "registradoEm" : "2026-07-28T16:45:19.000227200Z",
+    "medidas" : {
+      "status" : "CONCLUIDO",
+      "falhas" : 0
+    }
+  }, {
+    "tipo" : "Limpeza de Cache",
+    "contextoId" : null,
+    "tempoTotalMs" : 1472,
+    "arquivosProcessados" : 50,
+    "itensDetectados" : 52,
+    "itensCorrigidos" : 8,
+    "registradoEm" : "2026-07-28T17:02:03.881454500Z",
+    "medidas" : {
+      "status" : "CONCLUIDO",
+      "falhas" : 0
+    }
+  }, {
+    "tipo" : "Limpeza de Cache",
+    "contextoId" : null,
+    "tempoTotalMs" : 1345,
+    "arquivosProcessados" : 50,
+    "itensDetectados" : 52,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-28T17:03:22.504781100Z",
+    "medidas" : {
+      "status" : "CONCLUIDO",
+      "falhas" : 0
+    }
+  }, {
+    "tipo" : "Correção Google (cache)",
+    "contextoId" : null,
+    "tempoTotalMs" : 46602,
+    "arquivosProcessados" : 50,
+    "itensDetectados" : 52,
+    "itensCorrigidos" : 39,
+    "registradoEm" : "2026-07-28T17:04:12.903597900Z",
+    "medidas" : {
+      "status" : "CONCLUIDO_COM_PENDENCIAS",
+      "pendentes" : 13,
+      "falhas" : 0
+    }
+  }, {
+    "tipo" : "Limpeza de Cache",
+    "contextoId" : null,
+    "tempoTotalMs" : 1338,
+    "arquivosProcessados" : 13,
+    "itensDetectados" : 20,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-28T21:35:07.022417700Z",
+    "medidas" : {
+      "status" : "CONCLUIDO",
+      "falhas" : 0
+    }
+  }, {
+    "tipo" : "Correção Google (cache)",
+    "contextoId" : null,
+    "tempoTotalMs" : 15782,
+    "arquivosProcessados" : 13,
+    "itensDetectados" : 20,
+    "itensCorrigidos" : 12,
+    "registradoEm" : "2026-07-28T21:35:28.836364900Z",
+    "medidas" : {
+      "status" : "CONCLUIDO_COM_PENDENCIAS",
+      "pendentes" : 8,
+      "falhas" : 0
+    }
+  }, {
+    "tipo" : "Revisão Gramatical (cache LLM)",
+    "contextoId" : null,
+    "tempoTotalMs" : 6302,
+    "arquivosProcessados" : 13,
+    "itensDetectados" : 3,
+    "itensCorrigidos" : 2,
+    "registradoEm" : "2026-07-28T21:36:16.121755700Z",
+    "medidas" : {
+      "status" : "CONCLUIDO_COM_PENDENCIAS",
+      "falhas" : 0
+    }
+  }, {
+    "tipo" : "Limpeza de Cache",
+    "contextoId" : null,
+    "tempoTotalMs" : 15321,
+    "arquivosProcessados" : 172,
+    "itensDetectados" : 244,
+    "itensCorrigidos" : 34,
+    "registradoEm" : "2026-07-31T00:04:52.585545300Z",
+    "medidas" : {
+      "status" : "CONCLUIDO",
+      "falhas" : 0
+    }
+  }, {
+    "tipo" : "Limpeza de Cache",
+    "contextoId" : null,
+    "tempoTotalMs" : 1318,
+    "arquivosProcessados" : 23,
+    "itensDetectados" : 17,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-31T00:20:17.997710400Z",
+    "medidas" : {
+      "status" : "CONCLUIDO",
+      "falhas" : 0
+    }
+  }, {
+    "tipo" : "Correção Google (cache)",
+    "contextoId" : null,
+    "tempoTotalMs" : 14422,
+    "arquivosProcessados" : 23,
+    "itensDetectados" : 17,
+    "itensCorrigidos" : 5,
+    "registradoEm" : "2026-07-31T00:20:37.630173200Z",
+    "medidas" : {
+      "status" : "CONCLUIDO_COM_PENDENCIAS",
+      "pendentes" : 12,
+      "falhas" : 0
+    }
+  }, {
+    "tipo" : "Revisão Gramatical (cache LLM)",
+    "contextoId" : null,
+    "tempoTotalMs" : 8183,
+    "arquivosProcessados" : 23,
+    "itensDetectados" : 3,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-31T00:20:58.816945600Z",
+    "medidas" : {
+      "status" : "CONCLUIDO_COM_PENDENCIAS",
+      "falhas" : 0
+    }
+  }, {
+    "tipo" : "Correção Google (cache)",
+    "contextoId" : null,
+    "tempoTotalMs" : 44899,
+    "arquivosProcessados" : 50,
+    "itensDetectados" : 20,
+    "itensCorrigidos" : 19,
+    "registradoEm" : "2026-08-11T11:33:58.748518200Z",
+    "medidas" : {
+      "status" : "CONCLUIDO_COM_PENDENCIAS",
+      "pendentes" : 1,
+      "falhas" : 0
+    }
+  }, {
+    "tipo" : "Limpeza de Cache",
+    "contextoId" : null,
+    "tempoTotalMs" : 208,
+    "arquivosProcessados" : 6,
+    "itensDetectados" : 12,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-21T18:22:07.702587200Z",
+    "medidas" : {
+      "status" : "CONCLUIDO",
+      "falhas" : 0
+    }
+  }, {
+    "tipo" : "Revisão Gramatical (cache LLM)",
+    "contextoId" : null,
+    "tempoTotalMs" : 645,
+    "arquivosProcessados" : 6,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-21T18:22:10.308952Z",
+    "medidas" : {
+      "status" : "CONCLUIDO",
+      "falhas" : 0
+    }
+  }, {
+    "tipo" : "Correção Google (cache)",
+    "contextoId" : null,
+    "tempoTotalMs" : 7681,
+    "arquivosProcessados" : 6,
+    "itensDetectados" : 12,
+    "itensCorrigidos" : 10,
+    "registradoEm" : "2026-07-21T18:22:19.599031300Z",
+    "medidas" : {
+      "status" : "CONCLUIDO_COM_PENDENCIAS",
+      "pendentes" : 2,
+      "falhas" : 0
+    }
+  }, {
+    "tipo" : "Limpeza de Cache",
+    "contextoId" : null,
+    "tempoTotalMs" : 509,
+    "arquivosProcessados" : 13,
+    "itensDetectados" : 2,
+    "itensCorrigidos" : 2,
+    "registradoEm" : "2026-07-24T02:05:25.899237600Z",
+    "medidas" : {
+      "status" : "CONCLUIDO",
+      "falhas" : 0
+    }
+  }, {
+    "tipo" : "Correção Google (cache)",
+    "contextoId" : null,
+    "tempoTotalMs" : 2142,
+    "arquivosProcessados" : 13,
+    "itensDetectados" : 2,
+    "itensCorrigidos" : 1,
+    "registradoEm" : "2026-07-24T02:05:31.446777200Z",
+    "medidas" : {
+      "status" : "CONCLUIDO_COM_PENDENCIAS",
+      "pendentes" : 1,
+      "falhas" : 0
+    }
+  }, {
+    "tipo" : "Revisão Gramatical (cache LLM)",
+    "contextoId" : null,
+    "tempoTotalMs" : 4971,
+    "arquivosProcessados" : 13,
+    "itensDetectados" : 5,
+    "itensCorrigidos" : 2,
+    "registradoEm" : "2026-07-24T02:06:23.969800200Z",
+    "medidas" : {
+      "status" : "CONCLUIDO_COM_PENDENCIAS",
+      "falhas" : 0
+    }
+  }, {
+    "tipo" : "Limpeza de Cache",
+    "contextoId" : null,
+    "tempoTotalMs" : 42,
+    "arquivosProcessados" : 7,
+    "itensDetectados" : 2,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-25T10:52:28.512705800Z",
+    "medidas" : {
+      "status" : "CONCLUIDO",
+      "falhas" : 0
+    }
+  }, {
+    "tipo" : "Revisão Gramatical (cache LLM)",
+    "contextoId" : null,
+    "tempoTotalMs" : 85,
+    "arquivosProcessados" : 7,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-25T10:53:12.868921200Z",
+    "medidas" : {
+      "status" : "CONCLUIDO",
+      "falhas" : 0
+    }
+  }, {
+    "tipo" : "Correção Google (cache)",
+    "contextoId" : null,
+    "tempoTotalMs" : 1954,
+    "arquivosProcessados" : 7,
+    "itensDetectados" : 2,
+    "itensCorrigidos" : 2,
+    "registradoEm" : "2026-07-25T10:53:18.418221500Z",
+    "medidas" : {
+      "status" : "CONCLUIDO",
+      "pendentes" : 0,
+      "falhas" : 0
+    }
+  } ]
+}

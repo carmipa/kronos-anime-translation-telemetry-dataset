@@ -1,0 +1,733 @@
+{
+  "fatia" : "arquivos",
+  "schemaVersion" : "2.0",
+  "operacoes" : [ {
+    "tipo" : "Reverter Renomeação",
+    "contextoId" : null,
+    "tempoTotalMs" : 56,
+    "arquivosProcessados" : 47,
+    "itensDetectados" : 47,
+    "itensCorrigidos" : 47,
+    "registradoEm" : "2026-10-08T20:17:45.236618100Z",
+    "medidas" : {
+      "status" : "CONCLUIDO",
+      "conflitos" : 0,
+      "ignorados" : 0,
+      "pendentes" : 0
+    }
+  }, {
+    "tipo" : "Renomear Arquivos",
+    "contextoId" : null,
+    "tempoTotalMs" : 50,
+    "arquivosProcessados" : 49,
+    "itensDetectados" : 47,
+    "itensCorrigidos" : 47,
+    "registradoEm" : "2026-10-08T20:17:46.425798400Z",
+    "medidas" : {
+      "status" : "CONCLUIDO",
+      "conflitos" : 0,
+      "ignorados" : 2,
+      "pendentes" : 0
+    }
+  }, {
+    "tipo" : "Reverter Renomeação",
+    "contextoId" : null,
+    "tempoTotalMs" : 21,
+    "arquivosProcessados" : 13,
+    "itensDetectados" : 13,
+    "itensCorrigidos" : 13,
+    "registradoEm" : "2026-10-08T20:17:47.456837600Z",
+    "medidas" : {
+      "status" : "CONCLUIDO",
+      "conflitos" : 0,
+      "ignorados" : 0,
+      "pendentes" : 0
+    }
+  }, {
+    "tipo" : "Renomear Arquivos",
+    "contextoId" : null,
+    "tempoTotalMs" : 18,
+    "arquivosProcessados" : 15,
+    "itensDetectados" : 13,
+    "itensCorrigidos" : 13,
+    "registradoEm" : "2026-10-08T20:17:48.126014300Z",
+    "medidas" : {
+      "status" : "CONCLUIDO",
+      "conflitos" : 0,
+      "ignorados" : 2,
+      "pendentes" : 0
+    }
+  }, {
+    "tipo" : "Reverter Renomeação",
+    "contextoId" : null,
+    "tempoTotalMs" : 9,
+    "arquivosProcessados" : 13,
+    "itensDetectados" : 13,
+    "itensCorrigidos" : 13,
+    "registradoEm" : "2026-10-08T20:17:48.142404800Z",
+    "medidas" : {
+      "status" : "CONCLUIDO",
+      "conflitos" : 0,
+      "ignorados" : 0,
+      "pendentes" : 0
+    }
+  }, {
+    "tipo" : "Renomear Arquivos",
+    "contextoId" : null,
+    "tempoTotalMs" : 15,
+    "arquivosProcessados" : 13,
+    "itensDetectados" : 12,
+    "itensCorrigidos" : 12,
+    "registradoEm" : "2026-10-08T20:17:48.170053500Z",
+    "medidas" : {
+      "status" : "CONCLUIDO",
+      "conflitos" : 0,
+      "ignorados" : 1,
+      "pendentes" : 0
+    }
+  }, {
+    "tipo" : "Renomear Arquivos",
+    "contextoId" : null,
+    "tempoTotalMs" : 248,
+    "arquivosProcessados" : 4,
+    "itensDetectados" : 3,
+    "itensCorrigidos" : 3,
+    "registradoEm" : "2026-12-09T00:49:35.894129500Z",
+    "medidas" : {
+      "status" : "CONCLUIDO_COM_PENDENCIAS",
+      "conflitos" : 1,
+      "ignorados" : 0,
+      "pendentes" : 1
+    }
+  }, {
+    "tipo" : "Renomear Arquivos",
+    "contextoId" : null,
+    "tempoTotalMs" : 180,
+    "arquivosProcessados" : 4,
+    "itensDetectados" : 3,
+    "itensCorrigidos" : 3,
+    "registradoEm" : "2026-12-09T00:50:26.358492500Z",
+    "medidas" : {
+      "status" : "CONCLUIDO_COM_PENDENCIAS",
+      "conflitos" : 1,
+      "ignorados" : 0,
+      "pendentes" : 1
+    }
+  }, {
+    "tipo" : "Renomear Arquivos",
+    "contextoId" : null,
+    "tempoTotalMs" : 17,
+    "arquivosProcessados" : 15,
+    "itensDetectados" : 15,
+    "itensCorrigidos" : 15,
+    "registradoEm" : "2026-12-10T19:52:17.008870800Z",
+    "medidas" : {
+      "status" : "CONCLUIDO",
+      "conflitos" : 0,
+      "ignorados" : 0,
+      "pendentes" : 0
+    }
+  }, {
+    "tipo" : "Renomear Arquivos",
+    "contextoId" : null,
+    "tempoTotalMs" : 6,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 1,
+    "itensCorrigidos" : 1,
+    "registradoEm" : "2026-12-10T19:52:20.249276600Z",
+    "medidas" : {
+      "status" : "CONCLUIDO",
+      "conflitos" : 0,
+      "ignorados" : 0,
+      "pendentes" : 0
+    }
+  }, {
+    "tipo" : "Renomear Arquivos",
+    "contextoId" : null,
+    "tempoTotalMs" : 8,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 1,
+    "itensCorrigidos" : 1,
+    "registradoEm" : "2026-12-10T19:52:22.448408300Z",
+    "medidas" : {
+      "status" : "CONCLUIDO",
+      "conflitos" : 0,
+      "ignorados" : 0,
+      "pendentes" : 0
+    }
+  }, {
+    "tipo" : "Renomear Arquivos",
+    "contextoId" : null,
+    "tempoTotalMs" : 44,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 1,
+    "itensCorrigidos" : 1,
+    "registradoEm" : "2026-12-12T14:51:18.846543500Z",
+    "medidas" : {
+      "status" : "CONCLUIDO",
+      "conflitos" : 0,
+      "ignorados" : 0,
+      "pendentes" : 0
+    }
+  }, {
+    "tipo" : "Renomear Arquivos",
+    "contextoId" : null,
+    "tempoTotalMs" : 26,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 1,
+    "itensCorrigidos" : 1,
+    "registradoEm" : "2026-12-12T15:27:21.150741200Z",
+    "medidas" : {
+      "status" : "CONCLUIDO",
+      "conflitos" : 0,
+      "ignorados" : 0,
+      "pendentes" : 0
+    }
+  }, {
+    "tipo" : "Renomear Arquivos",
+    "contextoId" : null,
+    "tempoTotalMs" : 35,
+    "arquivosProcessados" : 25,
+    "itensDetectados" : 25,
+    "itensCorrigidos" : 25,
+    "registradoEm" : "2026-12-13T19:54:48.746186600Z",
+    "medidas" : {
+      "status" : "CONCLUIDO",
+      "conflitos" : 0,
+      "ignorados" : 0,
+      "pendentes" : 0
+    }
+  }, {
+    "tipo" : "Renomear Arquivos",
+    "contextoId" : null,
+    "tempoTotalMs" : 27,
+    "arquivosProcessados" : 25,
+    "itensDetectados" : 25,
+    "itensCorrigidos" : 25,
+    "registradoEm" : "2026-12-13T19:54:51.995783800Z",
+    "medidas" : {
+      "status" : "CONCLUIDO",
+      "conflitos" : 0,
+      "ignorados" : 0,
+      "pendentes" : 0
+    }
+  }, {
+    "tipo" : "Renomear Arquivos",
+    "contextoId" : null,
+    "tempoTotalMs" : 234,
+    "arquivosProcessados" : 11,
+    "itensDetectados" : 11,
+    "itensCorrigidos" : 11,
+    "registradoEm" : "2026-09-02T15:32:08.275675100Z",
+    "medidas" : {
+      "status" : "CONCLUIDO",
+      "conflitos" : 0,
+      "ignorados" : 0,
+      "pendentes" : 0
+    }
+  }, {
+    "tipo" : "Renomear Arquivos",
+    "contextoId" : null,
+    "tempoTotalMs" : 269,
+    "arquivosProcessados" : 12,
+    "itensDetectados" : 12,
+    "itensCorrigidos" : 12,
+    "registradoEm" : "2026-09-02T15:32:25.011738100Z",
+    "medidas" : {
+      "status" : "CONCLUIDO",
+      "conflitos" : 0,
+      "ignorados" : 0,
+      "pendentes" : 0
+    }
+  }, {
+    "tipo" : "Renomear Arquivos",
+    "contextoId" : null,
+    "tempoTotalMs" : 245,
+    "arquivosProcessados" : 12,
+    "itensDetectados" : 12,
+    "itensCorrigidos" : 12,
+    "registradoEm" : "2026-09-02T15:32:30.070284400Z",
+    "medidas" : {
+      "status" : "CONCLUIDO",
+      "conflitos" : 0,
+      "ignorados" : 0,
+      "pendentes" : 0
+    }
+  }, {
+    "tipo" : "Renomear Arquivos",
+    "contextoId" : null,
+    "tempoTotalMs" : 346,
+    "arquivosProcessados" : 22,
+    "itensDetectados" : 22,
+    "itensCorrigidos" : 22,
+    "registradoEm" : "2026-09-02T15:39:19.739006800Z",
+    "medidas" : {
+      "status" : "CONCLUIDO",
+      "conflitos" : 0,
+      "ignorados" : 0,
+      "pendentes" : 0
+    }
+  }, {
+    "tipo" : "Renomear Arquivos",
+    "contextoId" : null,
+    "tempoTotalMs" : 369,
+    "arquivosProcessados" : 49,
+    "itensDetectados" : 47,
+    "itensCorrigidos" : 47,
+    "registradoEm" : "2026-09-02T14:59:10.672553100Z",
+    "medidas" : {
+      "status" : "CONCLUIDO_COM_PENDENCIAS",
+      "conflitos" : 2,
+      "ignorados" : 0,
+      "pendentes" : 2
+    }
+  }, {
+    "tipo" : "Renomear Arquivos",
+    "contextoId" : null,
+    "tempoTotalMs" : 361,
+    "arquivosProcessados" : 50,
+    "itensDetectados" : 50,
+    "itensCorrigidos" : 50,
+    "registradoEm" : "2026-09-02T15:04:53.211476400Z",
+    "medidas" : {
+      "status" : "CONCLUIDO",
+      "conflitos" : 0,
+      "ignorados" : 0,
+      "pendentes" : 0
+    }
+  }, {
+    "tipo" : "Renomear Arquivos",
+    "contextoId" : null,
+    "tempoTotalMs" : 195,
+    "arquivosProcessados" : 6,
+    "itensDetectados" : 6,
+    "itensCorrigidos" : 6,
+    "registradoEm" : "2026-09-02T15:10:17.246035500Z",
+    "medidas" : {
+      "status" : "CONCLUIDO",
+      "conflitos" : 0,
+      "ignorados" : 0,
+      "pendentes" : 0
+    }
+  }, {
+    "tipo" : "Renomear Arquivos",
+    "contextoId" : null,
+    "tempoTotalMs" : 243,
+    "arquivosProcessados" : 13,
+    "itensDetectados" : 13,
+    "itensCorrigidos" : 13,
+    "registradoEm" : "2026-09-02T15:10:37.704963100Z",
+    "medidas" : {
+      "status" : "CONCLUIDO",
+      "conflitos" : 0,
+      "ignorados" : 0,
+      "pendentes" : 0
+    }
+  }, {
+    "tipo" : "Renomear Arquivos",
+    "contextoId" : null,
+    "tempoTotalMs" : 273,
+    "arquivosProcessados" : 15,
+    "itensDetectados" : 13,
+    "itensCorrigidos" : 13,
+    "registradoEm" : "2026-09-02T15:11:00.244608400Z",
+    "medidas" : {
+      "status" : "CONCLUIDO_COM_PENDENCIAS",
+      "conflitos" : 2,
+      "ignorados" : 0,
+      "pendentes" : 2
+    }
+  }, {
+    "tipo" : "Renomear Arquivos",
+    "contextoId" : null,
+    "tempoTotalMs" : 166,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 1,
+    "itensCorrigidos" : 1,
+    "registradoEm" : "2026-09-02T15:11:25.963585800Z",
+    "medidas" : {
+      "status" : "CONCLUIDO",
+      "conflitos" : 0,
+      "ignorados" : 0,
+      "pendentes" : 0
+    }
+  }, {
+    "tipo" : "Renomear Arquivos",
+    "contextoId" : null,
+    "tempoTotalMs" : 131,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 1,
+    "itensCorrigidos" : 1,
+    "registradoEm" : "2026-09-02T15:11:50.394099900Z",
+    "medidas" : {
+      "status" : "CONCLUIDO",
+      "conflitos" : 0,
+      "ignorados" : 0,
+      "pendentes" : 0
+    }
+  }, {
+    "tipo" : "Renomear Arquivos",
+    "contextoId" : null,
+    "tempoTotalMs" : 206,
+    "arquivosProcessados" : 13,
+    "itensDetectados" : 6,
+    "itensCorrigidos" : 6,
+    "registradoEm" : "2026-09-02T15:12:13.833206200Z",
+    "medidas" : {
+      "status" : "CONCLUIDO_COM_PENDENCIAS",
+      "conflitos" : 2,
+      "ignorados" : 5,
+      "pendentes" : 2
+    }
+  }, {
+    "tipo" : "Renomear Arquivos",
+    "contextoId" : null,
+    "tempoTotalMs" : 251,
+    "arquivosProcessados" : 22,
+    "itensDetectados" : 22,
+    "itensCorrigidos" : 22,
+    "registradoEm" : "2026-09-02T15:12:35.229157200Z",
+    "medidas" : {
+      "status" : "CONCLUIDO",
+      "conflitos" : 0,
+      "ignorados" : 0,
+      "pendentes" : 0
+    }
+  }, {
+    "tipo" : "Renomear Arquivos",
+    "contextoId" : null,
+    "tempoTotalMs" : 43,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 1,
+    "itensCorrigidos" : 1,
+    "registradoEm" : "2026-07-13T23:13:51.687413900Z",
+    "medidas" : {
+      "status" : "CONCLUIDO",
+      "conflitos" : 0,
+      "ignorados" : 0,
+      "pendentes" : 0
+    }
+  }, {
+    "tipo" : "Renomear Arquivos",
+    "contextoId" : null,
+    "tempoTotalMs" : 30,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 1,
+    "itensCorrigidos" : 1,
+    "registradoEm" : "2026-07-13T23:17:07.672080600Z",
+    "medidas" : {
+      "status" : "CONCLUIDO",
+      "conflitos" : 0,
+      "ignorados" : 0,
+      "pendentes" : 0
+    }
+  }, {
+    "tipo" : "Renomear Arquivos",
+    "contextoId" : null,
+    "tempoTotalMs" : 358,
+    "arquivosProcessados" : 13,
+    "itensDetectados" : 3,
+    "itensCorrigidos" : 3,
+    "registradoEm" : "2026-07-15T01:12:45.022603400Z",
+    "medidas" : {
+      "status" : "CONCLUIDO_COM_PENDENCIAS",
+      "conflitos" : 10,
+      "ignorados" : 0,
+      "pendentes" : 10
+    }
+  }, {
+    "tipo" : "Renomear Arquivos",
+    "contextoId" : null,
+    "tempoTotalMs" : 400,
+    "arquivosProcessados" : 13,
+    "itensDetectados" : 12,
+    "itensCorrigidos" : 12,
+    "registradoEm" : "2026-07-15T01:14:23.855972300Z",
+    "medidas" : {
+      "status" : "CONCLUIDO_COM_PENDENCIAS",
+      "conflitos" : 1,
+      "ignorados" : 0,
+      "pendentes" : 1
+    }
+  }, {
+    "tipo" : "Renomear Arquivos",
+    "contextoId" : null,
+    "tempoTotalMs" : 273,
+    "arquivosProcessados" : 13,
+    "itensDetectados" : 1,
+    "itensCorrigidos" : 1,
+    "registradoEm" : "2026-07-15T01:15:07.678573500Z",
+    "medidas" : {
+      "status" : "CONCLUIDO",
+      "conflitos" : 0,
+      "ignorados" : 12,
+      "pendentes" : 0
+    }
+  }, {
+    "tipo" : "Renomear Arquivos",
+    "contextoId" : null,
+    "tempoTotalMs" : 337,
+    "arquivosProcessados" : 13,
+    "itensDetectados" : 13,
+    "itensCorrigidos" : 13,
+    "registradoEm" : "2026-07-15T01:15:33.216563700Z",
+    "medidas" : {
+      "status" : "CONCLUIDO",
+      "conflitos" : 0,
+      "ignorados" : 0,
+      "pendentes" : 0
+    }
+  }, {
+    "tipo" : "Renomear Arquivos",
+    "contextoId" : null,
+    "tempoTotalMs" : 356,
+    "arquivosProcessados" : 13,
+    "itensDetectados" : 13,
+    "itensCorrigidos" : 13,
+    "registradoEm" : "2026-07-15T02:17:45.465518100Z",
+    "medidas" : {
+      "status" : "CONCLUIDO",
+      "conflitos" : 0,
+      "ignorados" : 0,
+      "pendentes" : 0
+    }
+  }, {
+    "tipo" : "Renomear Arquivos",
+    "contextoId" : null,
+    "tempoTotalMs" : 185,
+    "arquivosProcessados" : 50,
+    "itensDetectados" : 50,
+    "itensCorrigidos" : 50,
+    "registradoEm" : "2026-07-19T11:30:19.074305900Z",
+    "medidas" : {
+      "status" : "CONCLUIDO",
+      "conflitos" : 0,
+      "ignorados" : 0,
+      "pendentes" : 0
+    }
+  }, {
+    "tipo" : "Renomear Arquivos",
+    "contextoId" : null,
+    "tempoTotalMs" : 159,
+    "arquivosProcessados" : 50,
+    "itensDetectados" : 50,
+    "itensCorrigidos" : 50,
+    "registradoEm" : "2026-07-19T11:30:26.622879200Z",
+    "medidas" : {
+      "status" : "CONCLUIDO",
+      "conflitos" : 0,
+      "ignorados" : 0,
+      "pendentes" : 0
+    }
+  }, {
+    "tipo" : "Renomear Arquivos",
+    "contextoId" : null,
+    "tempoTotalMs" : 141,
+    "arquivosProcessados" : 49,
+    "itensDetectados" : 47,
+    "itensCorrigidos" : 47,
+    "registradoEm" : "2026-07-19T16:52:10.796963400Z",
+    "medidas" : {
+      "status" : "CONCLUIDO_COM_PENDENCIAS",
+      "conflitos" : 2,
+      "ignorados" : 0,
+      "pendentes" : 2
+    }
+  }, {
+    "tipo" : "Renomear Arquivos",
+    "contextoId" : null,
+    "tempoTotalMs" : 125,
+    "arquivosProcessados" : 47,
+    "itensDetectados" : 47,
+    "itensCorrigidos" : 47,
+    "registradoEm" : "2026-07-19T16:52:21.155163200Z",
+    "medidas" : {
+      "status" : "CONCLUIDO",
+      "conflitos" : 0,
+      "ignorados" : 0,
+      "pendentes" : 0
+    }
+  }, {
+    "tipo" : "Renomear Arquivos",
+    "contextoId" : null,
+    "tempoTotalMs" : 104,
+    "arquivosProcessados" : 22,
+    "itensDetectados" : 22,
+    "itensCorrigidos" : 22,
+    "registradoEm" : "2026-07-20T20:59:03.746307800Z",
+    "medidas" : {
+      "status" : "CONCLUIDO",
+      "conflitos" : 0,
+      "ignorados" : 0,
+      "pendentes" : 0
+    }
+  }, {
+    "tipo" : "Renomear Arquivos",
+    "contextoId" : null,
+    "tempoTotalMs" : 93,
+    "arquivosProcessados" : 13,
+    "itensDetectados" : 2,
+    "itensCorrigidos" : 2,
+    "registradoEm" : "2026-07-20T23:50:54.221644800Z",
+    "medidas" : {
+      "status" : "CONCLUIDO_COM_PENDENCIAS",
+      "conflitos" : 11,
+      "ignorados" : 0,
+      "pendentes" : 11
+    }
+  }, {
+    "tipo" : "Renomear Arquivos",
+    "contextoId" : null,
+    "tempoTotalMs" : 100,
+    "arquivosProcessados" : 13,
+    "itensDetectados" : 2,
+    "itensCorrigidos" : 2,
+    "registradoEm" : "2026-07-20T23:52:06.025039800Z",
+    "medidas" : {
+      "status" : "CONCLUIDO_COM_PENDENCIAS",
+      "conflitos" : 11,
+      "ignorados" : 0,
+      "pendentes" : 11
+    }
+  }, {
+    "tipo" : "Renomear Arquivos",
+    "contextoId" : null,
+    "tempoTotalMs" : 74,
+    "arquivosProcessados" : 13,
+    "itensDetectados" : 1,
+    "itensCorrigidos" : 1,
+    "registradoEm" : "2026-07-20T23:53:06.356364900Z",
+    "medidas" : {
+      "status" : "CONCLUIDO_COM_PENDENCIAS",
+      "conflitos" : 12,
+      "ignorados" : 0,
+      "pendentes" : 12
+    }
+  }, {
+    "tipo" : "Renomear Arquivos",
+    "contextoId" : null,
+    "tempoTotalMs" : 230,
+    "arquivosProcessados" : 13,
+    "itensDetectados" : 13,
+    "itensCorrigidos" : 13,
+    "registradoEm" : "2026-07-21T00:16:34.843390600Z",
+    "medidas" : {
+      "status" : "CONCLUIDO",
+      "conflitos" : 0,
+      "ignorados" : 0,
+      "pendentes" : 0
+    }
+  }, {
+    "tipo" : "Renomear Arquivos",
+    "contextoId" : null,
+    "tempoTotalMs" : 180,
+    "arquivosProcessados" : 13,
+    "itensDetectados" : 13,
+    "itensCorrigidos" : 13,
+    "registradoEm" : "2026-07-21T00:17:24.639295400Z",
+    "medidas" : {
+      "status" : "CONCLUIDO",
+      "conflitos" : 0,
+      "ignorados" : 0,
+      "pendentes" : 0
+    }
+  }, {
+    "tipo" : "Renomear Arquivos",
+    "contextoId" : null,
+    "tempoTotalMs" : 329,
+    "arquivosProcessados" : 26,
+    "itensDetectados" : 26,
+    "itensCorrigidos" : 26,
+    "registradoEm" : "2026-07-21T00:50:38.172351100Z",
+    "medidas" : {
+      "status" : "CONCLUIDO",
+      "conflitos" : 0,
+      "ignorados" : 0,
+      "pendentes" : 0
+    }
+  }, {
+    "tipo" : "Renomear Arquivos",
+    "contextoId" : null,
+    "tempoTotalMs" : 143,
+    "arquivosProcessados" : 26,
+    "itensDetectados" : 26,
+    "itensCorrigidos" : 26,
+    "registradoEm" : "2026-07-21T00:50:45.625409600Z",
+    "medidas" : {
+      "status" : "CONCLUIDO",
+      "conflitos" : 0,
+      "ignorados" : 0,
+      "pendentes" : 0
+    }
+  }, {
+    "tipo" : "Renomear Arquivos",
+    "contextoId" : null,
+    "tempoTotalMs" : 111,
+    "arquivosProcessados" : 6,
+    "itensDetectados" : 6,
+    "itensCorrigidos" : 6,
+    "registradoEm" : "2026-07-21T01:06:34.248755200Z",
+    "medidas" : {
+      "status" : "CONCLUIDO",
+      "conflitos" : 0,
+      "ignorados" : 0,
+      "pendentes" : 0
+    }
+  }, {
+    "tipo" : "Renomear Arquivos",
+    "contextoId" : null,
+    "tempoTotalMs" : 76,
+    "arquivosProcessados" : 6,
+    "itensDetectados" : 6,
+    "itensCorrigidos" : 6,
+    "registradoEm" : "2026-07-21T01:06:39.982804600Z",
+    "medidas" : {
+      "status" : "CONCLUIDO",
+      "conflitos" : 0,
+      "ignorados" : 0,
+      "pendentes" : 0
+    }
+  }, {
+    "tipo" : "Renomear Arquivos",
+    "contextoId" : null,
+    "tempoTotalMs" : 148,
+    "arquivosProcessados" : 26,
+    "itensDetectados" : 25,
+    "itensCorrigidos" : 25,
+    "registradoEm" : "2026-08-08T20:18:11.415675100Z",
+    "medidas" : {
+      "status" : "CONCLUIDO_COM_PENDENCIAS",
+      "conflitos" : 1,
+      "ignorados" : 0,
+      "pendentes" : 1
+    }
+  }, {
+    "tipo" : "Renomear Arquivos",
+    "contextoId" : null,
+    "tempoTotalMs" : 111,
+    "arquivosProcessados" : 26,
+    "itensDetectados" : 25,
+    "itensCorrigidos" : 25,
+    "registradoEm" : "2026-08-08T20:18:57.470459300Z",
+    "medidas" : {
+      "status" : "CONCLUIDO_COM_PENDENCIAS",
+      "conflitos" : 1,
+      "ignorados" : 0,
+      "pendentes" : 1
+    }
+  }, {
+    "tipo" : "Renomear Arquivos",
+    "contextoId" : null,
+    "tempoTotalMs" : 79,
+    "arquivosProcessados" : 13,
+    "itensDetectados" : 13,
+    "itensCorrigidos" : 13,
+    "registradoEm" : "2026-08-09T22:59:01.481302300Z",
+    "medidas" : {
+      "status" : "CONCLUIDO",
+      "conflitos" : 0,
+      "ignorados" : 0,
+      "pendentes" : 0
+    }
+  } ]
+}

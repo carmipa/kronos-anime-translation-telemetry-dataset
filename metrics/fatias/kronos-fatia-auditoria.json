@@ -1,0 +1,496 @@
+{
+  "fatia" : "auditoria",
+  "schemaVersion" : "2.0",
+  "operacoes" : [ {
+    "tipo" : "Auditoria de Conteudo (.ass)",
+    "contextoId" : null,
+    "tempoTotalMs" : 75,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T19:01:22.327031Z",
+    "medidas" : {
+      "anomalias" : 0,
+      "criticas" : 0
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo de Legendas",
+    "contextoId" : null,
+    "tempoTotalMs" : 30,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 9,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-29T15:11:01.657824500Z",
+    "medidas" : {
+      "modo" : "AMBAS",
+      "formatoOriginal" : "ASS",
+      "formatoTraduzido" : "ASS",
+      "anomalias" : 9,
+      "criticas" : 0
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo de Legendas",
+    "contextoId" : null,
+    "tempoTotalMs" : 22,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 9,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-29T15:11:01.800826100Z",
+    "medidas" : {
+      "modo" : "AMBAS",
+      "formatoOriginal" : "ASS",
+      "formatoTraduzido" : "ASS",
+      "anomalias" : 9,
+      "criticas" : 0
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo de Legendas",
+    "contextoId" : null,
+    "tempoTotalMs" : 17,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 9,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-29T15:11:01.891184600Z",
+    "medidas" : {
+      "modo" : "AMBAS",
+      "formatoOriginal" : "ASS",
+      "formatoTraduzido" : "ASS",
+      "anomalias" : 9,
+      "criticas" : 0
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo de Legendas",
+    "contextoId" : null,
+    "tempoTotalMs" : 24,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 9,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-29T15:11:02.003587800Z",
+    "medidas" : {
+      "modo" : "AMBAS",
+      "formatoOriginal" : "ASS",
+      "formatoTraduzido" : "ASS",
+      "anomalias" : 9,
+      "criticas" : 0
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo de Legendas",
+    "contextoId" : null,
+    "tempoTotalMs" : 30,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 9,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-29T15:11:02.106262300Z",
+    "medidas" : {
+      "modo" : "AMBAS",
+      "formatoOriginal" : "ASS",
+      "formatoTraduzido" : "ASS",
+      "anomalias" : 9,
+      "criticas" : 0
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo de Legendas",
+    "contextoId" : null,
+    "tempoTotalMs" : 20,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 9,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-29T15:11:02.235498800Z",
+    "medidas" : {
+      "modo" : "AMBAS",
+      "formatoOriginal" : "ASS",
+      "formatoTraduzido" : "ASS",
+      "anomalias" : 9,
+      "criticas" : 0
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo de Legendas",
+    "contextoId" : null,
+    "tempoTotalMs" : 19,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 9,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-29T15:11:02.340686300Z",
+    "medidas" : {
+      "modo" : "AMBAS",
+      "formatoOriginal" : "ASS",
+      "formatoTraduzido" : "ASS",
+      "anomalias" : 9,
+      "criticas" : 0
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo de Legendas",
+    "contextoId" : null,
+    "tempoTotalMs" : 22,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 9,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-29T15:11:02.438688100Z",
+    "medidas" : {
+      "modo" : "AMBAS",
+      "formatoOriginal" : "ASS",
+      "formatoTraduzido" : "ASS",
+      "anomalias" : 9,
+      "criticas" : 0
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo de Legendas",
+    "contextoId" : null,
+    "tempoTotalMs" : 17,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 1,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-29T15:11:02.528885400Z",
+    "medidas" : {
+      "modo" : "AMBAS",
+      "formatoOriginal" : "ASS",
+      "formatoTraduzido" : "ASS",
+      "anomalias" : 1,
+      "criticas" : 0
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo de Legendas",
+    "contextoId" : null,
+    "tempoTotalMs" : 18,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 9,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-29T15:11:02.622412600Z",
+    "medidas" : {
+      "modo" : "AMBAS",
+      "formatoOriginal" : "ASS",
+      "formatoTraduzido" : "ASS",
+      "anomalias" : 9,
+      "criticas" : 0
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo de Legendas",
+    "contextoId" : null,
+    "tempoTotalMs" : 18,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 9,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-29T15:11:02.712779800Z",
+    "medidas" : {
+      "modo" : "AMBAS",
+      "formatoOriginal" : "ASS",
+      "formatoTraduzido" : "ASS",
+      "anomalias" : 9,
+      "criticas" : 0
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo de Legendas",
+    "contextoId" : null,
+    "tempoTotalMs" : 28,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 9,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-29T15:11:02.828306600Z",
+    "medidas" : {
+      "modo" : "AMBAS",
+      "formatoOriginal" : "ASS",
+      "formatoTraduzido" : "ASS",
+      "anomalias" : 9,
+      "criticas" : 0
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo de Legendas",
+    "contextoId" : null,
+    "tempoTotalMs" : 22,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 1,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-29T15:11:02.972093600Z",
+    "medidas" : {
+      "modo" : "AMBAS",
+      "formatoOriginal" : "ASS",
+      "formatoTraduzido" : "ASS",
+      "anomalias" : 1,
+      "criticas" : 0
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo de Legendas",
+    "contextoId" : null,
+    "tempoTotalMs" : 24,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 1,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-29T15:11:03.068688100Z",
+    "medidas" : {
+      "modo" : "AMBAS",
+      "formatoOriginal" : "ASS",
+      "formatoTraduzido" : "ASS",
+      "anomalias" : 1,
+      "criticas" : 0
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo de Legendas",
+    "contextoId" : null,
+    "tempoTotalMs" : 14,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 1,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-29T15:11:03.162248300Z",
+    "medidas" : {
+      "modo" : "AMBAS",
+      "formatoOriginal" : "ASS",
+      "formatoTraduzido" : "ASS",
+      "anomalias" : 1,
+      "criticas" : 0
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo de Legendas",
+    "contextoId" : null,
+    "tempoTotalMs" : 21,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 2,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-29T15:11:03.256246800Z",
+    "medidas" : {
+      "modo" : "AMBAS",
+      "formatoOriginal" : "ASS",
+      "formatoTraduzido" : "ASS",
+      "anomalias" : 2,
+      "criticas" : 0
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo de Legendas",
+    "contextoId" : null,
+    "tempoTotalMs" : 21,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 1,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-29T15:11:03.356246600Z",
+    "medidas" : {
+      "modo" : "AMBAS",
+      "formatoOriginal" : "ASS",
+      "formatoTraduzido" : "ASS",
+      "anomalias" : 1,
+      "criticas" : 0
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo de Legendas",
+    "contextoId" : null,
+    "tempoTotalMs" : 12,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 1,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-29T15:11:03.438544300Z",
+    "medidas" : {
+      "modo" : "AMBAS",
+      "formatoOriginal" : "ASS",
+      "formatoTraduzido" : "ASS",
+      "anomalias" : 1,
+      "criticas" : 0
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo de Legendas",
+    "contextoId" : null,
+    "tempoTotalMs" : 14,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 1,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-29T15:11:03.524511200Z",
+    "medidas" : {
+      "modo" : "AMBAS",
+      "formatoOriginal" : "ASS",
+      "formatoTraduzido" : "ASS",
+      "anomalias" : 1,
+      "criticas" : 0
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo de Legendas",
+    "contextoId" : null,
+    "tempoTotalMs" : 20,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 1,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-29T15:11:03.659657700Z",
+    "medidas" : {
+      "modo" : "AMBAS",
+      "formatoOriginal" : "ASS",
+      "formatoTraduzido" : "ASS",
+      "anomalias" : 1,
+      "criticas" : 0
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo de Legendas",
+    "contextoId" : null,
+    "tempoTotalMs" : 14,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 1,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-29T15:11:03.755657200Z",
+    "medidas" : {
+      "modo" : "AMBAS",
+      "formatoOriginal" : "ASS",
+      "formatoTraduzido" : "ASS",
+      "anomalias" : 1,
+      "criticas" : 0
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo de Legendas",
+    "contextoId" : null,
+    "tempoTotalMs" : 15,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-29T15:11:03.839178500Z",
+    "medidas" : {
+      "modo" : "AMBAS",
+      "formatoOriginal" : "ASS",
+      "formatoTraduzido" : "ASS",
+      "anomalias" : 0,
+      "criticas" : 0
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo de Legendas",
+    "contextoId" : null,
+    "tempoTotalMs" : 17,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 9,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-29T15:11:50.848398Z",
+    "medidas" : {
+      "modo" : "AMBAS",
+      "formatoOriginal" : "ASS",
+      "formatoTraduzido" : "ASS",
+      "anomalias" : 9,
+      "criticas" : 0
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo de Legendas",
+    "contextoId" : null,
+    "tempoTotalMs" : 59,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 41,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-30T14:54:46.423790600Z",
+    "medidas" : {
+      "modo" : "ORIGINAL",
+      "formatoOriginal" : "ASS",
+      "anomalias" : 41,
+      "criticas" : 0
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo de Legendas",
+    "contextoId" : null,
+    "tempoTotalMs" : 28,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 25,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-08-06T12:17:50.997315200Z",
+    "medidas" : {
+      "modo" : "AMBAS",
+      "formatoOriginal" : "ASS",
+      "formatoTraduzido" : "ASS",
+      "anomalias" : 25,
+      "criticas" : 0
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo de Legendas",
+    "contextoId" : null,
+    "tempoTotalMs" : 15,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 25,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-08-06T12:18:11.055113800Z",
+    "medidas" : {
+      "modo" : "AMBAS",
+      "formatoOriginal" : "ASS",
+      "formatoTraduzido" : "ASS",
+      "anomalias" : 25,
+      "criticas" : 0
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo de Legendas",
+    "contextoId" : null,
+    "tempoTotalMs" : 27,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 25,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-08-06T13:19:47.061873200Z",
+    "medidas" : {
+      "modo" : "AMBAS",
+      "formatoOriginal" : "ASS",
+      "formatoTraduzido" : "ASS",
+      "anomalias" : 25,
+      "criticas" : 0
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo de Legendas",
+    "contextoId" : null,
+    "tempoTotalMs" : 17,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 25,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-08-06T13:23:11.599023900Z",
+    "medidas" : {
+      "modo" : "AMBAS",
+      "formatoOriginal" : "ASS",
+      "formatoTraduzido" : "ASS",
+      "anomalias" : 25,
+      "criticas" : 0
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo de Legendas",
+    "contextoId" : null,
+    "tempoTotalMs" : 42,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 25,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-08-06T13:26:41.346663600Z",
+    "medidas" : {
+      "modo" : "AMBAS",
+      "formatoOriginal" : "ASS",
+      "formatoTraduzido" : "ASS",
+      "anomalias" : 25,
+      "criticas" : 0
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo de Legendas",
+    "contextoId" : null,
+    "tempoTotalMs" : 111,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 2,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-08-11T19:58:23.415017262Z",
+    "medidas" : {
+      "modo" : "AMBAS",
+      "formatoOriginal" : "ASS",
+      "formatoTraduzido" : "ASS",
+      "anomalias" : 2,
+      "criticas" : 0
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo de Legendas",
+    "contextoId" : null,
+    "tempoTotalMs" : 88,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 2,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-08-11T19:58:31.376647470Z",
+    "medidas" : {
+      "modo" : "AMBAS",
+      "formatoOriginal" : "ASS",
+      "formatoTraduzido" : "ASS",
+      "anomalias" : 2,
+      "criticas" : 0
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo de Legendas",
+    "contextoId" : null,
+    "tempoTotalMs" : 70,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 2,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-08-11T19:58:40.749150223Z",
+    "medidas" : {
+      "modo" : "AMBAS",
+      "formatoOriginal" : "ASS",
+      "formatoTraduzido" : "ASS",
+      "anomalias" : 2,
+      "criticas" : 0
+    }
+  } ]
+}

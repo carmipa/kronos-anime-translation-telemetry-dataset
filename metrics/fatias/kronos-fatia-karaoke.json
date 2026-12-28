@@ -1,0 +1,2173 @@
+{
+  "fatia" : "karaoke",
+  "schemaVersion" : "2.0",
+  "operacoes" : [ {
+    "tipo" : "Tradução de Karaokê (LLM)",
+    "contextoId" : null,
+    "tempoTotalMs" : 22863,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 34,
+    "itensCorrigidos" : 34,
+    "registradoEm" : "2026-09-21T13:19:23.248653500Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Tradução de Karaokê (LLM)",
+    "contextoId" : null,
+    "tempoTotalMs" : 9045,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 550,
+    "itensCorrigidos" : 550,
+    "registradoEm" : "2026-09-21T13:21:36.507841300Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "NOVO_KARAOKE",
+    "contextoId" : null,
+    "tempoTotalMs" : 182,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 1260,
+    "itensCorrigidos" : 11,
+    "registradoEm" : "2026-09-21T15:55:50.515046700Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Karaokê Simples",
+    "contextoId" : null,
+    "tempoTotalMs" : 182,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 2,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-09-21T15:55:51.707267200Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "NOVO_KARAOKE",
+    "contextoId" : null,
+    "tempoTotalMs" : 129,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 30,
+    "itensCorrigidos" : 15,
+    "registradoEm" : "2026-09-21T17:00:27.413146300Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Karaokê Simples",
+    "contextoId" : null,
+    "tempoTotalMs" : 129,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 2,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-09-21T17:00:27.782000200Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Tradução de Karaokê (LLM)",
+    "contextoId" : null,
+    "tempoTotalMs" : 19158,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 34,
+    "itensCorrigidos" : 34,
+    "registradoEm" : "2026-09-21T21:21:01.560620200Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "NOVO_KARAOKE",
+    "contextoId" : null,
+    "tempoTotalMs" : 44,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 185,
+    "itensCorrigidos" : 31,
+    "registradoEm" : "2026-09-21T21:21:05.224227100Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Karaokê Simples",
+    "contextoId" : null,
+    "tempoTotalMs" : 44,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 1,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-09-21T21:21:05.293520400Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Tradução de Karaokê (LLM)",
+    "contextoId" : null,
+    "tempoTotalMs" : 11276,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 34,
+    "itensCorrigidos" : 34,
+    "registradoEm" : "2026-09-21T22:17:06.937414100Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "NOVO_KARAOKE",
+    "contextoId" : null,
+    "tempoTotalMs" : 128,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 185,
+    "itensCorrigidos" : 31,
+    "registradoEm" : "2026-09-21T22:17:13.251933Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Karaokê Simples",
+    "contextoId" : null,
+    "tempoTotalMs" : 128,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 4,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-09-21T22:17:13.451027700Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Tradução de Karaokê (LLM)",
+    "contextoId" : null,
+    "tempoTotalMs" : 11421,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 34,
+    "itensCorrigidos" : 34,
+    "registradoEm" : "2026-09-21T22:44:58.551325700Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "NOVO_KARAOKE",
+    "contextoId" : null,
+    "tempoTotalMs" : 132,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 185,
+    "itensCorrigidos" : 31,
+    "registradoEm" : "2026-09-21T22:45:04.721550900Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Karaokê Simples",
+    "contextoId" : null,
+    "tempoTotalMs" : 132,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 3,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-09-21T22:45:04.910828400Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Tradução de Karaokê (LLM)",
+    "contextoId" : null,
+    "tempoTotalMs" : 11143,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 34,
+    "itensCorrigidos" : 34,
+    "registradoEm" : "2026-09-21T23:01:27.074941300Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "NOVO_KARAOKE",
+    "contextoId" : null,
+    "tempoTotalMs" : 107,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 185,
+    "itensCorrigidos" : 31,
+    "registradoEm" : "2026-09-21T23:01:33.499009500Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Karaokê Simples",
+    "contextoId" : null,
+    "tempoTotalMs" : 107,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 3,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-09-21T23:01:33.677072200Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Tradução de Karaokê (LLM)",
+    "contextoId" : null,
+    "tempoTotalMs" : 11171,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 34,
+    "itensCorrigidos" : 34,
+    "registradoEm" : "2026-09-21T23:13:12.295044300Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "NOVO_KARAOKE",
+    "contextoId" : null,
+    "tempoTotalMs" : 149,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 185,
+    "itensCorrigidos" : 31,
+    "registradoEm" : "2026-09-21T23:13:18.718519700Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Karaokê Simples",
+    "contextoId" : null,
+    "tempoTotalMs" : 149,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 4,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-09-21T23:13:18.930921300Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Tradução de Karaokê (LLM)",
+    "contextoId" : null,
+    "tempoTotalMs" : 11998,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 34,
+    "itensCorrigidos" : 34,
+    "registradoEm" : "2026-09-22T00:01:41.981073500Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "NOVO_KARAOKE",
+    "contextoId" : null,
+    "tempoTotalMs" : 8435,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 185,
+    "itensCorrigidos" : 31,
+    "registradoEm" : "2026-09-22T00:01:55.752562100Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Karaokê Simples",
+    "contextoId" : null,
+    "tempoTotalMs" : 8435,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 4,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-09-22T00:01:56.810165600Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Tradução de Karaokê (LLM)",
+    "contextoId" : null,
+    "tempoTotalMs" : 27876,
+    "arquivosProcessados" : 2,
+    "itensDetectados" : 72,
+    "itensCorrigidos" : 72,
+    "registradoEm" : "2026-09-24T15:41:55.530313300Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "NOVO_KARAOKE",
+    "contextoId" : null,
+    "tempoTotalMs" : 17944,
+    "arquivosProcessados" : 2,
+    "itensDetectados" : 363,
+    "itensCorrigidos" : 70,
+    "registradoEm" : "2026-09-24T15:42:45.237534100Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Karaokê Simples",
+    "contextoId" : null,
+    "tempoTotalMs" : 17944,
+    "arquivosProcessados" : 2,
+    "itensDetectados" : 9,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-09-24T15:42:46.288055100Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Tradução de Karaokê (LLM)",
+    "contextoId" : null,
+    "tempoTotalMs" : 10058,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 34,
+    "itensCorrigidos" : 34,
+    "registradoEm" : "2026-09-24T15:44:22.055861600Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Tradução de Karaokê (LLM)",
+    "contextoId" : null,
+    "tempoTotalMs" : 3482,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 550,
+    "itensCorrigidos" : 550,
+    "registradoEm" : "2026-09-24T15:46:06.060116800Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "NOVO_KARAOKE",
+    "contextoId" : null,
+    "tempoTotalMs" : 1070,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 1260,
+    "itensCorrigidos" : 11,
+    "registradoEm" : "2026-09-24T15:46:09.585783Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Karaokê Simples",
+    "contextoId" : null,
+    "tempoTotalMs" : 1070,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 2,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-09-24T15:46:09.631752400Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Tradução de Karaokê (LLM)",
+    "contextoId" : null,
+    "tempoTotalMs" : 25107,
+    "arquivosProcessados" : 2,
+    "itensDetectados" : 55,
+    "itensCorrigidos" : 55,
+    "registradoEm" : "2026-09-24T15:46:46.636075600Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "NOVO_KARAOKE",
+    "contextoId" : null,
+    "tempoTotalMs" : 1320,
+    "arquivosProcessados" : 2,
+    "itensDetectados" : 103,
+    "itensCorrigidos" : 53,
+    "registradoEm" : "2026-09-24T15:46:51.924874200Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Karaokê Simples",
+    "contextoId" : null,
+    "tempoTotalMs" : 1320,
+    "arquivosProcessados" : 2,
+    "itensDetectados" : 3,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-09-24T15:46:51.975390900Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Tradução de Karaokê (LLM)",
+    "contextoId" : null,
+    "tempoTotalMs" : 12085,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 36,
+    "itensCorrigidos" : 36,
+    "registradoEm" : "2026-09-24T15:47:08.331604900Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "NOVO_KARAOKE",
+    "contextoId" : null,
+    "tempoTotalMs" : 20,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 86,
+    "itensCorrigidos" : 25,
+    "registradoEm" : "2026-09-24T15:47:12.190612900Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Karaokê Simples",
+    "contextoId" : null,
+    "tempoTotalMs" : 20,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 2,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-09-24T15:47:12.249596400Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "NOVO_KARAOKE",
+    "contextoId" : null,
+    "tempoTotalMs" : 2685,
+    "arquivosProcessados" : 2,
+    "itensDetectados" : 363,
+    "itensCorrigidos" : 70,
+    "registradoEm" : "2026-09-24T15:51:54.471299Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Karaokê Simples",
+    "contextoId" : null,
+    "tempoTotalMs" : 2685,
+    "arquivosProcessados" : 2,
+    "itensDetectados" : 2,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-09-24T15:51:55.531279800Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Tradução de Karaokê (LLM)",
+    "contextoId" : null,
+    "tempoTotalMs" : 17117,
+    "arquivosProcessados" : 2,
+    "itensDetectados" : 72,
+    "itensCorrigidos" : 72,
+    "registradoEm" : "2026-09-24T16:46:13.854513300Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "NOVO_KARAOKE",
+    "contextoId" : null,
+    "tempoTotalMs" : 17878,
+    "arquivosProcessados" : 2,
+    "itensDetectados" : 363,
+    "itensCorrigidos" : 70,
+    "registradoEm" : "2026-09-24T16:47:05.174303800Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Karaokê Simples",
+    "contextoId" : null,
+    "tempoTotalMs" : 17878,
+    "arquivosProcessados" : 2,
+    "itensDetectados" : 7,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-09-24T16:47:06.224047400Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Tradução de Karaokê (LLM)",
+    "contextoId" : null,
+    "tempoTotalMs" : 2753,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 550,
+    "itensCorrigidos" : 550,
+    "registradoEm" : "2026-09-24T16:47:22.134165100Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "NOVO_KARAOKE",
+    "contextoId" : null,
+    "tempoTotalMs" : 50,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 1260,
+    "itensCorrigidos" : 11,
+    "registradoEm" : "2026-09-24T16:47:25.488872500Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Karaokê Simples",
+    "contextoId" : null,
+    "tempoTotalMs" : 50,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-09-24T16:47:25.543137800Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Tradução de Karaokê (LLM)",
+    "contextoId" : null,
+    "tempoTotalMs" : 9031,
+    "arquivosProcessados" : 2,
+    "itensDetectados" : 55,
+    "itensCorrigidos" : 55,
+    "registradoEm" : "2026-09-24T16:47:37.324699Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "NOVO_KARAOKE",
+    "contextoId" : null,
+    "tempoTotalMs" : 1242,
+    "arquivosProcessados" : 2,
+    "itensDetectados" : 105,
+    "itensCorrigidos" : 53,
+    "registradoEm" : "2026-09-24T16:47:42.132375200Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Karaokê Simples",
+    "contextoId" : null,
+    "tempoTotalMs" : 1242,
+    "arquivosProcessados" : 2,
+    "itensDetectados" : 1,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-09-24T16:47:42.178927100Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Tradução de Karaokê (LLM)",
+    "contextoId" : null,
+    "tempoTotalMs" : 5076,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 36,
+    "itensCorrigidos" : 36,
+    "registradoEm" : "2026-09-24T16:47:48.813166900Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "NOVO_KARAOKE",
+    "contextoId" : null,
+    "tempoTotalMs" : 21,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 86,
+    "itensCorrigidos" : 25,
+    "registradoEm" : "2026-09-24T16:47:49.712898500Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Karaokê Simples",
+    "contextoId" : null,
+    "tempoTotalMs" : 21,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-09-24T16:47:49.771817Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Tradução de Karaokê (LLM)",
+    "contextoId" : null,
+    "tempoTotalMs" : 14904,
+    "arquivosProcessados" : 2,
+    "itensDetectados" : 72,
+    "itensCorrigidos" : 72,
+    "registradoEm" : "2026-09-24T17:05:59.765748200Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "NOVO_KARAOKE",
+    "contextoId" : null,
+    "tempoTotalMs" : 19065,
+    "arquivosProcessados" : 2,
+    "itensDetectados" : 363,
+    "itensCorrigidos" : 70,
+    "registradoEm" : "2026-09-24T17:06:23.161496100Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Karaokê Simples",
+    "contextoId" : null,
+    "tempoTotalMs" : 19065,
+    "arquivosProcessados" : 2,
+    "itensDetectados" : 7,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-09-24T17:06:24.221945200Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Tradução de Karaokê (LLM)",
+    "contextoId" : null,
+    "tempoTotalMs" : 2800,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 550,
+    "itensCorrigidos" : 550,
+    "registradoEm" : "2026-09-24T17:06:30.485616400Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "NOVO_KARAOKE",
+    "contextoId" : null,
+    "tempoTotalMs" : 58,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 1260,
+    "itensCorrigidos" : 11,
+    "registradoEm" : "2026-09-24T17:06:33.672459800Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Karaokê Simples",
+    "contextoId" : null,
+    "tempoTotalMs" : 58,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-09-24T17:06:33.718608500Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Tradução de Karaokê (LLM)",
+    "contextoId" : null,
+    "tempoTotalMs" : 9299,
+    "arquivosProcessados" : 2,
+    "itensDetectados" : 55,
+    "itensCorrigidos" : 55,
+    "registradoEm" : "2026-09-24T17:06:45.701733800Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "NOVO_KARAOKE",
+    "contextoId" : null,
+    "tempoTotalMs" : 1270,
+    "arquivosProcessados" : 2,
+    "itensDetectados" : 105,
+    "itensCorrigidos" : 53,
+    "registradoEm" : "2026-09-24T17:06:50.212124500Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Karaokê Simples",
+    "contextoId" : null,
+    "tempoTotalMs" : 1270,
+    "arquivosProcessados" : 2,
+    "itensDetectados" : 1,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-09-24T17:06:50.258346800Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Tradução de Karaokê (LLM)",
+    "contextoId" : null,
+    "tempoTotalMs" : 5158,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 36,
+    "itensCorrigidos" : 36,
+    "registradoEm" : "2026-09-24T17:06:56.911248900Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "NOVO_KARAOKE",
+    "contextoId" : null,
+    "tempoTotalMs" : 20,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 86,
+    "itensCorrigidos" : 25,
+    "registradoEm" : "2026-09-24T17:06:57.711313200Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Karaokê Simples",
+    "contextoId" : null,
+    "tempoTotalMs" : 20,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-09-24T17:06:57.763185Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "NOVO_KARAOKE",
+    "contextoId" : null,
+    "tempoTotalMs" : 2603,
+    "arquivosProcessados" : 2,
+    "itensDetectados" : 363,
+    "itensCorrigidos" : 70,
+    "registradoEm" : "2026-09-24T17:07:48.874533900Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Karaokê Simples",
+    "contextoId" : null,
+    "tempoTotalMs" : 2603,
+    "arquivosProcessados" : 2,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-09-24T17:07:49.919734900Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Tradução de Karaokê (LLM)",
+    "contextoId" : null,
+    "tempoTotalMs" : 35710,
+    "arquivosProcessados" : 2,
+    "itensDetectados" : 72,
+    "itensCorrigidos" : 71,
+    "registradoEm" : "2026-09-24T17:30:49.295569200Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Tradução de Karaokê (LLM)",
+    "contextoId" : null,
+    "tempoTotalMs" : 5974,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 550,
+    "itensCorrigidos" : 550,
+    "registradoEm" : "2026-09-24T17:30:58.588528300Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Tradução de Karaokê (LLM)",
+    "contextoId" : null,
+    "tempoTotalMs" : 23821,
+    "arquivosProcessados" : 2,
+    "itensDetectados" : 55,
+    "itensCorrigidos" : 55,
+    "registradoEm" : "2026-09-24T17:31:25.742672300Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Tradução de Karaokê (LLM)",
+    "contextoId" : null,
+    "tempoTotalMs" : 11460,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 36,
+    "itensCorrigidos" : 36,
+    "registradoEm" : "2026-09-24T17:31:39.197085900Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Tradução de Karaokê (LLM)",
+    "contextoId" : null,
+    "tempoTotalMs" : 1750,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 216,
+    "itensCorrigidos" : 216,
+    "registradoEm" : "2026-09-24T17:31:45.405755100Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Tradução de Karaokê (LLM)",
+    "contextoId" : null,
+    "tempoTotalMs" : 23865,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 50,
+    "itensCorrigidos" : 50,
+    "registradoEm" : "2026-09-24T18:04:25.882414900Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "NOVO_KARAOKE",
+    "contextoId" : null,
+    "tempoTotalMs" : 1944,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 86,
+    "itensCorrigidos" : 25,
+    "registradoEm" : "2026-09-24T18:04:29.807823200Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Karaokê Simples",
+    "contextoId" : null,
+    "tempoTotalMs" : 1944,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-09-24T18:04:29.871627Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Tradução de Karaokê (LLM)",
+    "contextoId" : null,
+    "tempoTotalMs" : 44764,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 104,
+    "itensCorrigidos" : 104,
+    "registradoEm" : "2026-09-24T18:05:15.446272300Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "NOVO_KARAOKE",
+    "contextoId" : null,
+    "tempoTotalMs" : 806,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 206,
+    "itensCorrigidos" : 51,
+    "registradoEm" : "2026-09-24T18:05:20.409840500Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Karaokê Simples",
+    "contextoId" : null,
+    "tempoTotalMs" : 806,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-09-24T18:05:20.451373300Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Tradução de Karaokê (LLM)",
+    "contextoId" : null,
+    "tempoTotalMs" : 20828,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 48,
+    "itensCorrigidos" : 48,
+    "registradoEm" : "2026-09-24T18:05:43.227737800Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "NOVO_KARAOKE",
+    "contextoId" : null,
+    "tempoTotalMs" : 1631,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 96,
+    "itensCorrigidos" : 24,
+    "registradoEm" : "2026-09-24T18:05:46.538718600Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Karaokê Simples",
+    "contextoId" : null,
+    "tempoTotalMs" : 1631,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-09-24T18:05:46.580339600Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Tradução de Karaokê (LLM)",
+    "contextoId" : null,
+    "tempoTotalMs" : 24767,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 50,
+    "itensCorrigidos" : 50,
+    "registradoEm" : "2026-09-24T18:20:56.780041900Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "NOVO_KARAOKE",
+    "contextoId" : null,
+    "tempoTotalMs" : 2231,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 86,
+    "itensCorrigidos" : 25,
+    "registradoEm" : "2026-09-24T18:21:03.387934100Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Karaokê Simples",
+    "contextoId" : null,
+    "tempoTotalMs" : 2231,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-09-24T18:21:03.499857Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Tradução de Karaokê (LLM)",
+    "contextoId" : null,
+    "tempoTotalMs" : 32728,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 104,
+    "itensCorrigidos" : 104,
+    "registradoEm" : "2026-09-24T18:21:39.016592500Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "NOVO_KARAOKE",
+    "contextoId" : null,
+    "tempoTotalMs" : 1504,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 206,
+    "itensCorrigidos" : 51,
+    "registradoEm" : "2026-09-24T18:21:43.615901200Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Karaokê Simples",
+    "contextoId" : null,
+    "tempoTotalMs" : 1504,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 1,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-09-24T18:21:43.674533Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Tradução de Karaokê (LLM)",
+    "contextoId" : null,
+    "tempoTotalMs" : 14513,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 48,
+    "itensCorrigidos" : 48,
+    "registradoEm" : "2026-09-24T18:21:59.423011300Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "NOVO_KARAOKE",
+    "contextoId" : null,
+    "tempoTotalMs" : 2253,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 98,
+    "itensCorrigidos" : 27,
+    "registradoEm" : "2026-09-24T18:22:06.357023700Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Karaokê Simples",
+    "contextoId" : null,
+    "tempoTotalMs" : 2253,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-09-24T18:22:06.410839900Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Tradução de Karaokê (LLM)",
+    "contextoId" : null,
+    "tempoTotalMs" : 17454,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 50,
+    "itensCorrigidos" : 50,
+    "registradoEm" : "2026-09-24T18:34:15.729763900Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "NOVO_KARAOKE",
+    "contextoId" : null,
+    "tempoTotalMs" : 2069,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 86,
+    "itensCorrigidos" : 25,
+    "registradoEm" : "2026-09-24T18:34:19.581353Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Karaokê Simples",
+    "contextoId" : null,
+    "tempoTotalMs" : 2069,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-09-24T18:34:19.654900100Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Tradução de Karaokê (LLM)",
+    "contextoId" : null,
+    "tempoTotalMs" : 31945,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 104,
+    "itensCorrigidos" : 104,
+    "registradoEm" : "2026-09-24T18:34:52.270068300Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "NOVO_KARAOKE",
+    "contextoId" : null,
+    "tempoTotalMs" : 810,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 206,
+    "itensCorrigidos" : 51,
+    "registradoEm" : "2026-09-24T18:34:56.795555700Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Karaokê Simples",
+    "contextoId" : null,
+    "tempoTotalMs" : 810,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 1,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-09-24T18:34:56.840034200Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Tradução de Karaokê (LLM)",
+    "contextoId" : null,
+    "tempoTotalMs" : 16275,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 54,
+    "itensCorrigidos" : 54,
+    "registradoEm" : "2026-09-24T18:35:15.110519300Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "NOVO_KARAOKE",
+    "contextoId" : null,
+    "tempoTotalMs" : 2135,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 98,
+    "itensCorrigidos" : 27,
+    "registradoEm" : "2026-09-24T18:35:20.101976200Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Karaokê Simples",
+    "contextoId" : null,
+    "tempoTotalMs" : 2135,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-09-24T18:35:20.166979800Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Tradução de Karaokê (LLM)",
+    "contextoId" : null,
+    "tempoTotalMs" : 22374,
+    "arquivosProcessados" : 2,
+    "itensDetectados" : 73,
+    "itensCorrigidos" : 73,
+    "registradoEm" : "2026-09-24T18:35:43.482334900Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "NOVO_KARAOKE",
+    "contextoId" : null,
+    "tempoTotalMs" : 18214,
+    "arquivosProcessados" : 2,
+    "itensDetectados" : 363,
+    "itensCorrigidos" : 70,
+    "registradoEm" : "2026-09-24T18:36:05.101907500Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Karaokê Simples",
+    "contextoId" : null,
+    "tempoTotalMs" : 18214,
+    "arquivosProcessados" : 2,
+    "itensDetectados" : 7,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-09-24T18:36:06.161830700Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Tradução de Karaokê (LLM)",
+    "contextoId" : null,
+    "tempoTotalMs" : 7430,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 550,
+    "itensCorrigidos" : 550,
+    "registradoEm" : "2026-09-24T18:36:15.581073600Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "NOVO_KARAOKE",
+    "contextoId" : null,
+    "tempoTotalMs" : 1166,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 1260,
+    "itensCorrigidos" : 11,
+    "registradoEm" : "2026-09-24T18:36:18.586458500Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Karaokê Simples",
+    "contextoId" : null,
+    "tempoTotalMs" : 1166,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-09-24T18:36:19.642510200Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Tradução de Karaokê (LLM)",
+    "contextoId" : null,
+    "tempoTotalMs" : 23493,
+    "arquivosProcessados" : 2,
+    "itensDetectados" : 55,
+    "itensCorrigidos" : 55,
+    "registradoEm" : "2026-09-24T18:36:46.076294600Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "NOVO_KARAOKE",
+    "contextoId" : null,
+    "tempoTotalMs" : 1577,
+    "arquivosProcessados" : 2,
+    "itensDetectados" : 105,
+    "itensCorrigidos" : 53,
+    "registradoEm" : "2026-09-24T18:36:49.873978100Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Karaokê Simples",
+    "contextoId" : null,
+    "tempoTotalMs" : 1577,
+    "arquivosProcessados" : 2,
+    "itensDetectados" : 1,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-09-24T18:36:49.925938900Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Tradução de Karaokê (LLM)",
+    "contextoId" : null,
+    "tempoTotalMs" : 2267,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 50,
+    "itensCorrigidos" : 50,
+    "registradoEm" : "2026-09-24T18:36:53.392388300Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "NOVO_KARAOKE",
+    "contextoId" : null,
+    "tempoTotalMs" : 36,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 86,
+    "itensCorrigidos" : 25,
+    "registradoEm" : "2026-09-24T18:36:57.115325200Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Karaokê Simples",
+    "contextoId" : null,
+    "tempoTotalMs" : 36,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-09-24T18:36:57.169573100Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Tradução de Karaokê (LLM)",
+    "contextoId" : null,
+    "tempoTotalMs" : 17630,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 50,
+    "itensCorrigidos" : 50,
+    "registradoEm" : "2026-09-24T21:14:37.147058600Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "NOVO_KARAOKE",
+    "contextoId" : null,
+    "tempoTotalMs" : 355,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 86,
+    "itensCorrigidos" : 25,
+    "registradoEm" : "2026-09-24T21:14:39.332284300Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Karaokê Simples",
+    "contextoId" : null,
+    "tempoTotalMs" : 355,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-09-24T21:14:40.002084200Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Tradução de Karaokê (LLM)",
+    "contextoId" : null,
+    "tempoTotalMs" : 15992,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 54,
+    "itensCorrigidos" : 54,
+    "registradoEm" : "2026-09-24T21:14:57.893742300Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "NOVO_KARAOKE",
+    "contextoId" : null,
+    "tempoTotalMs" : 320,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 98,
+    "itensCorrigidos" : 27,
+    "registradoEm" : "2026-09-24T21:15:01.427268600Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Karaokê Simples",
+    "contextoId" : null,
+    "tempoTotalMs" : 320,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-09-24T21:15:01.478324800Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Tradução de Karaokê (LLM)",
+    "contextoId" : null,
+    "tempoTotalMs" : 31082,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 104,
+    "itensCorrigidos" : 104,
+    "registradoEm" : "2026-09-24T21:15:35.046607100Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "NOVO_KARAOKE",
+    "contextoId" : null,
+    "tempoTotalMs" : 344,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 206,
+    "itensCorrigidos" : 51,
+    "registradoEm" : "2026-09-24T21:15:40.025623900Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Karaokê Simples",
+    "contextoId" : null,
+    "tempoTotalMs" : 344,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 1,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-09-24T21:15:40.074417600Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Tradução de Karaokê (LLM)",
+    "contextoId" : null,
+    "tempoTotalMs" : 39342,
+    "arquivosProcessados" : 6,
+    "itensDetectados" : 103,
+    "itensCorrigidos" : 103,
+    "registradoEm" : "2026-10-09T15:23:42.912953800Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Tradução de Karaokê (LLM)",
+    "contextoId" : null,
+    "tempoTotalMs" : 64915,
+    "arquivosProcessados" : 11,
+    "itensDetectados" : 6266,
+    "itensCorrigidos" : 6266,
+    "registradoEm" : "2026-10-09T15:25:36.237860Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Tradução de Karaokê (LLM)",
+    "contextoId" : null,
+    "tempoTotalMs" : 22381,
+    "arquivosProcessados" : 12,
+    "itensDetectados" : 231,
+    "itensCorrigidos" : 231,
+    "registradoEm" : "2026-10-09T15:26:02.057115700Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Tradução de Karaokê (LLM)",
+    "contextoId" : null,
+    "tempoTotalMs" : 85,
+    "arquivosProcessados" : 6,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-10-09T15:26:15.293978500Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Tradução de Karaokê (LLM)",
+    "contextoId" : null,
+    "tempoTotalMs" : 228993,
+    "arquivosProcessados" : 22,
+    "itensDetectados" : 741,
+    "itensCorrigidos" : 741,
+    "registradoEm" : "2026-10-09T15:30:07.191474900Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Tradução de Karaokê (LLM)",
+    "contextoId" : null,
+    "tempoTotalMs" : 331687,
+    "arquivosProcessados" : 47,
+    "itensDetectados" : 2124,
+    "itensCorrigidos" : 2124,
+    "registradoEm" : "2026-10-09T15:35:52.165701700Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Tradução de Karaokê (LLM)",
+    "contextoId" : null,
+    "tempoTotalMs" : 331661,
+    "arquivosProcessados" : 50,
+    "itensDetectados" : 2234,
+    "itensCorrigidos" : 2234,
+    "registradoEm" : "2026-10-09T15:41:33.148481100Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Tradução de Karaokê (LLM)",
+    "contextoId" : null,
+    "tempoTotalMs" : 234495,
+    "arquivosProcessados" : 23,
+    "itensDetectados" : 683,
+    "itensCorrigidos" : 613,
+    "registradoEm" : "2026-10-09T15:45:37.628273300Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Tradução de Karaokê (LLM)",
+    "contextoId" : null,
+    "tempoTotalMs" : 162871,
+    "arquivosProcessados" : 15,
+    "itensDetectados" : 823,
+    "itensCorrigidos" : 823,
+    "registradoEm" : "2026-10-09T15:48:29.275901400Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Tradução de Karaokê (LLM)",
+    "contextoId" : null,
+    "tempoTotalMs" : 33062,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 58,
+    "itensCorrigidos" : 58,
+    "registradoEm" : "2026-10-09T15:49:05.827643900Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Tradução de Karaokê (LLM)",
+    "contextoId" : null,
+    "tempoTotalMs" : 22766,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 53,
+    "itensCorrigidos" : 53,
+    "registradoEm" : "2026-10-09T15:49:42.139231400Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Tradução de Karaokê (LLM)",
+    "contextoId" : null,
+    "tempoTotalMs" : 155216,
+    "arquivosProcessados" : 13,
+    "itensDetectados" : 851,
+    "itensCorrigidos" : 850,
+    "registradoEm" : "2026-10-09T15:52:30.129731Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Tradução de Karaokê (LLM)",
+    "contextoId" : null,
+    "tempoTotalMs" : 81106,
+    "arquivosProcessados" : 23,
+    "itensDetectados" : 683,
+    "itensCorrigidos" : 683,
+    "registradoEm" : "2026-10-09T16:50:12.103441300Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Tradução de Karaokê (LLM)",
+    "contextoId" : null,
+    "tempoTotalMs" : 28038,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 31,
+    "itensCorrigidos" : 31,
+    "registradoEm" : "2026-10-10T12:58:43.264476Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Tradução de Karaokê (LLM)",
+    "contextoId" : null,
+    "tempoTotalMs" : 8261,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 31,
+    "itensCorrigidos" : 31,
+    "registradoEm" : "2026-10-10T12:58:53.580921700Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Tradução de Karaokê (LLM)",
+    "contextoId" : null,
+    "tempoTotalMs" : 8649,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 31,
+    "itensCorrigidos" : 31,
+    "registradoEm" : "2026-10-10T12:59:04.046462800Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Tradução de Karaokê (LLM)",
+    "contextoId" : null,
+    "tempoTotalMs" : 14091,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 43,
+    "itensCorrigidos" : 43,
+    "registradoEm" : "2026-10-10T12:59:19.564437100Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Tradução de Karaokê (LLM)",
+    "contextoId" : null,
+    "tempoTotalMs" : 8305,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 31,
+    "itensCorrigidos" : 31,
+    "registradoEm" : "2026-10-10T12:59:35.142076400Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Tradução de Karaokê (LLM)",
+    "contextoId" : null,
+    "tempoTotalMs" : 9613,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 28,
+    "itensCorrigidos" : 28,
+    "registradoEm" : "2026-10-10T12:59:46.519115100Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Tradução de Karaokê (LLM)",
+    "contextoId" : null,
+    "tempoTotalMs" : 20925,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 31,
+    "itensCorrigidos" : 31,
+    "registradoEm" : "2026-10-10T13:14:29.945350100Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Tradução de Karaokê (LLM)",
+    "contextoId" : null,
+    "tempoTotalMs" : 1753,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 31,
+    "itensCorrigidos" : 31,
+    "registradoEm" : "2026-10-10T13:14:40.887976100Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Tradução de Karaokê (LLM)",
+    "contextoId" : null,
+    "tempoTotalMs" : 40092,
+    "arquivosProcessados" : 2,
+    "itensDetectados" : 89,
+    "itensCorrigidos" : 88,
+    "registradoEm" : "2026-10-14T12:15:52.038469200Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Tradução de Karaokê (LLM)",
+    "contextoId" : null,
+    "tempoTotalMs" : 39612,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 68,
+    "itensCorrigidos" : 66,
+    "registradoEm" : "2026-10-14T16:58:53.330497800Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Tradução de Karaokê (LLM)",
+    "contextoId" : null,
+    "tempoTotalMs" : 22956,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 32,
+    "itensCorrigidos" : 32,
+    "registradoEm" : "2026-10-14T17:16:16.025017100Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Tradução de Karaokê (LLM)",
+    "contextoId" : null,
+    "tempoTotalMs" : 131773,
+    "arquivosProcessados" : 72,
+    "itensDetectados" : 1861,
+    "itensCorrigidos" : 1861,
+    "registradoEm" : "2026-12-16T23:45:01.291716900Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Tradução de Karaokê (LLM)",
+    "contextoId" : null,
+    "tempoTotalMs" : 10027,
+    "arquivosProcessados" : 72,
+    "itensDetectados" : 1861,
+    "itensCorrigidos" : 1861,
+    "registradoEm" : "2026-12-16T23:54:18.889819Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Tradução de Karaokê (LLM)",
+    "contextoId" : null,
+    "tempoTotalMs" : 5493,
+    "arquivosProcessados" : 36,
+    "itensDetectados" : 676,
+    "itensCorrigidos" : 676,
+    "registradoEm" : "2026-12-17T00:55:39.397325100Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Tradução de Karaokê (LLM)",
+    "contextoId" : null,
+    "tempoTotalMs" : 9081,
+    "arquivosProcessados" : 15,
+    "itensDetectados" : 49,
+    "itensCorrigidos" : 49,
+    "registradoEm" : "2026-12-17T00:55:51.476564600Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Tradução de Karaokê (LLM)",
+    "contextoId" : null,
+    "tempoTotalMs" : 232,
+    "arquivosProcessados" : 36,
+    "itensDetectados" : 676,
+    "itensCorrigidos" : 676,
+    "registradoEm" : "2026-12-17T00:56:15.307421200Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Tradução de Karaokê (LLM)",
+    "contextoId" : null,
+    "tempoTotalMs" : 37,
+    "arquivosProcessados" : 15,
+    "itensDetectados" : 49,
+    "itensCorrigidos" : 49,
+    "registradoEm" : "2026-12-17T00:56:19.430874600Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Tradução de Karaokê (LLM)",
+    "contextoId" : null,
+    "tempoTotalMs" : 4837,
+    "arquivosProcessados" : 15,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-12-17T10:46:47.068404200Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Tradução de Karaokê (LLM)",
+    "contextoId" : null,
+    "tempoTotalMs" : 46332,
+    "arquivosProcessados" : 15,
+    "itensDetectados" : 350,
+    "itensCorrigidos" : 350,
+    "registradoEm" : "2026-12-17T10:49:14.279401800Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Tradução de Karaokê (LLM)",
+    "contextoId" : null,
+    "tempoTotalMs" : 37878,
+    "arquivosProcessados" : 12,
+    "itensDetectados" : 86,
+    "itensCorrigidos" : 86,
+    "registradoEm" : "2026-12-22T04:54:27.680907400Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Tradução de Karaokê (LLM)",
+    "contextoId" : null,
+    "tempoTotalMs" : 5318,
+    "arquivosProcessados" : 12,
+    "itensDetectados" : 86,
+    "itensCorrigidos" : 86,
+    "registradoEm" : "2026-12-22T04:58:49.536244Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Tradução de Karaokê (LLM)",
+    "contextoId" : null,
+    "tempoTotalMs" : 54917,
+    "arquivosProcessados" : 3,
+    "itensDetectados" : 143,
+    "itensCorrigidos" : 143,
+    "registradoEm" : "2026-12-22T06:20:50.314438100Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Tradução de Karaokê (LLM)",
+    "contextoId" : null,
+    "tempoTotalMs" : 764,
+    "arquivosProcessados" : 3,
+    "itensDetectados" : 143,
+    "itensCorrigidos" : 143,
+    "registradoEm" : "2026-12-22T06:24:38.025624900Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Tradução de Karaokê (LLM)",
+    "contextoId" : null,
+    "tempoTotalMs" : 3991,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 8,
+    "itensCorrigidos" : 3,
+    "registradoEm" : "2026-12-22T07:12:21.990288600Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Tradução de Karaokê (LLM)",
+    "contextoId" : null,
+    "tempoTotalMs" : 7535,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 8,
+    "itensCorrigidos" : 7,
+    "registradoEm" : "2026-12-22T07:30:59.492554500Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Tradução de Karaokê (LLM)",
+    "contextoId" : null,
+    "tempoTotalMs" : 5002,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 8,
+    "itensCorrigidos" : 8,
+    "registradoEm" : "2026-12-22T07:49:50.833079Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Tradução de Karaokê (LLM)",
+    "contextoId" : null,
+    "tempoTotalMs" : 26,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 8,
+    "itensCorrigidos" : 8,
+    "registradoEm" : "2026-12-22T07:57:27.801455200Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Tradução de Karaokê (LLM)",
+    "contextoId" : null,
+    "tempoTotalMs" : 34013,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 38,
+    "itensCorrigidos" : 38,
+    "registradoEm" : "2026-12-22T08:00:20.165807900Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Tradução de Karaokê (LLM)",
+    "contextoId" : null,
+    "tempoTotalMs" : 163,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 38,
+    "itensCorrigidos" : 38,
+    "registradoEm" : "2026-12-22T08:05:23.387766600Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Tradução de Karaokê (LLM)",
+    "contextoId" : null,
+    "tempoTotalMs" : 33126,
+    "arquivosProcessados" : 4,
+    "itensDetectados" : 132,
+    "itensCorrigidos" : 132,
+    "registradoEm" : "2026-12-22T08:41:17.749440500Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Tradução de Karaokê (LLM)",
+    "contextoId" : null,
+    "tempoTotalMs" : 127,
+    "arquivosProcessados" : 4,
+    "itensDetectados" : 132,
+    "itensCorrigidos" : 132,
+    "registradoEm" : "2026-12-22T08:43:32.632046200Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Tradução de Karaokê (LLM)",
+    "contextoId" : null,
+    "tempoTotalMs" : 21805,
+    "arquivosProcessados" : 11,
+    "itensDetectados" : 6263,
+    "itensCorrigidos" : 6263,
+    "registradoEm" : "2026-08-20T15:30:17.392001500Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Tradução de Karaokê (LLM)",
+    "contextoId" : null,
+    "tempoTotalMs" : 6379,
+    "arquivosProcessados" : 12,
+    "itensDetectados" : 231,
+    "itensCorrigidos" : 231,
+    "registradoEm" : "2026-08-20T15:32:15.194182800Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Tradução de Karaokê (LLM)",
+    "contextoId" : null,
+    "tempoTotalMs" : 247471,
+    "arquivosProcessados" : 50,
+    "itensDetectados" : 1858,
+    "itensCorrigidos" : 1858,
+    "registradoEm" : "2026-08-20T19:24:12.384652500Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Tradução de Karaokê (LLM)",
+    "contextoId" : null,
+    "tempoTotalMs" : 373686,
+    "arquivosProcessados" : 22,
+    "itensDetectados" : 3042,
+    "itensCorrigidos" : 3029,
+    "registradoEm" : "2026-08-20T19:30:27.089613100Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Tradução de Karaokê (LLM)",
+    "contextoId" : null,
+    "tempoTotalMs" : 64546,
+    "arquivosProcessados" : 11,
+    "itensDetectados" : 6263,
+    "itensCorrigidos" : 6263,
+    "registradoEm" : "2026-08-20T20:26:53.024596900Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Tradução de Karaokê (LLM)",
+    "contextoId" : null,
+    "tempoTotalMs" : 23512,
+    "arquivosProcessados" : 12,
+    "itensDetectados" : 231,
+    "itensCorrigidos" : 231,
+    "registradoEm" : "2026-08-20T20:27:17.795309100Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Tradução de Karaokê (LLM)",
+    "contextoId" : null,
+    "tempoTotalMs" : 268280,
+    "arquivosProcessados" : 50,
+    "itensDetectados" : 1858,
+    "itensCorrigidos" : 1858,
+    "registradoEm" : "2026-08-20T20:31:47.358564Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Tradução de Karaokê (LLM)",
+    "contextoId" : null,
+    "tempoTotalMs" : 604081,
+    "arquivosProcessados" : 22,
+    "itensDetectados" : 3042,
+    "itensCorrigidos" : 3042,
+    "registradoEm" : "2026-08-20T20:41:52.704529200Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Tradução de Karaokê (LLM)",
+    "contextoId" : null,
+    "tempoTotalMs" : 22233,
+    "arquivosProcessados" : 22,
+    "itensDetectados" : 1005,
+    "itensCorrigidos" : 1005,
+    "registradoEm" : "2026-08-20T21:28:16.593752900Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Tradução de Karaokê (LLM)",
+    "contextoId" : null,
+    "tempoTotalMs" : 193642,
+    "arquivosProcessados" : 23,
+    "itensDetectados" : 683,
+    "itensCorrigidos" : 613,
+    "registradoEm" : "2026-08-23T01:20:38.648081700Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Tradução de Karaokê (LLM)",
+    "contextoId" : null,
+    "tempoTotalMs" : 511,
+    "arquivosProcessados" : 6,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-08-23T01:22:18.870336800Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Tradução de Karaokê (LLM)",
+    "contextoId" : null,
+    "tempoTotalMs" : 7,
+    "arquivosProcessados" : 0,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-08-23T01:25:24.742685Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Tradução de Karaokê (LLM)",
+    "contextoId" : null,
+    "tempoTotalMs" : 5,
+    "arquivosProcessados" : 0,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-08-23T01:25:25.816893600Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Tradução de Karaokê (LLM)",
+    "contextoId" : null,
+    "tempoTotalMs" : 5,
+    "arquivosProcessados" : 0,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-08-23T01:25:26.888277900Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Tradução de Karaokê (LLM)",
+    "contextoId" : null,
+    "tempoTotalMs" : 8,
+    "arquivosProcessados" : 0,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-08-23T01:25:27.552003700Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Tradução de Karaokê (LLM)",
+    "contextoId" : null,
+    "tempoTotalMs" : 7,
+    "arquivosProcessados" : 0,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-08-23T01:25:27.636033Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Tradução de Karaokê (LLM)",
+    "contextoId" : null,
+    "tempoTotalMs" : 5,
+    "arquivosProcessados" : 0,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-08-23T01:25:27.713492300Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Tradução de Karaokê (LLM)",
+    "contextoId" : null,
+    "tempoTotalMs" : 4,
+    "arquivosProcessados" : 0,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-08-23T01:25:27.789960400Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Tradução de Karaokê (LLM)",
+    "contextoId" : null,
+    "tempoTotalMs" : 5,
+    "arquivosProcessados" : 0,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-08-23T01:25:27.868519200Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Tradução de Karaokê (LLM)",
+    "contextoId" : null,
+    "tempoTotalMs" : 3,
+    "arquivosProcessados" : 0,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-08-23T01:25:27.941574600Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Tradução de Karaokê (LLM)",
+    "contextoId" : null,
+    "tempoTotalMs" : 7,
+    "arquivosProcessados" : 0,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-08-23T01:25:28.029842500Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Tradução de Karaokê (LLM)",
+    "contextoId" : null,
+    "tempoTotalMs" : 4,
+    "arquivosProcessados" : 0,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-08-23T01:25:28.119461700Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Tradução de Karaokê (LLM)",
+    "contextoId" : null,
+    "tempoTotalMs" : 6,
+    "arquivosProcessados" : 0,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-08-23T01:25:28.208737700Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Tradução de Karaokê (LLM)",
+    "contextoId" : null,
+    "tempoTotalMs" : 3,
+    "arquivosProcessados" : 0,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-08-23T01:25:28.287378400Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Tradução de Karaokê (LLM)",
+    "contextoId" : null,
+    "tempoTotalMs" : 4,
+    "arquivosProcessados" : 0,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-08-23T01:25:28.376026100Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Tradução de Karaokê (LLM)",
+    "contextoId" : null,
+    "tempoTotalMs" : 5,
+    "arquivosProcessados" : 0,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-08-23T01:25:28.451649800Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Tradução de Karaokê (LLM)",
+    "contextoId" : null,
+    "tempoTotalMs" : 6,
+    "arquivosProcessados" : 0,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-08-23T01:25:28.524404400Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "NOVO_KARAOKE",
+    "contextoId" : null,
+    "tempoTotalMs" : 3223,
+    "arquivosProcessados" : 13,
+    "itensDetectados" : 1700,
+    "itensCorrigidos" : 409,
+    "registradoEm" : "2026-07-15T00:35:01.053040500Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Tradução de Karaokê (LLM)",
+    "contextoId" : null,
+    "tempoTotalMs" : 69247,
+    "arquivosProcessados" : 13,
+    "itensDetectados" : 91,
+    "itensCorrigidos" : 74,
+    "registradoEm" : "2026-07-15T00:57:26.145364500Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Tradução de Karaokê (LLM)",
+    "contextoId" : null,
+    "tempoTotalMs" : 69249,
+    "arquivosProcessados" : 13,
+    "itensDetectados" : 91,
+    "itensCorrigidos" : 76,
+    "registradoEm" : "2026-07-15T01:17:20.113738100Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "NOVO_KARAOKE",
+    "contextoId" : null,
+    "tempoTotalMs" : 1717,
+    "arquivosProcessados" : 13,
+    "itensDetectados" : 1700,
+    "itensCorrigidos" : 409,
+    "registradoEm" : "2026-07-15T01:33:40.456077500Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Tradução de Karaokê (LLM)",
+    "contextoId" : null,
+    "tempoTotalMs" : 24715,
+    "arquivosProcessados" : 13,
+    "itensDetectados" : 93,
+    "itensCorrigidos" : 93,
+    "registradoEm" : "2026-07-15T02:16:11.084527100Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "NOVO_KARAOKE",
+    "contextoId" : null,
+    "tempoTotalMs" : 2084,
+    "arquivosProcessados" : 50,
+    "itensDetectados" : 4088,
+    "itensCorrigidos" : 1119,
+    "registradoEm" : "2026-07-19T11:31:31.492953400Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "NOVO_KARAOKE",
+    "contextoId" : null,
+    "tempoTotalMs" : 1290,
+    "arquivosProcessados" : 47,
+    "itensDetectados" : 3312,
+    "itensCorrigidos" : 707,
+    "registradoEm" : "2026-07-19T16:52:58.358855200Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "NOVO_KARAOKE",
+    "contextoId" : null,
+    "tempoTotalMs" : 1132,
+    "arquivosProcessados" : 13,
+    "itensDetectados" : 1700,
+    "itensCorrigidos" : 409,
+    "registradoEm" : "2026-07-20T17:14:32.102346500Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Tradução de Karaokê (LLM)",
+    "contextoId" : null,
+    "tempoTotalMs" : 28112,
+    "arquivosProcessados" : 13,
+    "itensDetectados" : 106,
+    "itensCorrigidos" : 80,
+    "registradoEm" : "2026-07-20T17:15:59.427467100Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Tradução de Karaokê (LLM)",
+    "contextoId" : null,
+    "tempoTotalMs" : 20894,
+    "arquivosProcessados" : 22,
+    "itensDetectados" : 68,
+    "itensCorrigidos" : 59,
+    "registradoEm" : "2026-07-20T21:52:55.879082700Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "NOVO_KARAOKE",
+    "contextoId" : null,
+    "tempoTotalMs" : 329,
+    "arquivosProcessados" : 22,
+    "itensDetectados" : 165,
+    "itensCorrigidos" : 144,
+    "registradoEm" : "2026-07-20T21:57:40.682362300Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Tradução de Karaokê (LLM)",
+    "contextoId" : null,
+    "tempoTotalMs" : 8310,
+    "arquivosProcessados" : 22,
+    "itensDetectados" : 14,
+    "itensCorrigidos" : 13,
+    "registradoEm" : "2026-07-20T21:58:02.718318Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "NOVO_KARAOKE",
+    "contextoId" : null,
+    "tempoTotalMs" : 126,
+    "arquivosProcessados" : 13,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-20T23:44:52.314129600Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Tradução de Karaokê (LLM)",
+    "contextoId" : null,
+    "tempoTotalMs" : 424,
+    "arquivosProcessados" : 13,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-20T23:45:07.282082300Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "NOVO_KARAOKE",
+    "contextoId" : null,
+    "tempoTotalMs" : 479,
+    "arquivosProcessados" : 22,
+    "itensDetectados" : 144,
+    "itensCorrigidos" : 144,
+    "registradoEm" : "2026-07-21T00:22:04.293246300Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "NOVO_KARAOKE",
+    "contextoId" : null,
+    "tempoTotalMs" : 264,
+    "arquivosProcessados" : 26,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-21T00:49:47.914973Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Tradução de Karaokê (LLM)",
+    "contextoId" : null,
+    "tempoTotalMs" : 810,
+    "arquivosProcessados" : 26,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-21T00:50:03.430657300Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "NOVO_KARAOKE",
+    "contextoId" : null,
+    "tempoTotalMs" : 71,
+    "arquivosProcessados" : 6,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-21T01:03:04.723811200Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Tradução de Karaokê (LLM)",
+    "contextoId" : null,
+    "tempoTotalMs" : 202,
+    "arquivosProcessados" : 6,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-21T01:03:17.772480100Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "NOVO_KARAOKE",
+    "contextoId" : null,
+    "tempoTotalMs" : 349,
+    "arquivosProcessados" : 23,
+    "itensDetectados" : 561,
+    "itensCorrigidos" : 301,
+    "registradoEm" : "2026-07-31T02:18:37.519848900Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Tradução de Karaokê (LLM)",
+    "contextoId" : null,
+    "tempoTotalMs" : 228628,
+    "arquivosProcessados" : 23,
+    "itensDetectados" : 210,
+    "itensCorrigidos" : 77,
+    "registradoEm" : "2026-07-31T02:22:43.933680800Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Tradução de Karaokê (LLM)",
+    "contextoId" : null,
+    "tempoTotalMs" : 340899,
+    "arquivosProcessados" : 7,
+    "itensDetectados" : 150,
+    "itensCorrigidos" : 35,
+    "registradoEm" : "2026-08-04T01:49:28.277630800Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "NOVO_KARAOKE",
+    "contextoId" : null,
+    "tempoTotalMs" : 464,
+    "arquivosProcessados" : 23,
+    "itensDetectados" : 1147,
+    "itensCorrigidos" : 564,
+    "registradoEm" : "2026-08-04T02:25:00.109735200Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "NOVO_KARAOKE",
+    "contextoId" : null,
+    "tempoTotalMs" : 3440,
+    "arquivosProcessados" : 23,
+    "itensDetectados" : 72026,
+    "itensCorrigidos" : 488,
+    "registradoEm" : "2026-08-05T12:38:37.258644100Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Karaokê Simples",
+    "contextoId" : null,
+    "tempoTotalMs" : 3440,
+    "arquivosProcessados" : 23,
+    "itensDetectados" : 44,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-08-05T12:38:37.358936700Z",
+    "medidas" : {
+      "arquivosSemMudanca" : 0,
+      "estilosNaoReconhecidos" : 44,
+      "camadasInvertidas" : 0
+    }
+  }, {
+    "tipo" : "Tradução de Karaokê (LLM)",
+    "contextoId" : null,
+    "tempoTotalMs" : 2669438,
+    "arquivosProcessados" : 25,
+    "itensDetectados" : 3283,
+    "itensCorrigidos" : 2156,
+    "registradoEm" : "2026-08-07T21:13:57.356229400Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Tradução de Karaokê (LLM)",
+    "contextoId" : null,
+    "tempoTotalMs" : 27516,
+    "arquivosProcessados" : 23,
+    "itensDetectados" : 22,
+    "itensCorrigidos" : 15,
+    "registradoEm" : "2026-08-07T21:16:28.782832800Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Tradução de Karaokê (LLM)",
+    "contextoId" : null,
+    "tempoTotalMs" : 1031,
+    "arquivosProcessados" : 23,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-08-07T23:13:38.983669200Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Tradução de Karaokê (LLM)",
+    "contextoId" : null,
+    "tempoTotalMs" : 1349,
+    "arquivosProcessados" : 23,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-08-07T23:14:01.191317800Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Tradução de Karaokê (LLM)",
+    "contextoId" : null,
+    "tempoTotalMs" : 751,
+    "arquivosProcessados" : 23,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-08-07T23:16:50.512599900Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Tradução de Karaokê (LLM)",
+    "contextoId" : null,
+    "tempoTotalMs" : 91544,
+    "arquivosProcessados" : 3,
+    "itensDetectados" : 61,
+    "itensCorrigidos" : 23,
+    "registradoEm" : "2026-08-07T23:40:50.813078700Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Tradução de Karaokê (LLM)",
+    "contextoId" : null,
+    "tempoTotalMs" : 658848,
+    "arquivosProcessados" : 23,
+    "itensDetectados" : 633,
+    "itensCorrigidos" : 364,
+    "registradoEm" : "2026-08-08T00:13:08.223229400Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Tradução de Karaokê (LLM)",
+    "contextoId" : null,
+    "tempoTotalMs" : 1617077,
+    "arquivosProcessados" : 26,
+    "itensDetectados" : 1636,
+    "itensCorrigidos" : 344,
+    "registradoEm" : "2026-08-08T18:34:55.876256500Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "NOVO_KARAOKE",
+    "contextoId" : null,
+    "tempoTotalMs" : 993,
+    "arquivosProcessados" : 26,
+    "itensDetectados" : 3400,
+    "itensCorrigidos" : 818,
+    "registradoEm" : "2026-08-08T20:30:36.758751200Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Karaokê Simples",
+    "contextoId" : null,
+    "tempoTotalMs" : 993,
+    "arquivosProcessados" : 26,
+    "itensDetectados" : 50,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-08-08T20:30:36.825534Z",
+    "medidas" : {
+      "arquivosSemMudanca" : 0,
+      "estilosNaoReconhecidos" : 50,
+      "camadasInvertidas" : 0
+    }
+  }, {
+    "tipo" : "Tradução de Karaokê (LLM)",
+    "contextoId" : null,
+    "tempoTotalMs" : 1634119,
+    "arquivosProcessados" : 26,
+    "itensDetectados" : 1636,
+    "itensCorrigidos" : 378,
+    "registradoEm" : "2026-08-08T21:07:07.575479800Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Tradução de Karaokê (LLM)",
+    "contextoId" : null,
+    "tempoTotalMs" : 398412,
+    "arquivosProcessados" : 13,
+    "itensDetectados" : 818,
+    "itensCorrigidos" : 818,
+    "registradoEm" : "2026-08-09T22:33:48.455382900Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Tradução de Karaokê (LLM)",
+    "contextoId" : null,
+    "tempoTotalMs" : 23397,
+    "arquivosProcessados" : 50,
+    "itensDetectados" : 54,
+    "itensCorrigidos" : 54,
+    "registradoEm" : "2026-08-10T13:04:58.161036600Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Tradução de Karaokê (LLM)",
+    "contextoId" : null,
+    "tempoTotalMs" : 121577,
+    "arquivosProcessados" : 22,
+    "itensDetectados" : 396,
+    "itensCorrigidos" : 396,
+    "registradoEm" : "2026-08-13T20:33:43.735000900Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Tradução de Karaokê (LLM)",
+    "contextoId" : null,
+    "tempoTotalMs" : 19756,
+    "arquivosProcessados" : 22,
+    "itensDetectados" : 396,
+    "itensCorrigidos" : 396,
+    "registradoEm" : "2026-08-13T20:53:55.181656600Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Tradução de Karaokê (LLM)",
+    "contextoId" : null,
+    "tempoTotalMs" : 8179,
+    "arquivosProcessados" : 2,
+    "itensDetectados" : 30,
+    "itensCorrigidos" : 30,
+    "registradoEm" : "2026-08-13T21:55:23.265675100Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Tradução de Karaokê (LLM)",
+    "contextoId" : null,
+    "tempoTotalMs" : 7321,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 28,
+    "itensCorrigidos" : 28,
+    "registradoEm" : "2026-08-13T22:27:41.663029100Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Tradução de Karaokê (LLM)",
+    "contextoId" : null,
+    "tempoTotalMs" : 1628711,
+    "arquivosProcessados" : 25,
+    "itensDetectados" : 7907,
+    "itensCorrigidos" : 4918,
+    "registradoEm" : "2026-08-14T22:29:20.194298500Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Tradução de Karaokê (LLM)",
+    "contextoId" : null,
+    "tempoTotalMs" : 87021,
+    "arquivosProcessados" : 23,
+    "itensDetectados" : 6731,
+    "itensCorrigidos" : 6725,
+    "registradoEm" : "2026-08-15T00:34:21.591663700Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "NOVO_KARAOKE",
+    "contextoId" : null,
+    "tempoTotalMs" : 21,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-21T01:46:18.651518600Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Tradução de Karaokê (LLM)",
+    "contextoId" : null,
+    "tempoTotalMs" : 78,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-21T01:46:32.948539800Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "NOVO_KARAOKE",
+    "contextoId" : null,
+    "tempoTotalMs" : 432,
+    "arquivosProcessados" : 15,
+    "itensDetectados" : 369,
+    "itensCorrigidos" : 367,
+    "registradoEm" : "2026-07-21T02:01:45.562648700Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Tradução de Karaokê (LLM)",
+    "contextoId" : null,
+    "tempoTotalMs" : 27232,
+    "arquivosProcessados" : 15,
+    "itensDetectados" : 103,
+    "itensCorrigidos" : 97,
+    "registradoEm" : "2026-07-21T02:02:23.609323300Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "NOVO_KARAOKE",
+    "contextoId" : null,
+    "tempoTotalMs" : 885,
+    "arquivosProcessados" : 13,
+    "itensDetectados" : 1700,
+    "itensCorrigidos" : 409,
+    "registradoEm" : "2026-07-21T23:31:37.289996600Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "NOVO_KARAOKE",
+    "contextoId" : null,
+    "tempoTotalMs" : 7,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-25T11:17:37.782322500Z",
+    "medidas" : { }
+  }, {
+    "tipo" : "Tradução de Karaokê (LLM)",
+    "contextoId" : null,
+    "tempoTotalMs" : 17,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-25T11:17:59.783208200Z",
+    "medidas" : { }
+  } ]
+}
