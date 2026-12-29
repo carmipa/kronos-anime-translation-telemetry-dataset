@@ -4,14 +4,4744 @@
   "operacoes" : [ {
     "tipo" : "Auditoria de Conteudo (.ass)",
     "contextoId" : null,
+    "tempoTotalMs" : 6,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-07T00:06:26.259339500Z",
+    "origemDoRegistro" : "FOTO_ANTIGA",
+    "medidas" : { }
+  }, {
+    "tipo" : "Auditoria de Conteudo (.ass)",
+    "contextoId" : null,
+    "tempoTotalMs" : 2,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 1,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-07T00:06:26.730972800Z",
+    "origemDoRegistro" : "FOTO_ANTIGA",
+    "medidas" : { }
+  }, {
+    "tipo" : "Auditoria de Conteudo (.ass)",
+    "contextoId" : null,
+    "tempoTotalMs" : 2,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-07T00:06:26.769956800Z",
+    "origemDoRegistro" : "FOTO_ANTIGA",
+    "medidas" : { }
+  }, {
+    "tipo" : "Auditoria de Conteudo (.ass)",
+    "contextoId" : null,
+    "tempoTotalMs" : 3,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-07T00:06:41.157895900Z",
+    "origemDoRegistro" : "FOTO_ANTIGA",
+    "medidas" : { }
+  }, {
+    "tipo" : "Auditoria de Conteudo (.ass)",
+    "contextoId" : null,
+    "tempoTotalMs" : 2,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 1,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-07T00:06:46.470422Z",
+    "origemDoRegistro" : "FOTO_ANTIGA",
+    "medidas" : { }
+  }, {
+    "tipo" : "Auditoria de Conteudo (.ass)",
+    "contextoId" : null,
+    "tempoTotalMs" : 2,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-07T00:06:46.505309200Z",
+    "origemDoRegistro" : "FOTO_ANTIGA",
+    "medidas" : { }
+  }, {
+    "tipo" : "Auditoria de Conteudo (.ass)",
+    "contextoId" : null,
+    "tempoTotalMs" : 10,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-07T00:07:08.032662700Z",
+    "origemDoRegistro" : "FOTO_ANTIGA",
+    "medidas" : { }
+  }, {
+    "tipo" : "Auditoria de Conteudo (.ass)",
+    "contextoId" : null,
+    "tempoTotalMs" : 2,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 1,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-07T00:07:08.717870700Z",
+    "origemDoRegistro" : "FOTO_ANTIGA",
+    "medidas" : { }
+  }, {
+    "tipo" : "Auditoria de Conteudo (.ass)",
+    "contextoId" : null,
+    "tempoTotalMs" : 3,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-07T00:07:08.767462900Z",
+    "origemDoRegistro" : "FOTO_ANTIGA",
+    "medidas" : { }
+  }, {
+    "tipo" : "Auditoria de Conteudo (.ass)",
+    "contextoId" : null,
+    "tempoTotalMs" : 34,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 39,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-07T00:11:48.520863600Z",
+    "origemDoRegistro" : "FOTO_ANTIGA",
+    "medidas" : { }
+  }, {
+    "tipo" : "Auditoria de Conteudo (.ass)",
+    "contextoId" : null,
+    "tempoTotalMs" : 15,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-07T00:13:48.766980300Z",
+    "origemDoRegistro" : "FOTO_ANTIGA",
+    "medidas" : { }
+  }, {
+    "tipo" : "Auditoria de Conteudo (.ass)",
+    "contextoId" : null,
+    "tempoTotalMs" : 39,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 39,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-07T00:15:31.476142700Z",
+    "origemDoRegistro" : "FOTO_ANTIGA",
+    "medidas" : { }
+  }, {
+    "tipo" : "Auditoria de Conteudo (.ass)",
+    "contextoId" : null,
+    "tempoTotalMs" : 50,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 1324,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-07T00:18:22.671122200Z",
+    "origemDoRegistro" : "FOTO_ANTIGA",
+    "medidas" : { }
+  }, {
+    "tipo" : "Auditoria de Conteudo (.ass)",
+    "contextoId" : null,
+    "tempoTotalMs" : 28,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 39,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-07T00:23:30.854821400Z",
+    "origemDoRegistro" : "FOTO_ANTIGA",
+    "medidas" : { }
+  }, {
+    "tipo" : "Auditoria de Conteudo (.ass)",
+    "contextoId" : null,
+    "tempoTotalMs" : 39,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 39,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-07T00:26:00.366867900Z",
+    "origemDoRegistro" : "FOTO_ANTIGA",
+    "medidas" : { }
+  }, {
+    "tipo" : "Auditoria de Conteudo (.ass)",
+    "contextoId" : null,
+    "tempoTotalMs" : 34,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 39,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-07T00:32:05.186431Z",
+    "origemDoRegistro" : "FOTO_ANTIGA",
+    "medidas" : { }
+  }, {
+    "tipo" : "Auditoria de Conteudo (.ass)",
+    "contextoId" : null,
+    "tempoTotalMs" : 51,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 48,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-07T00:48:10.175004400Z",
+    "origemDoRegistro" : "FOTO_ANTIGA",
+    "medidas" : { }
+  }, {
+    "tipo" : "Auditoria de Conteudo (.ass)",
+    "contextoId" : null,
+    "tempoTotalMs" : 5,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-07T00:54:25.322017800Z",
+    "origemDoRegistro" : "FOTO_ANTIGA",
+    "medidas" : { }
+  }, {
+    "tipo" : "Auditoria de Conteudo (.ass)",
+    "contextoId" : null,
+    "tempoTotalMs" : 3,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 1,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-07T00:54:30.932905300Z",
+    "origemDoRegistro" : "FOTO_ANTIGA",
+    "medidas" : { }
+  }, {
+    "tipo" : "Auditoria de Conteudo (.ass)",
+    "contextoId" : null,
+    "tempoTotalMs" : 3,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-07T00:54:30.976053Z",
+    "origemDoRegistro" : "FOTO_ANTIGA",
+    "medidas" : { }
+  }, {
+    "tipo" : "Auditoria de Conteudo (.ass)",
+    "contextoId" : null,
+    "tempoTotalMs" : 6,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-07T01:04:57.329276Z",
+    "origemDoRegistro" : "FOTO_ANTIGA",
+    "medidas" : { }
+  }, {
+    "tipo" : "Auditoria de Conteudo (.ass)",
+    "contextoId" : null,
+    "tempoTotalMs" : 3,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 1,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-07T01:05:03.415673300Z",
+    "origemDoRegistro" : "FOTO_ANTIGA",
+    "medidas" : { }
+  }, {
+    "tipo" : "Auditoria de Conteudo (.ass)",
+    "contextoId" : null,
+    "tempoTotalMs" : 2,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-07T01:05:03.449377100Z",
+    "origemDoRegistro" : "FOTO_ANTIGA",
+    "medidas" : { }
+  }, {
+    "tipo" : "Auditoria de Conteudo (.ass)",
+    "contextoId" : null,
+    "tempoTotalMs" : 4,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-07T01:31:08.172377200Z",
+    "origemDoRegistro" : "FOTO_ANTIGA",
+    "medidas" : { }
+  }, {
+    "tipo" : "Auditoria de Conteudo (.ass)",
+    "contextoId" : null,
+    "tempoTotalMs" : 3,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 1,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-07T01:31:14.453474900Z",
+    "origemDoRegistro" : "FOTO_ANTIGA",
+    "medidas" : { }
+  }, {
+    "tipo" : "Auditoria de Conteudo (.ass)",
+    "contextoId" : null,
+    "tempoTotalMs" : 3,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-07T01:31:14.513275900Z",
+    "origemDoRegistro" : "FOTO_ANTIGA",
+    "medidas" : { }
+  }, {
+    "tipo" : "Auditoria de Conteudo (.ass)",
+    "contextoId" : null,
+    "tempoTotalMs" : 71,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 1377,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-07T03:25:42.582645400Z",
+    "origemDoRegistro" : "FOTO_ANTIGA",
+    "medidas" : { }
+  }, {
+    "tipo" : "Auditoria de Conteudo (.ass)",
+    "contextoId" : null,
+    "tempoTotalMs" : 6,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-07T12:35:13.859108200Z",
+    "origemDoRegistro" : "FOTO_ANTIGA",
+    "medidas" : { }
+  }, {
+    "tipo" : "Auditoria de Conteudo (.ass)",
+    "contextoId" : null,
+    "tempoTotalMs" : 3,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 1,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-07T12:35:21.022598300Z",
+    "origemDoRegistro" : "FOTO_ANTIGA",
+    "medidas" : { }
+  }, {
+    "tipo" : "Auditoria de Conteudo (.ass)",
+    "contextoId" : null,
+    "tempoTotalMs" : 2,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-07T12:35:21.065868900Z",
+    "origemDoRegistro" : "FOTO_ANTIGA",
+    "medidas" : { }
+  }, {
+    "tipo" : "Auditoria de Conteudo (.ass)",
+    "contextoId" : null,
+    "tempoTotalMs" : 7,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-07T18:27:31.497476300Z",
+    "origemDoRegistro" : "FOTO_ANTIGA",
+    "medidas" : { }
+  }, {
+    "tipo" : "Auditoria de Conteudo (.ass)",
+    "contextoId" : null,
+    "tempoTotalMs" : 9,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 1,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-07T18:27:42.275251400Z",
+    "origemDoRegistro" : "FOTO_ANTIGA",
+    "medidas" : { }
+  }, {
+    "tipo" : "Auditoria de Conteudo (.ass)",
+    "contextoId" : null,
+    "tempoTotalMs" : 8,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-07T18:27:42.409024Z",
+    "origemDoRegistro" : "FOTO_ANTIGA",
+    "medidas" : { }
+  }, {
+    "tipo" : "Auditoria de Conteudo (.ass)",
+    "contextoId" : null,
+    "tempoTotalMs" : 17,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-07T18:29:18.801369400Z",
+    "origemDoRegistro" : "FOTO_ANTIGA",
+    "medidas" : { }
+  }, {
+    "tipo" : "Auditoria de Conteudo (.ass)",
+    "contextoId" : null,
+    "tempoTotalMs" : 11,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 1,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-07T18:29:30.060517900Z",
+    "origemDoRegistro" : "FOTO_ANTIGA",
+    "medidas" : { }
+  }, {
+    "tipo" : "Auditoria de Conteudo (.ass)",
+    "contextoId" : null,
+    "tempoTotalMs" : 9,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-07T18:29:30.224984200Z",
+    "origemDoRegistro" : "FOTO_ANTIGA",
+    "medidas" : { }
+  }, {
+    "tipo" : "Auditoria de Conteudo (.ass)",
+    "contextoId" : null,
+    "tempoTotalMs" : 3,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-07T18:47:32.268085Z",
+    "origemDoRegistro" : "FOTO_ANTIGA",
+    "medidas" : { }
+  }, {
+    "tipo" : "Auditoria de Conteudo (.ass)",
+    "contextoId" : null,
+    "tempoTotalMs" : 2,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 1,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-07T18:47:37.322014500Z",
+    "origemDoRegistro" : "FOTO_ANTIGA",
+    "medidas" : { }
+  }, {
+    "tipo" : "Auditoria de Conteudo (.ass)",
+    "contextoId" : null,
+    "tempoTotalMs" : 1,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-07T18:47:37.349374300Z",
+    "origemDoRegistro" : "FOTO_ANTIGA",
+    "medidas" : { }
+  }, {
+    "tipo" : "Auditoria de Conteudo (.ass)",
+    "contextoId" : null,
+    "tempoTotalMs" : 4,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-07T18:52:13.095108500Z",
+    "origemDoRegistro" : "FOTO_ANTIGA",
+    "medidas" : { }
+  }, {
+    "tipo" : "Auditoria de Conteudo (.ass)",
+    "contextoId" : null,
+    "tempoTotalMs" : 1,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 1,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-07T18:52:18.244822500Z",
+    "origemDoRegistro" : "FOTO_ANTIGA",
+    "medidas" : { }
+  }, {
+    "tipo" : "Auditoria de Conteudo (.ass)",
+    "contextoId" : null,
+    "tempoTotalMs" : 3,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-07T18:52:18.277390700Z",
+    "origemDoRegistro" : "FOTO_ANTIGA",
+    "medidas" : { }
+  }, {
+    "tipo" : "Auditoria de Conteudo (.ass)",
+    "contextoId" : null,
+    "tempoTotalMs" : 5,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-08T00:03:41.394566200Z",
+    "origemDoRegistro" : "FOTO_ANTIGA",
+    "medidas" : { }
+  }, {
+    "tipo" : "Auditoria de Conteudo (.ass)",
+    "contextoId" : null,
+    "tempoTotalMs" : 7,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 1,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-08T00:03:47.753259100Z",
+    "origemDoRegistro" : "FOTO_ANTIGA",
+    "medidas" : { }
+  }, {
+    "tipo" : "Auditoria de Conteudo (.ass)",
+    "contextoId" : null,
+    "tempoTotalMs" : 3,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-08T00:03:47.853115600Z",
+    "origemDoRegistro" : "FOTO_ANTIGA",
+    "medidas" : { }
+  }, {
+    "tipo" : "Auditoria de Conteudo (.ass)",
+    "contextoId" : null,
+    "tempoTotalMs" : 4,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-08T10:43:15.322063500Z",
+    "origemDoRegistro" : "FOTO_ANTIGA",
+    "medidas" : { }
+  }, {
+    "tipo" : "Auditoria de Conteudo (.ass)",
+    "contextoId" : null,
+    "tempoTotalMs" : 3,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 1,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-08T10:43:20.995207Z",
+    "origemDoRegistro" : "FOTO_ANTIGA",
+    "medidas" : { }
+  }, {
+    "tipo" : "Auditoria de Conteudo (.ass)",
+    "contextoId" : null,
+    "tempoTotalMs" : 2,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-08T10:43:21.036326700Z",
+    "origemDoRegistro" : "FOTO_ANTIGA",
+    "medidas" : { }
+  }, {
+    "tipo" : "Auditoria de Conteudo (.ass)",
+    "contextoId" : null,
+    "tempoTotalMs" : 4,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-09T02:44:16.187636300Z",
+    "origemDoRegistro" : "FOTO_ANTIGA",
+    "medidas" : { }
+  }, {
+    "tipo" : "Auditoria de Conteudo (.ass)",
+    "contextoId" : null,
+    "tempoTotalMs" : 3,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 1,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-09T02:44:22.366231300Z",
+    "origemDoRegistro" : "FOTO_ANTIGA",
+    "medidas" : { }
+  }, {
+    "tipo" : "Auditoria de Conteudo (.ass)",
+    "contextoId" : null,
+    "tempoTotalMs" : 3,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-09T02:44:22.421683900Z",
+    "origemDoRegistro" : "FOTO_ANTIGA",
+    "medidas" : { }
+  }, {
+    "tipo" : "Auditoria de Conteudo (.ass)",
+    "contextoId" : null,
+    "tempoTotalMs" : 4,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-09T02:44:53.909643900Z",
+    "origemDoRegistro" : "FOTO_ANTIGA",
+    "medidas" : { }
+  }, {
+    "tipo" : "Auditoria de Conteudo (.ass)",
+    "contextoId" : null,
+    "tempoTotalMs" : 1,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 1,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-09T02:44:59.779176100Z",
+    "origemDoRegistro" : "FOTO_ANTIGA",
+    "medidas" : { }
+  }, {
+    "tipo" : "Auditoria de Conteudo (.ass)",
+    "contextoId" : null,
+    "tempoTotalMs" : 1,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-09T02:44:59.812643800Z",
+    "origemDoRegistro" : "FOTO_ANTIGA",
+    "medidas" : { }
+  }, {
+    "tipo" : "Auditoria de Conteudo (.ass)",
+    "contextoId" : null,
+    "tempoTotalMs" : 3,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-09T09:41:39.519747900Z",
+    "origemDoRegistro" : "FOTO_ANTIGA",
+    "medidas" : { }
+  }, {
+    "tipo" : "Auditoria de Conteudo (.ass)",
+    "contextoId" : null,
+    "tempoTotalMs" : 2,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 1,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-09T09:41:45.238754400Z",
+    "origemDoRegistro" : "FOTO_ANTIGA",
+    "medidas" : { }
+  }, {
+    "tipo" : "Auditoria de Conteudo (.ass)",
+    "contextoId" : null,
+    "tempoTotalMs" : 2,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-09T09:41:45.278112300Z",
+    "origemDoRegistro" : "FOTO_ANTIGA",
+    "medidas" : { }
+  }, {
+    "tipo" : "Auditoria de Conteudo (.ass)",
+    "contextoId" : null,
+    "tempoTotalMs" : 5,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-09T09:47:26.588435700Z",
+    "origemDoRegistro" : "FOTO_ANTIGA",
+    "medidas" : { }
+  }, {
+    "tipo" : "Auditoria de Conteudo (.ass)",
+    "contextoId" : null,
+    "tempoTotalMs" : 4,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 1,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-09T09:47:32.898402400Z",
+    "origemDoRegistro" : "FOTO_ANTIGA",
+    "medidas" : { }
+  }, {
+    "tipo" : "Auditoria de Conteudo (.ass)",
+    "contextoId" : null,
+    "tempoTotalMs" : 3,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-09T09:47:32.957231100Z",
+    "origemDoRegistro" : "FOTO_ANTIGA",
+    "medidas" : { }
+  }, {
+    "tipo" : "Auditoria de Conteudo (.ass)",
+    "contextoId" : null,
+    "tempoTotalMs" : 5,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-09T09:56:50.840312800Z",
+    "origemDoRegistro" : "FOTO_ANTIGA",
+    "medidas" : { }
+  }, {
+    "tipo" : "Auditoria de Conteudo (.ass)",
+    "contextoId" : null,
+    "tempoTotalMs" : 3,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 1,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-09T09:56:57.029703Z",
+    "origemDoRegistro" : "FOTO_ANTIGA",
+    "medidas" : { }
+  }, {
+    "tipo" : "Auditoria de Conteudo (.ass)",
+    "contextoId" : null,
+    "tempoTotalMs" : 2,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-09T09:56:57.087313100Z",
+    "origemDoRegistro" : "FOTO_ANTIGA",
+    "medidas" : { }
+  }, {
+    "tipo" : "Auditoria de Conteudo (.ass)",
+    "contextoId" : null,
+    "tempoTotalMs" : 6,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-09T10:13:01.190978200Z",
+    "origemDoRegistro" : "FOTO_ANTIGA",
+    "medidas" : { }
+  }, {
+    "tipo" : "Auditoria de Conteudo (.ass)",
+    "contextoId" : null,
+    "tempoTotalMs" : 3,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 1,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-09T10:13:08.423860700Z",
+    "origemDoRegistro" : "FOTO_ANTIGA",
+    "medidas" : { }
+  }, {
+    "tipo" : "Auditoria de Conteudo (.ass)",
+    "contextoId" : null,
+    "tempoTotalMs" : 2,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-09T10:13:08.481095800Z",
+    "origemDoRegistro" : "FOTO_ANTIGA",
+    "medidas" : { }
+  }, {
+    "tipo" : "Auditoria de Conteudo (.ass)",
+    "contextoId" : null,
+    "tempoTotalMs" : 6,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-09T12:15:50.095218200Z",
+    "origemDoRegistro" : "FOTO_ANTIGA",
+    "medidas" : { }
+  }, {
+    "tipo" : "Auditoria de Conteudo (.ass)",
+    "contextoId" : null,
+    "tempoTotalMs" : 3,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 1,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-09T12:15:56.771719800Z",
+    "origemDoRegistro" : "FOTO_ANTIGA",
+    "medidas" : { }
+  }, {
+    "tipo" : "Auditoria de Conteudo (.ass)",
+    "contextoId" : null,
+    "tempoTotalMs" : 2,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-09T12:15:56.804828Z",
+    "origemDoRegistro" : "FOTO_ANTIGA",
+    "medidas" : { }
+  }, {
+    "tipo" : "Auditoria de Conteudo (.ass)",
+    "contextoId" : null,
+    "tempoTotalMs" : 7,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-09T13:08:39.358801100Z",
+    "origemDoRegistro" : "FOTO_ANTIGA",
+    "medidas" : { }
+  }, {
+    "tipo" : "Auditoria de Conteudo (.ass)",
+    "contextoId" : null,
+    "tempoTotalMs" : 7,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 1,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-09T13:08:47.133069700Z",
+    "origemDoRegistro" : "FOTO_ANTIGA",
+    "medidas" : { }
+  }, {
+    "tipo" : "Auditoria de Conteudo (.ass)",
+    "contextoId" : null,
+    "tempoTotalMs" : 4,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-09T13:08:47.184075800Z",
+    "origemDoRegistro" : "FOTO_ANTIGA",
+    "medidas" : { }
+  }, {
+    "tipo" : "Auditoria de Conteudo (.ass)",
+    "contextoId" : null,
+    "tempoTotalMs" : 7,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-09T13:10:01.421142Z",
+    "origemDoRegistro" : "FOTO_ANTIGA",
+    "medidas" : { }
+  }, {
+    "tipo" : "Auditoria de Conteudo (.ass)",
+    "contextoId" : null,
+    "tempoTotalMs" : 4,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 1,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-09T13:10:08.255850200Z",
+    "origemDoRegistro" : "FOTO_ANTIGA",
+    "medidas" : { }
+  }, {
+    "tipo" : "Auditoria de Conteudo (.ass)",
+    "contextoId" : null,
+    "tempoTotalMs" : 3,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-09T13:10:08.300182Z",
+    "origemDoRegistro" : "FOTO_ANTIGA",
+    "medidas" : { }
+  }, {
+    "tipo" : "Auditoria de Conteudo (.ass)",
+    "contextoId" : null,
+    "tempoTotalMs" : 8,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-09T13:15:46.081037200Z",
+    "origemDoRegistro" : "FOTO_ANTIGA",
+    "medidas" : { }
+  }, {
+    "tipo" : "Auditoria de Conteudo (.ass)",
+    "contextoId" : null,
+    "tempoTotalMs" : 3,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 1,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-09T13:15:53.118055Z",
+    "origemDoRegistro" : "FOTO_ANTIGA",
+    "medidas" : { }
+  }, {
+    "tipo" : "Auditoria de Conteudo (.ass)",
+    "contextoId" : null,
+    "tempoTotalMs" : 3,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-09T13:15:53.153571700Z",
+    "origemDoRegistro" : "FOTO_ANTIGA",
+    "medidas" : { }
+  }, {
+    "tipo" : "Auditoria de Conteudo (.ass)",
+    "contextoId" : null,
+    "tempoTotalMs" : 7,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T14:18:33.000258700Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 0,
+      "criticas" : 0
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo (.ass)",
+    "contextoId" : null,
+    "tempoTotalMs" : 5,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 1,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T14:18:38.585105900Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 1,
+      "criticas" : 1
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo (.ass)",
+    "contextoId" : null,
+    "tempoTotalMs" : 3,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T14:18:38.605330300Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 0,
+      "criticas" : 0
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo (.ass)",
+    "contextoId" : null,
+    "tempoTotalMs" : 6,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T14:25:40.532781900Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 0,
+      "criticas" : 0
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo (.ass)",
+    "contextoId" : null,
+    "tempoTotalMs" : 4,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 1,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T14:25:45.787934500Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 1,
+      "criticas" : 1
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo (.ass)",
+    "contextoId" : null,
+    "tempoTotalMs" : 3,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T14:25:45.809625500Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 0,
+      "criticas" : 0
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo (.ass)",
+    "contextoId" : null,
+    "tempoTotalMs" : 5,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T14:34:04.965923300Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 0,
+      "criticas" : 0
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo (.ass)",
+    "contextoId" : null,
+    "tempoTotalMs" : 3,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 1,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T14:34:09.931320300Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 1,
+      "criticas" : 1
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo (.ass)",
+    "contextoId" : null,
+    "tempoTotalMs" : 3,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T14:34:09.949017300Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 0,
+      "criticas" : 0
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo (.ass)",
+    "contextoId" : null,
+    "tempoTotalMs" : 6,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T14:38:58.638785200Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 0,
+      "criticas" : 0
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo (.ass)",
+    "contextoId" : null,
+    "tempoTotalMs" : 4,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 1,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T14:39:03.895918600Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 1,
+      "criticas" : 1
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo (.ass)",
+    "contextoId" : null,
+    "tempoTotalMs" : 4,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T14:39:03.919508100Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 0,
+      "criticas" : 0
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo (.ass)",
+    "contextoId" : null,
+    "tempoTotalMs" : 5,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T14:40:58.291293100Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 0,
+      "criticas" : 0
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo (.ass)",
+    "contextoId" : null,
+    "tempoTotalMs" : 3,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 1,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T14:41:03.159632Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 1,
+      "criticas" : 1
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo (.ass)",
+    "contextoId" : null,
+    "tempoTotalMs" : 2,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T14:41:03.175786200Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 0,
+      "criticas" : 0
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo (.ass)",
+    "contextoId" : null,
+    "tempoTotalMs" : 5,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T14:45:23.443851Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 0,
+      "criticas" : 0
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo (.ass)",
+    "contextoId" : null,
+    "tempoTotalMs" : 4,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 1,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T14:45:29.665871700Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 1,
+      "criticas" : 1
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo (.ass)",
+    "contextoId" : null,
+    "tempoTotalMs" : 3,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T14:45:29.691954400Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 0,
+      "criticas" : 0
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo (.ass)",
+    "contextoId" : null,
+    "tempoTotalMs" : 6,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T14:47:19.237654300Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 0,
+      "criticas" : 0
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo (.ass)",
+    "contextoId" : null,
+    "tempoTotalMs" : 6,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 1,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T14:47:25.012823800Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 1,
+      "criticas" : 1
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo (.ass)",
+    "contextoId" : null,
+    "tempoTotalMs" : 6,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T14:47:25.043409800Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 0,
+      "criticas" : 0
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo (.ass)",
+    "contextoId" : null,
+    "tempoTotalMs" : 6,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T15:02:46.996986400Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 0,
+      "criticas" : 0
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo (.ass)",
+    "contextoId" : null,
+    "tempoTotalMs" : 4,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 1,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T15:02:52.583464900Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 1,
+      "criticas" : 1
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo (.ass)",
+    "contextoId" : null,
+    "tempoTotalMs" : 3,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T15:02:52.605075500Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 0,
+      "criticas" : 0
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo (.ass)",
+    "contextoId" : null,
+    "tempoTotalMs" : 6,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T15:57:43.618961200Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 0,
+      "criticas" : 0
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo (.ass)",
+    "contextoId" : null,
+    "tempoTotalMs" : 4,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 1,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T15:57:49.018664600Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 1,
+      "criticas" : 1
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo (.ass)",
+    "contextoId" : null,
+    "tempoTotalMs" : 2,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T15:57:49.037198800Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 0,
+      "criticas" : 0
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo (.ass)",
+    "contextoId" : null,
+    "tempoTotalMs" : 5,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T16:08:38.401104200Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 0,
+      "criticas" : 0
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo (.ass)",
+    "contextoId" : null,
+    "tempoTotalMs" : 3,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 1,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T16:08:43.412332400Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 1,
+      "criticas" : 1
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo (.ass)",
+    "contextoId" : null,
+    "tempoTotalMs" : 4,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T16:08:43.433310200Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 0,
+      "criticas" : 0
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo (.ass)",
+    "contextoId" : null,
+    "tempoTotalMs" : 6,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T16:17:04.595158700Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 0,
+      "criticas" : 0
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo (.ass)",
+    "contextoId" : null,
+    "tempoTotalMs" : 3,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 1,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T16:17:09.838812200Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 1,
+      "criticas" : 1
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo (.ass)",
+    "contextoId" : null,
+    "tempoTotalMs" : 3,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T16:17:09.860363600Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 0,
+      "criticas" : 0
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo (.ass)",
+    "contextoId" : null,
+    "tempoTotalMs" : 5,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T16:18:33.288464500Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 0,
+      "criticas" : 0
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo (.ass)",
+    "contextoId" : null,
+    "tempoTotalMs" : 5,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 1,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T16:18:38.603026100Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 1,
+      "criticas" : 1
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo (.ass)",
+    "contextoId" : null,
+    "tempoTotalMs" : 3,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T16:18:38.623816300Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 0,
+      "criticas" : 0
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo (.ass)",
+    "contextoId" : null,
+    "tempoTotalMs" : 5,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T16:41:49.150082100Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 0,
+      "criticas" : 0
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo (.ass)",
+    "contextoId" : null,
+    "tempoTotalMs" : 4,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 1,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T16:41:54.102297100Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 1,
+      "criticas" : 1
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo (.ass)",
+    "contextoId" : null,
+    "tempoTotalMs" : 3,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T16:41:54.120322600Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 0,
+      "criticas" : 0
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo (.ass)",
+    "contextoId" : null,
+    "tempoTotalMs" : 6,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T17:10:26.601196800Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 0,
+      "criticas" : 0
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo (.ass)",
+    "contextoId" : null,
+    "tempoTotalMs" : 4,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 1,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T17:10:32.106937200Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 1,
+      "criticas" : 1
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo (.ass)",
+    "contextoId" : null,
+    "tempoTotalMs" : 5,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T17:10:32.134003200Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 0,
+      "criticas" : 0
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo (.ass)",
+    "contextoId" : null,
+    "tempoTotalMs" : 8,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T17:19:16.750113Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 0,
+      "criticas" : 0
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo (.ass)",
+    "contextoId" : null,
+    "tempoTotalMs" : 7,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 1,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T17:19:22.452485500Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 1,
+      "criticas" : 1
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo (.ass)",
+    "contextoId" : null,
+    "tempoTotalMs" : 5,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T17:19:22.486403700Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 0,
+      "criticas" : 0
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo (.ass)",
+    "contextoId" : null,
+    "tempoTotalMs" : 7,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T17:24:54.855053Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 0,
+      "criticas" : 0
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo (.ass)",
+    "contextoId" : null,
+    "tempoTotalMs" : 4,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 1,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T17:25:00.458742900Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 1,
+      "criticas" : 1
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo (.ass)",
+    "contextoId" : null,
+    "tempoTotalMs" : 5,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T17:25:00.483335900Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 0,
+      "criticas" : 0
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo (.ass)",
+    "contextoId" : null,
+    "tempoTotalMs" : 5,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T17:33:42.840428Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 0,
+      "criticas" : 0
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo (.ass)",
+    "contextoId" : null,
+    "tempoTotalMs" : 3,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 1,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T17:33:48.529957900Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 1,
+      "criticas" : 1
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo (.ass)",
+    "contextoId" : null,
+    "tempoTotalMs" : 3,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T17:33:48.555108400Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 0,
+      "criticas" : 0
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo (.ass)",
+    "contextoId" : null,
+    "tempoTotalMs" : 7,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T17:38:44.093708200Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 0,
+      "criticas" : 0
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo (.ass)",
+    "contextoId" : null,
+    "tempoTotalMs" : 4,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 1,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T17:38:49.598508600Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 1,
+      "criticas" : 1
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo (.ass)",
+    "contextoId" : null,
+    "tempoTotalMs" : 6,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T17:38:49.638345500Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 0,
+      "criticas" : 0
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo (.ass)",
+    "contextoId" : null,
+    "tempoTotalMs" : 5,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T18:10:06.223704Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 0,
+      "criticas" : 0
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo (.ass)",
+    "contextoId" : null,
+    "tempoTotalMs" : 3,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 1,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T18:10:11.359012300Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 1,
+      "criticas" : 1
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo (.ass)",
+    "contextoId" : null,
+    "tempoTotalMs" : 2,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T18:10:11.376059400Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 0,
+      "criticas" : 0
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo (.ass)",
+    "contextoId" : null,
     "tempoTotalMs" : 75,
     "arquivosProcessados" : 1,
     "itensDetectados" : 0,
     "itensCorrigidos" : 0,
     "registradoEm" : "2026-07-13T19:01:22.327031Z",
+    "origemDoRegistro" : "EXECUCAO",
     "medidas" : {
       "anomalias" : 0,
       "criticas" : 0
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo (.ass)",
+    "contextoId" : null,
+    "tempoTotalMs" : 6,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T19:07:27.205455500Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 0,
+      "criticas" : 0
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo (.ass)",
+    "contextoId" : null,
+    "tempoTotalMs" : 3,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 1,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T19:07:32.248773100Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 1,
+      "criticas" : 1
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo (.ass)",
+    "contextoId" : null,
+    "tempoTotalMs" : 2,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T19:07:32.268340400Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 0,
+      "criticas" : 0
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo (.ass)",
+    "contextoId" : null,
+    "tempoTotalMs" : 5,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T19:10:29.251719700Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 0,
+      "criticas" : 0
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo (.ass)",
+    "contextoId" : null,
+    "tempoTotalMs" : 3,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 1,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T19:10:34.174744500Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 1,
+      "criticas" : 1
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo (.ass)",
+    "contextoId" : null,
+    "tempoTotalMs" : 2,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T19:10:34.193300Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 0,
+      "criticas" : 0
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo (.ass)",
+    "contextoId" : null,
+    "tempoTotalMs" : 5,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T19:21:24.841953400Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 0,
+      "criticas" : 0
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo (.ass)",
+    "contextoId" : null,
+    "tempoTotalMs" : 4,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 1,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T19:21:30.152326500Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 1,
+      "criticas" : 1
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo (.ass)",
+    "contextoId" : null,
+    "tempoTotalMs" : 3,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T19:21:30.172435500Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 0,
+      "criticas" : 0
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo (.ass)",
+    "contextoId" : null,
+    "tempoTotalMs" : 5,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T19:27:23.781960800Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 0,
+      "criticas" : 0
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo (.ass)",
+    "contextoId" : null,
+    "tempoTotalMs" : 4,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 1,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T19:27:28.722004500Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 1,
+      "criticas" : 1
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo (.ass)",
+    "contextoId" : null,
+    "tempoTotalMs" : 2,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T19:27:28.739153300Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 0,
+      "criticas" : 0
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo (.ass)",
+    "contextoId" : null,
+    "tempoTotalMs" : 7,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T19:39:57.306427100Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 0,
+      "criticas" : 0
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo (.ass)",
+    "contextoId" : null,
+    "tempoTotalMs" : 4,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T19:49:07.264456300Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 0,
+      "criticas" : 0
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo (.ass)",
+    "contextoId" : null,
+    "tempoTotalMs" : 6,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T19:51:57.514432900Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 0,
+      "criticas" : 0
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo (.ass)",
+    "contextoId" : null,
+    "tempoTotalMs" : 5,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T19:55:26.071616400Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 0,
+      "criticas" : 0
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo (.ass)",
+    "contextoId" : null,
+    "tempoTotalMs" : 4,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T19:57:01.678922500Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 0,
+      "criticas" : 0
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo (.ass)",
+    "contextoId" : null,
+    "tempoTotalMs" : 3,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 1,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T19:57:06.667338900Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 1,
+      "criticas" : 1
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo (.ass)",
+    "contextoId" : null,
+    "tempoTotalMs" : 2,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T19:57:06.683918600Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 0,
+      "criticas" : 0
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo (.ass)",
+    "contextoId" : null,
+    "tempoTotalMs" : 6,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T20:21:42.432077400Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 0,
+      "criticas" : 0
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo (.ass)",
+    "contextoId" : null,
+    "tempoTotalMs" : 4,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 1,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T20:21:47.633474600Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 1,
+      "criticas" : 1
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo (.ass)",
+    "contextoId" : null,
+    "tempoTotalMs" : 3,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T20:21:47.653508700Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 0,
+      "criticas" : 0
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo (.ass)",
+    "contextoId" : null,
+    "tempoTotalMs" : 6,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T20:24:55.524386600Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 0,
+      "criticas" : 0
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo (.ass)",
+    "contextoId" : null,
+    "tempoTotalMs" : 3,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 1,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T20:25:00.835365900Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 1,
+      "criticas" : 1
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo (.ass)",
+    "contextoId" : null,
+    "tempoTotalMs" : 2,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T20:25:00.854438400Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 0,
+      "criticas" : 0
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo (.ass)",
+    "contextoId" : null,
+    "tempoTotalMs" : 6,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T20:32:11.728299800Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 0,
+      "criticas" : 0
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo (.ass)",
+    "contextoId" : null,
+    "tempoTotalMs" : 6,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T20:51:57.739850100Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 0,
+      "criticas" : 0
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo (.ass)",
+    "contextoId" : null,
+    "tempoTotalMs" : 4,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 1,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T20:52:03.327555900Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 1,
+      "criticas" : 1
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo (.ass)",
+    "contextoId" : null,
+    "tempoTotalMs" : 4,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T20:52:03.351330100Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 0,
+      "criticas" : 0
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo (.ass)",
+    "contextoId" : null,
+    "tempoTotalMs" : 7,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T20:53:09.904087400Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 0,
+      "criticas" : 0
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo (.ass)",
+    "contextoId" : null,
+    "tempoTotalMs" : 4,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 1,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T20:53:15.904548400Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 1,
+      "criticas" : 1
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo (.ass)",
+    "contextoId" : null,
+    "tempoTotalMs" : 4,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T20:53:15.930029700Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 0,
+      "criticas" : 0
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo (.ass)",
+    "contextoId" : null,
+    "tempoTotalMs" : 6,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T21:06:30.586643600Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 0,
+      "criticas" : 0
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo (.ass)",
+    "contextoId" : null,
+    "tempoTotalMs" : 4,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 1,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T21:06:35.978013Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 1,
+      "criticas" : 1
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo (.ass)",
+    "contextoId" : null,
+    "tempoTotalMs" : 3,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T21:06:35.997619300Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 0,
+      "criticas" : 0
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo (.ass)",
+    "contextoId" : null,
+    "tempoTotalMs" : 6,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T21:15:10.338110200Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 0,
+      "criticas" : 0
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo (.ass)",
+    "contextoId" : null,
+    "tempoTotalMs" : 3,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 1,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T21:15:15.772756Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 1,
+      "criticas" : 1
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo (.ass)",
+    "contextoId" : null,
+    "tempoTotalMs" : 3,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T21:15:15.795322300Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 0,
+      "criticas" : 0
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo (.ass)",
+    "contextoId" : null,
+    "tempoTotalMs" : 6,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T21:30:12.452324900Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 0,
+      "criticas" : 0
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo (.ass)",
+    "contextoId" : null,
+    "tempoTotalMs" : 5,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T21:31:14.877866Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 0,
+      "criticas" : 0
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo (.ass)",
+    "contextoId" : null,
+    "tempoTotalMs" : 3,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 1,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T21:31:20.324376700Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 1,
+      "criticas" : 1
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo (.ass)",
+    "contextoId" : null,
+    "tempoTotalMs" : 2,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T21:31:20.347210800Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 0,
+      "criticas" : 0
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo (.ass)",
+    "contextoId" : null,
+    "tempoTotalMs" : 4,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T21:34:46.917521100Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 0,
+      "criticas" : 0
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo (.ass)",
+    "contextoId" : null,
+    "tempoTotalMs" : 3,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 1,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T21:34:52.013259300Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 1,
+      "criticas" : 1
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo (.ass)",
+    "contextoId" : null,
+    "tempoTotalMs" : 3,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T21:34:52.032457200Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 0,
+      "criticas" : 0
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo (.ass)",
+    "contextoId" : null,
+    "tempoTotalMs" : 6,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T21:48:14.176617800Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 0,
+      "criticas" : 0
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo (.ass)",
+    "contextoId" : null,
+    "tempoTotalMs" : 4,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 1,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T21:48:19.754146Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 1,
+      "criticas" : 1
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo (.ass)",
+    "contextoId" : null,
+    "tempoTotalMs" : 3,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T21:48:19.778400Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 0,
+      "criticas" : 0
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo (.ass)",
+    "contextoId" : null,
+    "tempoTotalMs" : 6,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T21:59:14.787449200Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 0,
+      "criticas" : 0
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo (.ass)",
+    "contextoId" : null,
+    "tempoTotalMs" : 4,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 1,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T21:59:20.343297100Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 1,
+      "criticas" : 1
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo (.ass)",
+    "contextoId" : null,
+    "tempoTotalMs" : 3,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T21:59:20.368103600Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 0,
+      "criticas" : 0
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo (.ass)",
+    "contextoId" : null,
+    "tempoTotalMs" : 5,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T22:01:58.586467900Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 0,
+      "criticas" : 0
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo (.ass)",
+    "contextoId" : null,
+    "tempoTotalMs" : 4,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 1,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T22:02:04.023692500Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 1,
+      "criticas" : 1
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo (.ass)",
+    "contextoId" : null,
+    "tempoTotalMs" : 3,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T22:02:04.044653200Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 0,
+      "criticas" : 0
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo (.ass)",
+    "contextoId" : null,
+    "tempoTotalMs" : 6,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T22:02:53.885782600Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 0,
+      "criticas" : 0
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo (.ass)",
+    "contextoId" : null,
+    "tempoTotalMs" : 3,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 1,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T22:02:59.252251300Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 1,
+      "criticas" : 1
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo (.ass)",
+    "contextoId" : null,
+    "tempoTotalMs" : 3,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T22:02:59.273716400Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 0,
+      "criticas" : 0
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo de Legendas",
+    "contextoId" : null,
+    "tempoTotalMs" : 5,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T22:10:19.240154500Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 0,
+      "criticas" : 0,
+      "formatoOriginal" : "ASS",
+      "formatoTraduzido" : "ASS"
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo de Legendas",
+    "contextoId" : null,
+    "tempoTotalMs" : 4,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T22:10:24.601086200Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 0,
+      "criticas" : 0,
+      "formatoOriginal" : "SRT",
+      "formatoTraduzido" : "SRT"
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo de Legendas",
+    "contextoId" : null,
+    "tempoTotalMs" : 4,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 1,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T22:10:24.626684100Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 1,
+      "criticas" : 1,
+      "formatoOriginal" : "ASS",
+      "formatoTraduzido" : "ASS"
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo de Legendas",
+    "contextoId" : null,
+    "tempoTotalMs" : 3,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T22:10:24.646762600Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 0,
+      "criticas" : 0,
+      "formatoOriginal" : "ASS",
+      "formatoTraduzido" : "ASS"
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo de Legendas",
+    "contextoId" : null,
+    "tempoTotalMs" : 11,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T22:10:36.845131500Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 0,
+      "criticas" : 0,
+      "formatoOriginal" : "SRT",
+      "formatoTraduzido" : "SRT"
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo de Legendas",
+    "contextoId" : null,
+    "tempoTotalMs" : 5,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 1,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T22:10:36.979101700Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 1,
+      "criticas" : 1,
+      "formatoOriginal" : "ASS",
+      "formatoTraduzido" : "ASS"
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo de Legendas",
+    "contextoId" : null,
+    "tempoTotalMs" : 4,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T22:10:37.002145100Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 0,
+      "criticas" : 0,
+      "formatoOriginal" : "ASS",
+      "formatoTraduzido" : "ASS"
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo de Legendas",
+    "contextoId" : null,
+    "tempoTotalMs" : 6,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T22:10:56.802095900Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 0,
+      "criticas" : 0,
+      "formatoOriginal" : "ASS",
+      "formatoTraduzido" : "ASS"
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo de Legendas",
+    "contextoId" : null,
+    "tempoTotalMs" : 5,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T22:11:02.261262800Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 0,
+      "criticas" : 0,
+      "formatoOriginal" : "SRT",
+      "formatoTraduzido" : "SRT"
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo de Legendas",
+    "contextoId" : null,
+    "tempoTotalMs" : 4,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 1,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T22:11:02.291584700Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 1,
+      "criticas" : 1,
+      "formatoOriginal" : "ASS",
+      "formatoTraduzido" : "ASS"
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo de Legendas",
+    "contextoId" : null,
+    "tempoTotalMs" : 4,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T22:11:02.319694Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 0,
+      "criticas" : 0,
+      "formatoOriginal" : "ASS",
+      "formatoTraduzido" : "ASS"
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo de Legendas",
+    "contextoId" : null,
+    "tempoTotalMs" : 10,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T22:11:44.005715600Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 0,
+      "criticas" : 0,
+      "formatoOriginal" : "SRT",
+      "formatoTraduzido" : "SRT"
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo de Legendas",
+    "contextoId" : null,
+    "tempoTotalMs" : 4,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 1,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T22:11:44.141328400Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 1,
+      "criticas" : 1,
+      "formatoOriginal" : "ASS",
+      "formatoTraduzido" : "ASS"
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo de Legendas",
+    "contextoId" : null,
+    "tempoTotalMs" : 4,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T22:11:44.167295600Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 0,
+      "criticas" : 0,
+      "formatoOriginal" : "ASS",
+      "formatoTraduzido" : "ASS"
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo de Legendas",
+    "contextoId" : null,
+    "tempoTotalMs" : 8,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T22:18:20.407385700Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 0,
+      "criticas" : 0,
+      "formatoOriginal" : "ASS",
+      "formatoTraduzido" : "ASS"
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo de Legendas",
+    "contextoId" : null,
+    "tempoTotalMs" : 5,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T22:18:25.815491800Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 0,
+      "criticas" : 0,
+      "formatoOriginal" : "SRT",
+      "formatoTraduzido" : "SRT"
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo de Legendas",
+    "contextoId" : null,
+    "tempoTotalMs" : 4,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 1,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T22:18:25.851087500Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 1,
+      "criticas" : 1,
+      "formatoOriginal" : "ASS",
+      "formatoTraduzido" : "ASS"
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo de Legendas",
+    "contextoId" : null,
+    "tempoTotalMs" : 3,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T22:18:25.872646600Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 0,
+      "criticas" : 0,
+      "formatoOriginal" : "ASS",
+      "formatoTraduzido" : "ASS"
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo de Legendas",
+    "contextoId" : null,
+    "tempoTotalMs" : 6,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T22:34:59.791437800Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 0,
+      "criticas" : 0,
+      "formatoOriginal" : "ASS",
+      "formatoTraduzido" : "ASS"
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo de Legendas",
+    "contextoId" : null,
+    "tempoTotalMs" : 4,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T22:35:05.345929Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 0,
+      "criticas" : 0,
+      "formatoOriginal" : "SRT",
+      "formatoTraduzido" : "SRT"
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo de Legendas",
+    "contextoId" : null,
+    "tempoTotalMs" : 4,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 1,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T22:35:05.381761300Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 1,
+      "criticas" : 1,
+      "formatoOriginal" : "ASS",
+      "formatoTraduzido" : "ASS"
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo de Legendas",
+    "contextoId" : null,
+    "tempoTotalMs" : 5,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T22:35:05.404849Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 0,
+      "criticas" : 0,
+      "formatoOriginal" : "ASS",
+      "formatoTraduzido" : "ASS"
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo de Legendas",
+    "contextoId" : null,
+    "tempoTotalMs" : 8,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T22:47:22.415388100Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 0,
+      "criticas" : 0,
+      "formatoOriginal" : "ASS",
+      "formatoTraduzido" : "ASS"
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo de Legendas",
+    "contextoId" : null,
+    "tempoTotalMs" : 4,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T22:47:27.880173400Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 0,
+      "criticas" : 0,
+      "formatoOriginal" : "SRT",
+      "formatoTraduzido" : "SRT"
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo de Legendas",
+    "contextoId" : null,
+    "tempoTotalMs" : 6,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 1,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T22:47:27.919405800Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 1,
+      "criticas" : 1,
+      "formatoOriginal" : "ASS",
+      "formatoTraduzido" : "ASS"
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo de Legendas",
+    "contextoId" : null,
+    "tempoTotalMs" : 3,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T22:47:27.940503500Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 0,
+      "criticas" : 0,
+      "formatoOriginal" : "ASS",
+      "formatoTraduzido" : "ASS"
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo de Legendas",
+    "contextoId" : null,
+    "tempoTotalMs" : 7,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T23:07:47.503092800Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 0,
+      "criticas" : 0,
+      "formatoOriginal" : "ASS",
+      "formatoTraduzido" : "ASS"
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo de Legendas",
+    "contextoId" : null,
+    "tempoTotalMs" : 3,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T23:07:53.040996200Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 0,
+      "criticas" : 0,
+      "formatoOriginal" : "SRT",
+      "formatoTraduzido" : "SRT"
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo de Legendas",
+    "contextoId" : null,
+    "tempoTotalMs" : 4,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 1,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T23:07:53.075612900Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 1,
+      "criticas" : 1,
+      "formatoOriginal" : "ASS",
+      "formatoTraduzido" : "ASS"
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo de Legendas",
+    "contextoId" : null,
+    "tempoTotalMs" : 3,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T23:07:53.099760Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 0,
+      "criticas" : 0,
+      "formatoOriginal" : "ASS",
+      "formatoTraduzido" : "ASS"
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo de Legendas",
+    "contextoId" : null,
+    "tempoTotalMs" : 7,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T23:31:36.755158800Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 0,
+      "criticas" : 0,
+      "formatoOriginal" : "ASS",
+      "formatoTraduzido" : "ASS"
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo de Legendas",
+    "contextoId" : null,
+    "tempoTotalMs" : 5,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T23:31:43.275652800Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 0,
+      "criticas" : 0,
+      "formatoOriginal" : "SRT",
+      "formatoTraduzido" : "SRT"
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo de Legendas",
+    "contextoId" : null,
+    "tempoTotalMs" : 4,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 1,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T23:31:43.320831800Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 1,
+      "criticas" : 1,
+      "formatoOriginal" : "ASS",
+      "formatoTraduzido" : "ASS"
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo de Legendas",
+    "contextoId" : null,
+    "tempoTotalMs" : 4,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T23:31:43.349934600Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 0,
+      "criticas" : 0,
+      "formatoOriginal" : "ASS",
+      "formatoTraduzido" : "ASS"
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo de Legendas",
+    "contextoId" : null,
+    "tempoTotalMs" : 7,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T23:31:51.731894400Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 0,
+      "criticas" : 0,
+      "formatoOriginal" : "ASS",
+      "formatoTraduzido" : "ASS"
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo de Legendas",
+    "contextoId" : null,
+    "tempoTotalMs" : 4,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T23:31:57.357291300Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 0,
+      "criticas" : 0,
+      "formatoOriginal" : "SRT",
+      "formatoTraduzido" : "SRT"
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo de Legendas",
+    "contextoId" : null,
+    "tempoTotalMs" : 5,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 1,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T23:31:57.393871400Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 1,
+      "criticas" : 1,
+      "formatoOriginal" : "ASS",
+      "formatoTraduzido" : "ASS"
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo de Legendas",
+    "contextoId" : null,
+    "tempoTotalMs" : 4,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T23:31:57.418076400Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 0,
+      "criticas" : 0,
+      "formatoOriginal" : "ASS",
+      "formatoTraduzido" : "ASS"
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo de Legendas",
+    "contextoId" : null,
+    "tempoTotalMs" : 6,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T23:32:25.986557800Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 0,
+      "criticas" : 0,
+      "formatoOriginal" : "ASS",
+      "formatoTraduzido" : "ASS"
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo de Legendas",
+    "contextoId" : null,
+    "tempoTotalMs" : 3,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T23:32:31.501945700Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 0,
+      "criticas" : 0,
+      "formatoOriginal" : "SRT",
+      "formatoTraduzido" : "SRT"
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo de Legendas",
+    "contextoId" : null,
+    "tempoTotalMs" : 4,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 1,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T23:32:31.538564600Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 1,
+      "criticas" : 1,
+      "formatoOriginal" : "ASS",
+      "formatoTraduzido" : "ASS"
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo de Legendas",
+    "contextoId" : null,
+    "tempoTotalMs" : 3,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T23:32:31.561697300Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 0,
+      "criticas" : 0,
+      "formatoOriginal" : "ASS",
+      "formatoTraduzido" : "ASS"
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo de Legendas",
+    "contextoId" : null,
+    "tempoTotalMs" : 6,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T23:33:59.256580Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 0,
+      "criticas" : 0,
+      "formatoOriginal" : "ASS",
+      "formatoTraduzido" : "ASS"
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo de Legendas",
+    "contextoId" : null,
+    "tempoTotalMs" : 4,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T23:34:04.718605900Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 0,
+      "criticas" : 0,
+      "formatoOriginal" : "SRT",
+      "formatoTraduzido" : "SRT"
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo de Legendas",
+    "contextoId" : null,
+    "tempoTotalMs" : 5,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 1,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T23:34:04.756942400Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 1,
+      "criticas" : 1,
+      "formatoOriginal" : "ASS",
+      "formatoTraduzido" : "ASS"
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo de Legendas",
+    "contextoId" : null,
+    "tempoTotalMs" : 4,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-13T23:34:04.780518600Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 0,
+      "criticas" : 0,
+      "formatoOriginal" : "ASS",
+      "formatoTraduzido" : "ASS"
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo de Legendas",
+    "contextoId" : null,
+    "tempoTotalMs" : 7,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-14T09:39:36.262438200Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 0,
+      "criticas" : 0,
+      "formatoOriginal" : "ASS",
+      "formatoTraduzido" : "ASS"
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo de Legendas",
+    "contextoId" : null,
+    "tempoTotalMs" : 5,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-14T09:39:42.155960400Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 0,
+      "criticas" : 0,
+      "formatoOriginal" : "SRT",
+      "formatoTraduzido" : "SRT"
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo de Legendas",
+    "contextoId" : null,
+    "tempoTotalMs" : 5,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 1,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-14T09:39:42.198611800Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 1,
+      "criticas" : 1,
+      "formatoOriginal" : "ASS",
+      "formatoTraduzido" : "ASS"
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo de Legendas",
+    "contextoId" : null,
+    "tempoTotalMs" : 4,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-14T09:39:42.273598300Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 0,
+      "criticas" : 0,
+      "formatoOriginal" : "ASS",
+      "formatoTraduzido" : "ASS"
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo de Legendas",
+    "contextoId" : null,
+    "tempoTotalMs" : 7,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-14T09:39:49.483022Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 0,
+      "criticas" : 0,
+      "formatoOriginal" : "ASS",
+      "formatoTraduzido" : "ASS"
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo de Legendas",
+    "contextoId" : null,
+    "tempoTotalMs" : 4,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-14T09:39:55.014022800Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 0,
+      "criticas" : 0,
+      "formatoOriginal" : "SRT",
+      "formatoTraduzido" : "SRT"
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo de Legendas",
+    "contextoId" : null,
+    "tempoTotalMs" : 4,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 1,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-14T09:39:55.050996500Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 1,
+      "criticas" : 1,
+      "formatoOriginal" : "ASS",
+      "formatoTraduzido" : "ASS"
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo de Legendas",
+    "contextoId" : null,
+    "tempoTotalMs" : 3,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-14T09:39:55.073185300Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 0,
+      "criticas" : 0,
+      "formatoOriginal" : "ASS",
+      "formatoTraduzido" : "ASS"
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo de Legendas",
+    "contextoId" : null,
+    "tempoTotalMs" : 6,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-14T09:46:06.435317400Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 0,
+      "criticas" : 0,
+      "formatoOriginal" : "ASS",
+      "formatoTraduzido" : "ASS",
+      "modo" : "AMBAS"
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo de Legendas",
+    "contextoId" : null,
+    "tempoTotalMs" : 4,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-14T09:46:11.198001800Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 0,
+      "criticas" : 0,
+      "formatoOriginal" : "SRT",
+      "formatoTraduzido" : "SRT",
+      "modo" : "AMBAS"
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo de Legendas",
+    "contextoId" : null,
+    "tempoTotalMs" : 5,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 1,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-14T09:46:11.240653300Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 1,
+      "criticas" : 1,
+      "formatoOriginal" : "ASS",
+      "formatoTraduzido" : "ASS",
+      "modo" : "AMBAS"
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo de Legendas",
+    "contextoId" : null,
+    "tempoTotalMs" : 4,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-14T09:46:11.268713500Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 0,
+      "criticas" : 0,
+      "formatoOriginal" : "ASS",
+      "formatoTraduzido" : "ASS",
+      "modo" : "AMBAS"
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo de Legendas",
+    "contextoId" : null,
+    "tempoTotalMs" : 6,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-14T09:46:51.370811700Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 0,
+      "criticas" : 0,
+      "formatoOriginal" : "ASS",
+      "formatoTraduzido" : "ASS",
+      "modo" : "AMBAS"
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo de Legendas",
+    "contextoId" : null,
+    "tempoTotalMs" : 4,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-14T09:46:56.161435700Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 0,
+      "criticas" : 0,
+      "formatoOriginal" : "SRT",
+      "formatoTraduzido" : "SRT",
+      "modo" : "AMBAS"
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo de Legendas",
+    "contextoId" : null,
+    "tempoTotalMs" : 4,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 1,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-14T09:46:56.203719600Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 1,
+      "criticas" : 1,
+      "formatoOriginal" : "ASS",
+      "formatoTraduzido" : "ASS",
+      "modo" : "AMBAS"
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo de Legendas",
+    "contextoId" : null,
+    "tempoTotalMs" : 4,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-14T09:46:56.232407900Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 0,
+      "criticas" : 0,
+      "formatoOriginal" : "ASS",
+      "formatoTraduzido" : "ASS",
+      "modo" : "AMBAS"
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo de Legendas",
+    "contextoId" : null,
+    "tempoTotalMs" : 6,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-14T09:50:29.942368500Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 0,
+      "criticas" : 0,
+      "formatoOriginal" : "ASS",
+      "modo" : "ORIGINAL"
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo de Legendas",
+    "contextoId" : null,
+    "tempoTotalMs" : 6,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-14T09:50:30.107836500Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 0,
+      "criticas" : 0,
+      "formatoOriginal" : "ASS",
+      "formatoTraduzido" : "ASS",
+      "modo" : "AMBAS"
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo de Legendas",
+    "contextoId" : null,
+    "tempoTotalMs" : 3,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-14T09:50:34.792180800Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 0,
+      "criticas" : 0,
+      "formatoOriginal" : "ASS",
+      "modo" : "ORIGINAL"
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo de Legendas",
+    "contextoId" : null,
+    "tempoTotalMs" : 3,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 2,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-14T09:50:34.815215200Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 2,
+      "criticas" : 1,
+      "formatoOriginal" : "ASS",
+      "modo" : "ORIGINAL"
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo de Legendas",
+    "contextoId" : null,
+    "tempoTotalMs" : 5,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-14T09:50:34.843236Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 0,
+      "criticas" : 0,
+      "formatoOriginal" : "SRT",
+      "formatoTraduzido" : "SRT",
+      "modo" : "AMBAS"
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo de Legendas",
+    "contextoId" : null,
+    "tempoTotalMs" : 5,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 1,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-14T09:50:34.881246800Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 1,
+      "criticas" : 1,
+      "formatoOriginal" : "ASS",
+      "formatoTraduzido" : "ASS",
+      "modo" : "AMBAS"
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo de Legendas",
+    "contextoId" : null,
+    "tempoTotalMs" : 3,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-14T09:50:34.900255900Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 0,
+      "criticas" : 0,
+      "formatoOriginal" : "ASS",
+      "formatoTraduzido" : "ASS",
+      "modo" : "AMBAS"
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo de Legendas",
+    "contextoId" : null,
+    "tempoTotalMs" : 7,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-14T09:51:34.729657200Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 0,
+      "criticas" : 0,
+      "formatoOriginal" : "ASS",
+      "modo" : "ORIGINAL"
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo de Legendas",
+    "contextoId" : null,
+    "tempoTotalMs" : 5,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-14T09:51:34.887992100Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 0,
+      "criticas" : 0,
+      "formatoOriginal" : "ASS",
+      "formatoTraduzido" : "ASS",
+      "modo" : "AMBAS"
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo de Legendas",
+    "contextoId" : null,
+    "tempoTotalMs" : 4,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-14T09:51:39.542421Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 0,
+      "criticas" : 0,
+      "formatoOriginal" : "ASS",
+      "modo" : "ORIGINAL"
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo de Legendas",
+    "contextoId" : null,
+    "tempoTotalMs" : 3,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 2,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-14T09:51:39.565942600Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 2,
+      "criticas" : 1,
+      "formatoOriginal" : "ASS",
+      "modo" : "ORIGINAL"
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo de Legendas",
+    "contextoId" : null,
+    "tempoTotalMs" : 4,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-14T09:51:39.591955600Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 0,
+      "criticas" : 0,
+      "formatoOriginal" : "SRT",
+      "formatoTraduzido" : "SRT",
+      "modo" : "AMBAS"
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo de Legendas",
+    "contextoId" : null,
+    "tempoTotalMs" : 5,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 1,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-14T09:51:39.634969900Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 1,
+      "criticas" : 1,
+      "formatoOriginal" : "ASS",
+      "formatoTraduzido" : "ASS",
+      "modo" : "AMBAS"
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo de Legendas",
+    "contextoId" : null,
+    "tempoTotalMs" : 4,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-14T09:51:39.659055900Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 0,
+      "criticas" : 0,
+      "formatoOriginal" : "ASS",
+      "formatoTraduzido" : "ASS",
+      "modo" : "AMBAS"
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo de Legendas",
+    "contextoId" : null,
+    "tempoTotalMs" : 5,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 2,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-14T09:51:39.688086800Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 2,
+      "criticas" : 1,
+      "formatoTraduzido" : "ASS",
+      "modo" : "TRADUZIDO"
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo de Legendas",
+    "contextoId" : null,
+    "tempoTotalMs" : 6,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-14T09:53:24.658228600Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 0,
+      "criticas" : 0,
+      "formatoOriginal" : "ASS",
+      "modo" : "ORIGINAL"
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo de Legendas",
+    "contextoId" : null,
+    "tempoTotalMs" : 5,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-14T09:53:24.801959800Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 0,
+      "criticas" : 0,
+      "formatoOriginal" : "ASS",
+      "formatoTraduzido" : "ASS",
+      "modo" : "AMBAS"
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo de Legendas",
+    "contextoId" : null,
+    "tempoTotalMs" : 3,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-14T09:53:30.351052900Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 0,
+      "criticas" : 0,
+      "formatoOriginal" : "ASS",
+      "modo" : "ORIGINAL"
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo de Legendas",
+    "contextoId" : null,
+    "tempoTotalMs" : 3,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 2,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-14T09:53:30.368210200Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 2,
+      "criticas" : 1,
+      "formatoOriginal" : "ASS",
+      "modo" : "ORIGINAL"
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo de Legendas",
+    "contextoId" : null,
+    "tempoTotalMs" : 4,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-14T09:53:30.394219100Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 0,
+      "criticas" : 0,
+      "formatoOriginal" : "SRT",
+      "formatoTraduzido" : "SRT",
+      "modo" : "AMBAS"
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo de Legendas",
+    "contextoId" : null,
+    "tempoTotalMs" : 5,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 1,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-14T09:53:30.428256Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 1,
+      "criticas" : 1,
+      "formatoOriginal" : "ASS",
+      "formatoTraduzido" : "ASS",
+      "modo" : "AMBAS"
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo de Legendas",
+    "contextoId" : null,
+    "tempoTotalMs" : 4,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-14T09:53:30.452269200Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 0,
+      "criticas" : 0,
+      "formatoOriginal" : "ASS",
+      "formatoTraduzido" : "ASS",
+      "modo" : "AMBAS"
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo de Legendas",
+    "contextoId" : null,
+    "tempoTotalMs" : 3,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 2,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-14T09:53:30.480106500Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 2,
+      "criticas" : 1,
+      "formatoTraduzido" : "ASS",
+      "modo" : "TRADUZIDO"
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo de Legendas",
+    "contextoId" : null,
+    "tempoTotalMs" : 7,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-14T10:42:28.433028600Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 0,
+      "criticas" : 0,
+      "formatoOriginal" : "ASS",
+      "modo" : "ORIGINAL"
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo de Legendas",
+    "contextoId" : null,
+    "tempoTotalMs" : 5,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-14T10:42:28.594056600Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 0,
+      "criticas" : 0,
+      "formatoOriginal" : "ASS",
+      "formatoTraduzido" : "ASS",
+      "modo" : "AMBAS"
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo de Legendas",
+    "contextoId" : null,
+    "tempoTotalMs" : 2,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-14T10:42:34.162644200Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 0,
+      "criticas" : 0,
+      "formatoOriginal" : "ASS",
+      "modo" : "ORIGINAL"
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo de Legendas",
+    "contextoId" : null,
+    "tempoTotalMs" : 3,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 2,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-14T10:42:34.186244100Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 2,
+      "criticas" : 1,
+      "formatoOriginal" : "ASS",
+      "modo" : "ORIGINAL"
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo de Legendas",
+    "contextoId" : null,
+    "tempoTotalMs" : 3,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-14T10:42:34.212816100Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 0,
+      "criticas" : 0,
+      "formatoOriginal" : "SRT",
+      "formatoTraduzido" : "SRT",
+      "modo" : "AMBAS"
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo de Legendas",
+    "contextoId" : null,
+    "tempoTotalMs" : 5,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 1,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-14T10:42:34.242932Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 1,
+      "criticas" : 1,
+      "formatoOriginal" : "ASS",
+      "formatoTraduzido" : "ASS",
+      "modo" : "AMBAS"
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo de Legendas",
+    "contextoId" : null,
+    "tempoTotalMs" : 4,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-14T10:42:34.263831200Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 0,
+      "criticas" : 0,
+      "formatoOriginal" : "ASS",
+      "formatoTraduzido" : "ASS",
+      "modo" : "AMBAS"
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo de Legendas",
+    "contextoId" : null,
+    "tempoTotalMs" : 3,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 2,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-14T10:42:34.292862800Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 2,
+      "criticas" : 1,
+      "formatoTraduzido" : "ASS",
+      "modo" : "TRADUZIDO"
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo de Legendas",
+    "contextoId" : null,
+    "tempoTotalMs" : 8,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-14T10:51:39.896190200Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 0,
+      "criticas" : 0,
+      "formatoOriginal" : "ASS",
+      "modo" : "ORIGINAL"
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo de Legendas",
+    "contextoId" : null,
+    "tempoTotalMs" : 3,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 2,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-14T10:51:40.018483300Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 2,
+      "criticas" : 1,
+      "formatoOriginal" : "ASS",
+      "modo" : "ORIGINAL"
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo de Legendas",
+    "contextoId" : null,
+    "tempoTotalMs" : 7,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-14T10:51:40.047105300Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 0,
+      "criticas" : 0,
+      "formatoOriginal" : "SRT",
+      "formatoTraduzido" : "SRT",
+      "modo" : "AMBAS"
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo de Legendas",
+    "contextoId" : null,
+    "tempoTotalMs" : 5,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 1,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-14T10:51:40.080011300Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 1,
+      "criticas" : 1,
+      "formatoOriginal" : "ASS",
+      "formatoTraduzido" : "ASS",
+      "modo" : "AMBAS"
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo de Legendas",
+    "contextoId" : null,
+    "tempoTotalMs" : 3,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-14T10:51:40.099143500Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 0,
+      "criticas" : 0,
+      "formatoOriginal" : "ASS",
+      "formatoTraduzido" : "ASS",
+      "modo" : "AMBAS"
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo de Legendas",
+    "contextoId" : null,
+    "tempoTotalMs" : 3,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 2,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-14T10:51:40.124000600Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 2,
+      "criticas" : 1,
+      "formatoTraduzido" : "ASS",
+      "modo" : "TRADUZIDO"
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo de Legendas",
+    "contextoId" : null,
+    "tempoTotalMs" : 6,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-14T10:55:23.407976900Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 0,
+      "criticas" : 0,
+      "formatoOriginal" : "ASS",
+      "modo" : "ORIGINAL"
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo de Legendas",
+    "contextoId" : null,
+    "tempoTotalMs" : 7,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-14T10:55:23.579795500Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 0,
+      "criticas" : 0,
+      "formatoOriginal" : "ASS",
+      "formatoTraduzido" : "ASS",
+      "modo" : "AMBAS"
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo de Legendas",
+    "contextoId" : null,
+    "tempoTotalMs" : 10,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-14T11:02:49.874951200Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 0,
+      "criticas" : 0,
+      "formatoOriginal" : "ASS",
+      "modo" : "ORIGINAL"
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo de Legendas",
+    "contextoId" : null,
+    "tempoTotalMs" : 4,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 2,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-14T11:02:50.012279700Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 2,
+      "criticas" : 1,
+      "formatoOriginal" : "ASS",
+      "modo" : "ORIGINAL"
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo de Legendas",
+    "contextoId" : null,
+    "tempoTotalMs" : 2,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-14T11:02:50.037869Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 0,
+      "criticas" : 0,
+      "formatoTraduzido" : "ASS",
+      "modo" : "TRADUZIDO"
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo de Legendas",
+    "contextoId" : null,
+    "tempoTotalMs" : 5,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-14T11:02:50.060929400Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 0,
+      "criticas" : 0,
+      "formatoOriginal" : "SRT",
+      "formatoTraduzido" : "SRT",
+      "modo" : "AMBAS"
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo de Legendas",
+    "contextoId" : null,
+    "tempoTotalMs" : 3,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 1,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-14T11:02:50.086476500Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 1,
+      "criticas" : 0,
+      "formatoOriginal" : "ASS",
+      "modo" : "ORIGINAL"
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo de Legendas",
+    "contextoId" : null,
+    "tempoTotalMs" : 5,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 1,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-14T11:02:50.113132900Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 1,
+      "criticas" : 1,
+      "formatoOriginal" : "ASS",
+      "formatoTraduzido" : "ASS",
+      "modo" : "AMBAS"
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo de Legendas",
+    "contextoId" : null,
+    "tempoTotalMs" : 5,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-14T11:02:50.134165800Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 0,
+      "criticas" : 0,
+      "formatoOriginal" : "ASS",
+      "formatoTraduzido" : "ASS",
+      "modo" : "AMBAS"
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo de Legendas",
+    "contextoId" : null,
+    "tempoTotalMs" : 4,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 2,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-14T11:02:50.171214500Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 2,
+      "criticas" : 1,
+      "formatoTraduzido" : "ASS",
+      "modo" : "TRADUZIDO"
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo de Legendas",
+    "contextoId" : null,
+    "tempoTotalMs" : 8,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-14T11:04:20.337698300Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 0,
+      "criticas" : 0,
+      "formatoOriginal" : "ASS",
+      "modo" : "ORIGINAL"
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo de Legendas",
+    "contextoId" : null,
+    "tempoTotalMs" : 5,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-14T11:04:20.478818200Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 0,
+      "criticas" : 0,
+      "formatoOriginal" : "ASS",
+      "formatoTraduzido" : "ASS",
+      "modo" : "AMBAS"
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo de Legendas",
+    "contextoId" : null,
+    "tempoTotalMs" : 2,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-14T11:04:26.126370300Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 0,
+      "criticas" : 0,
+      "formatoOriginal" : "ASS",
+      "modo" : "ORIGINAL"
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo de Legendas",
+    "contextoId" : null,
+    "tempoTotalMs" : 3,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 2,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-14T11:04:26.145400300Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 2,
+      "criticas" : 1,
+      "formatoOriginal" : "ASS",
+      "modo" : "ORIGINAL"
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo de Legendas",
+    "contextoId" : null,
+    "tempoTotalMs" : 4,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-14T11:04:26.170451Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 0,
+      "criticas" : 0,
+      "formatoTraduzido" : "ASS",
+      "modo" : "TRADUZIDO"
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo de Legendas",
+    "contextoId" : null,
+    "tempoTotalMs" : 3,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-14T11:04:26.193651300Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 0,
+      "criticas" : 0,
+      "formatoOriginal" : "SRT",
+      "formatoTraduzido" : "SRT",
+      "modo" : "AMBAS"
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo de Legendas",
+    "contextoId" : null,
+    "tempoTotalMs" : 3,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 1,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-14T11:04:26.224419800Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 1,
+      "criticas" : 0,
+      "formatoOriginal" : "ASS",
+      "modo" : "ORIGINAL"
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo de Legendas",
+    "contextoId" : null,
+    "tempoTotalMs" : 5,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 1,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-14T11:04:26.251478300Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 1,
+      "criticas" : 1,
+      "formatoOriginal" : "ASS",
+      "formatoTraduzido" : "ASS",
+      "modo" : "AMBAS"
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo de Legendas",
+    "contextoId" : null,
+    "tempoTotalMs" : 3,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-14T11:04:26.269927400Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 0,
+      "criticas" : 0,
+      "formatoOriginal" : "ASS",
+      "formatoTraduzido" : "ASS",
+      "modo" : "AMBAS"
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo de Legendas",
+    "contextoId" : null,
+    "tempoTotalMs" : 3,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 2,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-14T11:04:26.294019100Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 2,
+      "criticas" : 1,
+      "formatoTraduzido" : "ASS",
+      "modo" : "TRADUZIDO"
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo de Legendas",
+    "contextoId" : null,
+    "tempoTotalMs" : 6,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-14T11:38:39.335331700Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 0,
+      "criticas" : 0,
+      "formatoOriginal" : "ASS",
+      "modo" : "ORIGINAL"
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo de Legendas",
+    "contextoId" : null,
+    "tempoTotalMs" : 5,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-14T11:38:39.473254600Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 0,
+      "criticas" : 0,
+      "formatoOriginal" : "ASS",
+      "formatoTraduzido" : "ASS",
+      "modo" : "AMBAS"
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo de Legendas",
+    "contextoId" : null,
+    "tempoTotalMs" : 3,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-14T11:38:45.134280800Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 0,
+      "criticas" : 0,
+      "formatoOriginal" : "ASS",
+      "modo" : "ORIGINAL"
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo de Legendas",
+    "contextoId" : null,
+    "tempoTotalMs" : 2,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 2,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-14T11:38:45.156342800Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 2,
+      "criticas" : 1,
+      "formatoOriginal" : "ASS",
+      "modo" : "ORIGINAL"
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo de Legendas",
+    "contextoId" : null,
+    "tempoTotalMs" : 4,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-14T11:38:45.189373600Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 0,
+      "criticas" : 0,
+      "formatoTraduzido" : "ASS",
+      "modo" : "TRADUZIDO"
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo de Legendas",
+    "contextoId" : null,
+    "tempoTotalMs" : 5,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-14T11:38:45.218895400Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 0,
+      "criticas" : 0,
+      "formatoOriginal" : "SRT",
+      "formatoTraduzido" : "SRT",
+      "modo" : "AMBAS"
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo de Legendas",
+    "contextoId" : null,
+    "tempoTotalMs" : 3,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 1,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-14T11:38:45.248975700Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 1,
+      "criticas" : 0,
+      "formatoOriginal" : "ASS",
+      "modo" : "ORIGINAL"
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo de Legendas",
+    "contextoId" : null,
+    "tempoTotalMs" : 4,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 1,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-14T11:38:45.276596800Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 1,
+      "criticas" : 1,
+      "formatoOriginal" : "ASS",
+      "formatoTraduzido" : "ASS",
+      "modo" : "AMBAS"
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo de Legendas",
+    "contextoId" : null,
+    "tempoTotalMs" : 4,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-14T11:38:45.297273800Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 0,
+      "criticas" : 0,
+      "formatoOriginal" : "ASS",
+      "formatoTraduzido" : "ASS",
+      "modo" : "AMBAS"
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo de Legendas",
+    "contextoId" : null,
+    "tempoTotalMs" : 2,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 2,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-14T11:38:45.322518700Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 2,
+      "criticas" : 1,
+      "formatoTraduzido" : "ASS",
+      "modo" : "TRADUZIDO"
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo de Legendas",
+    "contextoId" : null,
+    "tempoTotalMs" : 7,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-14T11:46:32.374400800Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 0,
+      "criticas" : 0,
+      "formatoOriginal" : "ASS",
+      "modo" : "ORIGINAL"
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo de Legendas",
+    "contextoId" : null,
+    "tempoTotalMs" : 5,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-14T11:46:32.506410200Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 0,
+      "criticas" : 0,
+      "formatoOriginal" : "ASS",
+      "formatoTraduzido" : "ASS",
+      "modo" : "AMBAS"
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo de Legendas",
+    "contextoId" : null,
+    "tempoTotalMs" : 4,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-14T11:46:37.964732800Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 0,
+      "criticas" : 0,
+      "formatoOriginal" : "ASS",
+      "modo" : "ORIGINAL"
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo de Legendas",
+    "contextoId" : null,
+    "tempoTotalMs" : 3,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 2,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-14T11:46:37.985561800Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 2,
+      "criticas" : 1,
+      "formatoOriginal" : "ASS",
+      "modo" : "ORIGINAL"
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo de Legendas",
+    "contextoId" : null,
+    "tempoTotalMs" : 2,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-14T11:46:38.010727200Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 0,
+      "criticas" : 0,
+      "formatoTraduzido" : "ASS",
+      "modo" : "TRADUZIDO"
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo de Legendas",
+    "contextoId" : null,
+    "tempoTotalMs" : 5,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-14T11:46:38.033788500Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 0,
+      "criticas" : 0,
+      "formatoOriginal" : "SRT",
+      "formatoTraduzido" : "SRT",
+      "modo" : "AMBAS"
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo de Legendas",
+    "contextoId" : null,
+    "tempoTotalMs" : 3,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 1,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-14T11:46:38.064348600Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 1,
+      "criticas" : 0,
+      "formatoOriginal" : "ASS",
+      "modo" : "ORIGINAL"
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo de Legendas",
+    "contextoId" : null,
+    "tempoTotalMs" : 6,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 1,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-14T11:46:38.096470300Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 1,
+      "criticas" : 1,
+      "formatoOriginal" : "ASS",
+      "formatoTraduzido" : "ASS",
+      "modo" : "AMBAS"
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo de Legendas",
+    "contextoId" : null,
+    "tempoTotalMs" : 4,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-14T11:46:38.119669200Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 0,
+      "criticas" : 0,
+      "formatoOriginal" : "ASS",
+      "formatoTraduzido" : "ASS",
+      "modo" : "AMBAS"
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo de Legendas",
+    "contextoId" : null,
+    "tempoTotalMs" : 3,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 2,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-14T11:46:38.146233600Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 2,
+      "criticas" : 1,
+      "formatoTraduzido" : "ASS",
+      "modo" : "TRADUZIDO"
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo de Legendas",
+    "contextoId" : null,
+    "tempoTotalMs" : 12,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-14T11:50:49.802846200Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 0,
+      "criticas" : 0,
+      "formatoOriginal" : "ASS",
+      "modo" : "ORIGINAL"
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo de Legendas",
+    "contextoId" : null,
+    "tempoTotalMs" : 5,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-14T11:50:50.332864500Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 0,
+      "criticas" : 0,
+      "formatoOriginal" : "ASS",
+      "formatoTraduzido" : "ASS",
+      "modo" : "AMBAS"
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo de Legendas",
+    "contextoId" : null,
+    "tempoTotalMs" : 2,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-14T11:50:50.519553400Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 0,
+      "criticas" : 0,
+      "formatoOriginal" : "ASS",
+      "modo" : "ORIGINAL"
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo de Legendas",
+    "contextoId" : null,
+    "tempoTotalMs" : 3,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 2,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-14T11:50:50.539778600Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 2,
+      "criticas" : 1,
+      "formatoOriginal" : "ASS",
+      "modo" : "ORIGINAL"
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo de Legendas",
+    "contextoId" : null,
+    "tempoTotalMs" : 2,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-14T11:50:50.563532700Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 0,
+      "criticas" : 0,
+      "formatoTraduzido" : "ASS",
+      "modo" : "TRADUZIDO"
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo de Legendas",
+    "contextoId" : null,
+    "tempoTotalMs" : 4,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-14T11:50:50.584658600Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 0,
+      "criticas" : 0,
+      "formatoOriginal" : "SRT",
+      "formatoTraduzido" : "SRT",
+      "modo" : "AMBAS"
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo de Legendas",
+    "contextoId" : null,
+    "tempoTotalMs" : 1,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 1,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-14T11:50:50.609313300Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 1,
+      "criticas" : 0,
+      "formatoOriginal" : "ASS",
+      "modo" : "ORIGINAL"
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo de Legendas",
+    "contextoId" : null,
+    "tempoTotalMs" : 6,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 1,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-14T11:50:50.638136100Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 1,
+      "criticas" : 1,
+      "formatoOriginal" : "ASS",
+      "formatoTraduzido" : "ASS",
+      "modo" : "AMBAS"
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo de Legendas",
+    "contextoId" : null,
+    "tempoTotalMs" : 3,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-14T11:50:50.659195200Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 0,
+      "criticas" : 0,
+      "formatoOriginal" : "ASS",
+      "formatoTraduzido" : "ASS",
+      "modo" : "AMBAS"
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo de Legendas",
+    "contextoId" : null,
+    "tempoTotalMs" : 3,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 2,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-14T11:50:50.685221300Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 2,
+      "criticas" : 1,
+      "formatoTraduzido" : "ASS",
+      "modo" : "TRADUZIDO"
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo de Legendas",
+    "contextoId" : null,
+    "tempoTotalMs" : 7,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-14T12:06:53.107098300Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 0,
+      "criticas" : 0,
+      "formatoOriginal" : "ASS",
+      "modo" : "ORIGINAL"
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo de Legendas",
+    "contextoId" : null,
+    "tempoTotalMs" : 6,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-14T12:06:53.263602400Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 0,
+      "criticas" : 0,
+      "formatoOriginal" : "ASS",
+      "formatoTraduzido" : "ASS",
+      "modo" : "AMBAS"
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo de Legendas",
+    "contextoId" : null,
+    "tempoTotalMs" : 4,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-14T12:07:38.145630700Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 0,
+      "criticas" : 0,
+      "formatoOriginal" : "ASS",
+      "modo" : "ORIGINAL"
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo de Legendas",
+    "contextoId" : null,
+    "tempoTotalMs" : 4,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-14T12:07:38.284879500Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 0,
+      "criticas" : 0,
+      "formatoOriginal" : "ASS",
+      "formatoTraduzido" : "ASS",
+      "modo" : "AMBAS"
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo de Legendas",
+    "contextoId" : null,
+    "tempoTotalMs" : 3,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-14T12:07:44.078827700Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 0,
+      "criticas" : 0,
+      "formatoOriginal" : "ASS",
+      "modo" : "ORIGINAL"
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo de Legendas",
+    "contextoId" : null,
+    "tempoTotalMs" : 3,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 2,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-14T12:07:44.097394500Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 2,
+      "criticas" : 1,
+      "formatoOriginal" : "ASS",
+      "modo" : "ORIGINAL"
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo de Legendas",
+    "contextoId" : null,
+    "tempoTotalMs" : 3,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-14T12:07:44.122542300Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 0,
+      "criticas" : 0,
+      "formatoTraduzido" : "ASS",
+      "modo" : "TRADUZIDO"
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo de Legendas",
+    "contextoId" : null,
+    "tempoTotalMs" : 3,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-14T12:07:44.140653500Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 0,
+      "criticas" : 0,
+      "formatoOriginal" : "SRT",
+      "formatoTraduzido" : "SRT",
+      "modo" : "AMBAS"
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo de Legendas",
+    "contextoId" : null,
+    "tempoTotalMs" : 2,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 1,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-14T12:07:44.165716300Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 1,
+      "criticas" : 0,
+      "formatoOriginal" : "ASS",
+      "modo" : "ORIGINAL"
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo de Legendas",
+    "contextoId" : null,
+    "tempoTotalMs" : 5,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 1,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-14T12:07:44.190042Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 1,
+      "criticas" : 1,
+      "formatoOriginal" : "ASS",
+      "formatoTraduzido" : "ASS",
+      "modo" : "AMBAS"
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo de Legendas",
+    "contextoId" : null,
+    "tempoTotalMs" : 4,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-14T12:07:44.209148500Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 0,
+      "criticas" : 0,
+      "formatoOriginal" : "ASS",
+      "formatoTraduzido" : "ASS",
+      "modo" : "AMBAS"
+    }
+  }, {
+    "tipo" : "Auditoria de Conteudo de Legendas",
+    "contextoId" : null,
+    "tempoTotalMs" : 2,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 2,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-14T12:07:44.233717400Z",
+    "origemDoRegistro" : "TESTE_AUTOMATICO",
+    "medidas" : {
+      "anomalias" : 2,
+      "criticas" : 1,
+      "formatoTraduzido" : "ASS",
+      "modo" : "TRADUZIDO"
     }
   }, {
     "tipo" : "Auditoria de Conteudo de Legendas",
@@ -21,12 +4751,13 @@
     "itensDetectados" : 9,
     "itensCorrigidos" : 0,
     "registradoEm" : "2026-07-29T15:11:01.657824500Z",
+    "origemDoRegistro" : "EXECUCAO",
     "medidas" : {
-      "modo" : "AMBAS",
+      "anomalias" : 9,
+      "criticas" : 0,
       "formatoOriginal" : "ASS",
       "formatoTraduzido" : "ASS",
-      "anomalias" : 9,
-      "criticas" : 0
+      "modo" : "AMBAS"
     }
   }, {
     "tipo" : "Auditoria de Conteudo de Legendas",
@@ -36,12 +4767,13 @@
     "itensDetectados" : 9,
     "itensCorrigidos" : 0,
     "registradoEm" : "2026-07-29T15:11:01.800826100Z",
+    "origemDoRegistro" : "EXECUCAO",
     "medidas" : {
-      "modo" : "AMBAS",
+      "anomalias" : 9,
+      "criticas" : 0,
       "formatoOriginal" : "ASS",
       "formatoTraduzido" : "ASS",
-      "anomalias" : 9,
-      "criticas" : 0
+      "modo" : "AMBAS"
     }
   }, {
     "tipo" : "Auditoria de Conteudo de Legendas",
@@ -51,12 +4783,13 @@
     "itensDetectados" : 9,
     "itensCorrigidos" : 0,
     "registradoEm" : "2026-07-29T15:11:01.891184600Z",
+    "origemDoRegistro" : "EXECUCAO",
     "medidas" : {
-      "modo" : "AMBAS",
+      "anomalias" : 9,
+      "criticas" : 0,
       "formatoOriginal" : "ASS",
       "formatoTraduzido" : "ASS",
-      "anomalias" : 9,
-      "criticas" : 0
+      "modo" : "AMBAS"
     }
   }, {
     "tipo" : "Auditoria de Conteudo de Legendas",
@@ -66,12 +4799,13 @@
     "itensDetectados" : 9,
     "itensCorrigidos" : 0,
     "registradoEm" : "2026-07-29T15:11:02.003587800Z",
+    "origemDoRegistro" : "EXECUCAO",
     "medidas" : {
-      "modo" : "AMBAS",
+      "anomalias" : 9,
+      "criticas" : 0,
       "formatoOriginal" : "ASS",
       "formatoTraduzido" : "ASS",
-      "anomalias" : 9,
-      "criticas" : 0
+      "modo" : "AMBAS"
     }
   }, {
     "tipo" : "Auditoria de Conteudo de Legendas",
@@ -81,12 +4815,13 @@
     "itensDetectados" : 9,
     "itensCorrigidos" : 0,
     "registradoEm" : "2026-07-29T15:11:02.106262300Z",
+    "origemDoRegistro" : "EXECUCAO",
     "medidas" : {
-      "modo" : "AMBAS",
+      "anomalias" : 9,
+      "criticas" : 0,
       "formatoOriginal" : "ASS",
       "formatoTraduzido" : "ASS",
-      "anomalias" : 9,
-      "criticas" : 0
+      "modo" : "AMBAS"
     }
   }, {
     "tipo" : "Auditoria de Conteudo de Legendas",
@@ -96,12 +4831,13 @@
     "itensDetectados" : 9,
     "itensCorrigidos" : 0,
     "registradoEm" : "2026-07-29T15:11:02.235498800Z",
+    "origemDoRegistro" : "EXECUCAO",
     "medidas" : {
-      "modo" : "AMBAS",
+      "anomalias" : 9,
+      "criticas" : 0,
       "formatoOriginal" : "ASS",
       "formatoTraduzido" : "ASS",
-      "anomalias" : 9,
-      "criticas" : 0
+      "modo" : "AMBAS"
     }
   }, {
     "tipo" : "Auditoria de Conteudo de Legendas",
@@ -111,12 +4847,13 @@
     "itensDetectados" : 9,
     "itensCorrigidos" : 0,
     "registradoEm" : "2026-07-29T15:11:02.340686300Z",
+    "origemDoRegistro" : "EXECUCAO",
     "medidas" : {
-      "modo" : "AMBAS",
+      "anomalias" : 9,
+      "criticas" : 0,
       "formatoOriginal" : "ASS",
       "formatoTraduzido" : "ASS",
-      "anomalias" : 9,
-      "criticas" : 0
+      "modo" : "AMBAS"
     }
   }, {
     "tipo" : "Auditoria de Conteudo de Legendas",
@@ -126,12 +4863,13 @@
     "itensDetectados" : 9,
     "itensCorrigidos" : 0,
     "registradoEm" : "2026-07-29T15:11:02.438688100Z",
+    "origemDoRegistro" : "EXECUCAO",
     "medidas" : {
-      "modo" : "AMBAS",
+      "anomalias" : 9,
+      "criticas" : 0,
       "formatoOriginal" : "ASS",
       "formatoTraduzido" : "ASS",
-      "anomalias" : 9,
-      "criticas" : 0
+      "modo" : "AMBAS"
     }
   }, {
     "tipo" : "Auditoria de Conteudo de Legendas",
@@ -141,12 +4879,13 @@
     "itensDetectados" : 1,
     "itensCorrigidos" : 0,
     "registradoEm" : "2026-07-29T15:11:02.528885400Z",
+    "origemDoRegistro" : "EXECUCAO",
     "medidas" : {
-      "modo" : "AMBAS",
+      "anomalias" : 1,
+      "criticas" : 0,
       "formatoOriginal" : "ASS",
       "formatoTraduzido" : "ASS",
-      "anomalias" : 1,
-      "criticas" : 0
+      "modo" : "AMBAS"
     }
   }, {
     "tipo" : "Auditoria de Conteudo de Legendas",
@@ -156,12 +4895,13 @@
     "itensDetectados" : 9,
     "itensCorrigidos" : 0,
     "registradoEm" : "2026-07-29T15:11:02.622412600Z",
+    "origemDoRegistro" : "EXECUCAO",
     "medidas" : {
-      "modo" : "AMBAS",
+      "anomalias" : 9,
+      "criticas" : 0,
       "formatoOriginal" : "ASS",
       "formatoTraduzido" : "ASS",
-      "anomalias" : 9,
-      "criticas" : 0
+      "modo" : "AMBAS"
     }
   }, {
     "tipo" : "Auditoria de Conteudo de Legendas",
@@ -171,12 +4911,13 @@
     "itensDetectados" : 9,
     "itensCorrigidos" : 0,
     "registradoEm" : "2026-07-29T15:11:02.712779800Z",
+    "origemDoRegistro" : "EXECUCAO",
     "medidas" : {
-      "modo" : "AMBAS",
+      "anomalias" : 9,
+      "criticas" : 0,
       "formatoOriginal" : "ASS",
       "formatoTraduzido" : "ASS",
-      "anomalias" : 9,
-      "criticas" : 0
+      "modo" : "AMBAS"
     }
   }, {
     "tipo" : "Auditoria de Conteudo de Legendas",
@@ -186,12 +4927,13 @@
     "itensDetectados" : 9,
     "itensCorrigidos" : 0,
     "registradoEm" : "2026-07-29T15:11:02.828306600Z",
+    "origemDoRegistro" : "EXECUCAO",
     "medidas" : {
-      "modo" : "AMBAS",
+      "anomalias" : 9,
+      "criticas" : 0,
       "formatoOriginal" : "ASS",
       "formatoTraduzido" : "ASS",
-      "anomalias" : 9,
-      "criticas" : 0
+      "modo" : "AMBAS"
     }
   }, {
     "tipo" : "Auditoria de Conteudo de Legendas",
@@ -201,12 +4943,13 @@
     "itensDetectados" : 1,
     "itensCorrigidos" : 0,
     "registradoEm" : "2026-07-29T15:11:02.972093600Z",
+    "origemDoRegistro" : "EXECUCAO",
     "medidas" : {
-      "modo" : "AMBAS",
+      "anomalias" : 1,
+      "criticas" : 0,
       "formatoOriginal" : "ASS",
       "formatoTraduzido" : "ASS",
-      "anomalias" : 1,
-      "criticas" : 0
+      "modo" : "AMBAS"
     }
   }, {
     "tipo" : "Auditoria de Conteudo de Legendas",
@@ -216,12 +4959,13 @@
     "itensDetectados" : 1,
     "itensCorrigidos" : 0,
     "registradoEm" : "2026-07-29T15:11:03.068688100Z",
+    "origemDoRegistro" : "EXECUCAO",
     "medidas" : {
-      "modo" : "AMBAS",
+      "anomalias" : 1,
+      "criticas" : 0,
       "formatoOriginal" : "ASS",
       "formatoTraduzido" : "ASS",
-      "anomalias" : 1,
-      "criticas" : 0
+      "modo" : "AMBAS"
     }
   }, {
     "tipo" : "Auditoria de Conteudo de Legendas",
@@ -231,12 +4975,13 @@
     "itensDetectados" : 1,
     "itensCorrigidos" : 0,
     "registradoEm" : "2026-07-29T15:11:03.162248300Z",
+    "origemDoRegistro" : "EXECUCAO",
     "medidas" : {
-      "modo" : "AMBAS",
+      "anomalias" : 1,
+      "criticas" : 0,
       "formatoOriginal" : "ASS",
       "formatoTraduzido" : "ASS",
-      "anomalias" : 1,
-      "criticas" : 0
+      "modo" : "AMBAS"
     }
   }, {
     "tipo" : "Auditoria de Conteudo de Legendas",
@@ -246,12 +4991,13 @@
     "itensDetectados" : 2,
     "itensCorrigidos" : 0,
     "registradoEm" : "2026-07-29T15:11:03.256246800Z",
+    "origemDoRegistro" : "EXECUCAO",
     "medidas" : {
-      "modo" : "AMBAS",
+      "anomalias" : 2,
+      "criticas" : 0,
       "formatoOriginal" : "ASS",
       "formatoTraduzido" : "ASS",
-      "anomalias" : 2,
-      "criticas" : 0
+      "modo" : "AMBAS"
     }
   }, {
     "tipo" : "Auditoria de Conteudo de Legendas",
@@ -261,12 +5007,13 @@
     "itensDetectados" : 1,
     "itensCorrigidos" : 0,
     "registradoEm" : "2026-07-29T15:11:03.356246600Z",
+    "origemDoRegistro" : "EXECUCAO",
     "medidas" : {
-      "modo" : "AMBAS",
+      "anomalias" : 1,
+      "criticas" : 0,
       "formatoOriginal" : "ASS",
       "formatoTraduzido" : "ASS",
-      "anomalias" : 1,
-      "criticas" : 0
+      "modo" : "AMBAS"
     }
   }, {
     "tipo" : "Auditoria de Conteudo de Legendas",
@@ -276,12 +5023,13 @@
     "itensDetectados" : 1,
     "itensCorrigidos" : 0,
     "registradoEm" : "2026-07-29T15:11:03.438544300Z",
+    "origemDoRegistro" : "EXECUCAO",
     "medidas" : {
-      "modo" : "AMBAS",
+      "anomalias" : 1,
+      "criticas" : 0,
       "formatoOriginal" : "ASS",
       "formatoTraduzido" : "ASS",
-      "anomalias" : 1,
-      "criticas" : 0
+      "modo" : "AMBAS"
     }
   }, {
     "tipo" : "Auditoria de Conteudo de Legendas",
@@ -291,12 +5039,13 @@
     "itensDetectados" : 1,
     "itensCorrigidos" : 0,
     "registradoEm" : "2026-07-29T15:11:03.524511200Z",
+    "origemDoRegistro" : "EXECUCAO",
     "medidas" : {
-      "modo" : "AMBAS",
+      "anomalias" : 1,
+      "criticas" : 0,
       "formatoOriginal" : "ASS",
       "formatoTraduzido" : "ASS",
-      "anomalias" : 1,
-      "criticas" : 0
+      "modo" : "AMBAS"
     }
   }, {
     "tipo" : "Auditoria de Conteudo de Legendas",
@@ -306,12 +5055,13 @@
     "itensDetectados" : 1,
     "itensCorrigidos" : 0,
     "registradoEm" : "2026-07-29T15:11:03.659657700Z",
+    "origemDoRegistro" : "EXECUCAO",
     "medidas" : {
-      "modo" : "AMBAS",
+      "anomalias" : 1,
+      "criticas" : 0,
       "formatoOriginal" : "ASS",
       "formatoTraduzido" : "ASS",
-      "anomalias" : 1,
-      "criticas" : 0
+      "modo" : "AMBAS"
     }
   }, {
     "tipo" : "Auditoria de Conteudo de Legendas",
@@ -321,12 +5071,13 @@
     "itensDetectados" : 1,
     "itensCorrigidos" : 0,
     "registradoEm" : "2026-07-29T15:11:03.755657200Z",
+    "origemDoRegistro" : "EXECUCAO",
     "medidas" : {
-      "modo" : "AMBAS",
+      "anomalias" : 1,
+      "criticas" : 0,
       "formatoOriginal" : "ASS",
       "formatoTraduzido" : "ASS",
-      "anomalias" : 1,
-      "criticas" : 0
+      "modo" : "AMBAS"
     }
   }, {
     "tipo" : "Auditoria de Conteudo de Legendas",
@@ -336,12 +5087,13 @@
     "itensDetectados" : 0,
     "itensCorrigidos" : 0,
     "registradoEm" : "2026-07-29T15:11:03.839178500Z",
+    "origemDoRegistro" : "EXECUCAO",
     "medidas" : {
-      "modo" : "AMBAS",
+      "anomalias" : 0,
+      "criticas" : 0,
       "formatoOriginal" : "ASS",
       "formatoTraduzido" : "ASS",
-      "anomalias" : 0,
-      "criticas" : 0
+      "modo" : "AMBAS"
     }
   }, {
     "tipo" : "Auditoria de Conteudo de Legendas",
@@ -351,12 +5103,13 @@
     "itensDetectados" : 9,
     "itensCorrigidos" : 0,
     "registradoEm" : "2026-07-29T15:11:50.848398Z",
+    "origemDoRegistro" : "EXECUCAO",
     "medidas" : {
-      "modo" : "AMBAS",
+      "anomalias" : 9,
+      "criticas" : 0,
       "formatoOriginal" : "ASS",
       "formatoTraduzido" : "ASS",
-      "anomalias" : 9,
-      "criticas" : 0
+      "modo" : "AMBAS"
     }
   }, {
     "tipo" : "Auditoria de Conteudo de Legendas",
@@ -366,11 +5119,12 @@
     "itensDetectados" : 41,
     "itensCorrigidos" : 0,
     "registradoEm" : "2026-07-30T14:54:46.423790600Z",
+    "origemDoRegistro" : "EXECUCAO",
     "medidas" : {
-      "modo" : "ORIGINAL",
-      "formatoOriginal" : "ASS",
       "anomalias" : 41,
-      "criticas" : 0
+      "criticas" : 0,
+      "formatoOriginal" : "ASS",
+      "modo" : "ORIGINAL"
     }
   }, {
     "tipo" : "Auditoria de Conteudo de Legendas",
@@ -380,12 +5134,13 @@
     "itensDetectados" : 25,
     "itensCorrigidos" : 0,
     "registradoEm" : "2026-08-06T12:17:50.997315200Z",
+    "origemDoRegistro" : "EXECUCAO",
     "medidas" : {
-      "modo" : "AMBAS",
+      "anomalias" : 25,
+      "criticas" : 0,
       "formatoOriginal" : "ASS",
       "formatoTraduzido" : "ASS",
-      "anomalias" : 25,
-      "criticas" : 0
+      "modo" : "AMBAS"
     }
   }, {
     "tipo" : "Auditoria de Conteudo de Legendas",
@@ -395,12 +5150,13 @@
     "itensDetectados" : 25,
     "itensCorrigidos" : 0,
     "registradoEm" : "2026-08-06T12:18:11.055113800Z",
+    "origemDoRegistro" : "EXECUCAO",
     "medidas" : {
-      "modo" : "AMBAS",
+      "anomalias" : 25,
+      "criticas" : 0,
       "formatoOriginal" : "ASS",
       "formatoTraduzido" : "ASS",
-      "anomalias" : 25,
-      "criticas" : 0
+      "modo" : "AMBAS"
     }
   }, {
     "tipo" : "Auditoria de Conteudo de Legendas",
@@ -410,12 +5166,13 @@
     "itensDetectados" : 25,
     "itensCorrigidos" : 0,
     "registradoEm" : "2026-08-06T13:19:47.061873200Z",
+    "origemDoRegistro" : "EXECUCAO",
     "medidas" : {
-      "modo" : "AMBAS",
+      "anomalias" : 25,
+      "criticas" : 0,
       "formatoOriginal" : "ASS",
       "formatoTraduzido" : "ASS",
-      "anomalias" : 25,
-      "criticas" : 0
+      "modo" : "AMBAS"
     }
   }, {
     "tipo" : "Auditoria de Conteudo de Legendas",
@@ -425,12 +5182,13 @@
     "itensDetectados" : 25,
     "itensCorrigidos" : 0,
     "registradoEm" : "2026-08-06T13:23:11.599023900Z",
+    "origemDoRegistro" : "EXECUCAO",
     "medidas" : {
-      "modo" : "AMBAS",
+      "anomalias" : 25,
+      "criticas" : 0,
       "formatoOriginal" : "ASS",
       "formatoTraduzido" : "ASS",
-      "anomalias" : 25,
-      "criticas" : 0
+      "modo" : "AMBAS"
     }
   }, {
     "tipo" : "Auditoria de Conteudo de Legendas",
@@ -440,12 +5198,13 @@
     "itensDetectados" : 25,
     "itensCorrigidos" : 0,
     "registradoEm" : "2026-08-06T13:26:41.346663600Z",
+    "origemDoRegistro" : "EXECUCAO",
     "medidas" : {
-      "modo" : "AMBAS",
+      "anomalias" : 25,
+      "criticas" : 0,
       "formatoOriginal" : "ASS",
       "formatoTraduzido" : "ASS",
-      "anomalias" : 25,
-      "criticas" : 0
+      "modo" : "AMBAS"
     }
   }, {
     "tipo" : "Auditoria de Conteudo de Legendas",
@@ -455,12 +5214,13 @@
     "itensDetectados" : 2,
     "itensCorrigidos" : 0,
     "registradoEm" : "2026-08-11T19:58:23.415017262Z",
+    "origemDoRegistro" : "EXECUCAO",
     "medidas" : {
-      "modo" : "AMBAS",
+      "anomalias" : 2,
+      "criticas" : 0,
       "formatoOriginal" : "ASS",
       "formatoTraduzido" : "ASS",
-      "anomalias" : 2,
-      "criticas" : 0
+      "modo" : "AMBAS"
     }
   }, {
     "tipo" : "Auditoria de Conteudo de Legendas",
@@ -470,12 +5230,13 @@
     "itensDetectados" : 2,
     "itensCorrigidos" : 0,
     "registradoEm" : "2026-08-11T19:58:31.376647470Z",
+    "origemDoRegistro" : "EXECUCAO",
     "medidas" : {
-      "modo" : "AMBAS",
+      "anomalias" : 2,
+      "criticas" : 0,
       "formatoOriginal" : "ASS",
       "formatoTraduzido" : "ASS",
-      "anomalias" : 2,
-      "criticas" : 0
+      "modo" : "AMBAS"
     }
   }, {
     "tipo" : "Auditoria de Conteudo de Legendas",
@@ -485,12 +5246,243 @@
     "itensDetectados" : 2,
     "itensCorrigidos" : 0,
     "registradoEm" : "2026-08-11T19:58:40.749150223Z",
+    "origemDoRegistro" : "EXECUCAO",
     "medidas" : {
-      "modo" : "AMBAS",
+      "anomalias" : 2,
+      "criticas" : 0,
       "formatoOriginal" : "ASS",
       "formatoTraduzido" : "ASS",
-      "anomalias" : 2,
-      "criticas" : 0
+      "modo" : "AMBAS"
     }
+  }, {
+    "tipo" : "Auditoria de Conteudo de Legendas",
+    "contextoId" : null,
+    "tempoTotalMs" : 65,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 27,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-10-08T15:46:40.946276700Z",
+    "origemDoRegistro" : "FOTO_ANTIGA",
+    "medidas" : { }
+  }, {
+    "tipo" : "Auditoria de Conteudo de Legendas",
+    "contextoId" : null,
+    "tempoTotalMs" : 25,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 22,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-10-08T15:46:42.008264900Z",
+    "origemDoRegistro" : "FOTO_ANTIGA",
+    "medidas" : { }
+  }, {
+    "tipo" : "Auditoria de Conteudo de Legendas",
+    "contextoId" : null,
+    "tempoTotalMs" : 24,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 404,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-10-08T15:46:43.048849600Z",
+    "origemDoRegistro" : "FOTO_ANTIGA",
+    "medidas" : { }
+  }, {
+    "tipo" : "Auditoria de Conteudo de Legendas",
+    "contextoId" : null,
+    "tempoTotalMs" : 2,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 1,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-10-08T15:46:43.717917400Z",
+    "origemDoRegistro" : "FOTO_ANTIGA",
+    "medidas" : { }
+  }, {
+    "tipo" : "Auditoria de Conteudo de Legendas",
+    "contextoId" : null,
+    "tempoTotalMs" : 3,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 1,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-10-08T15:46:43.750260Z",
+    "origemDoRegistro" : "FOTO_ANTIGA",
+    "medidas" : { }
+  }, {
+    "tipo" : "Auditoria de Conteudo de Legendas",
+    "contextoId" : null,
+    "tempoTotalMs" : 1,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-10-08T15:46:43.778551900Z",
+    "origemDoRegistro" : "FOTO_ANTIGA",
+    "medidas" : { }
+  }, {
+    "tipo" : "Auditoria de Conteudo de Legendas",
+    "contextoId" : null,
+    "tempoTotalMs" : 15,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 12,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-10-08T15:46:43.824308200Z",
+    "origemDoRegistro" : "FOTO_ANTIGA",
+    "medidas" : { }
+  }, {
+    "tipo" : "Auditoria de Conteudo de Legendas",
+    "contextoId" : null,
+    "tempoTotalMs" : 7,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 11,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-10-08T15:46:43.841277Z",
+    "origemDoRegistro" : "FOTO_ANTIGA",
+    "medidas" : { }
+  }, {
+    "tipo" : "Auditoria de Conteudo de Legendas",
+    "contextoId" : null,
+    "tempoTotalMs" : 15,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 27,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-10-08T15:47:12.040641800Z",
+    "origemDoRegistro" : "FOTO_ANTIGA",
+    "medidas" : { }
+  }, {
+    "tipo" : "Auditoria de Conteudo de Legendas",
+    "contextoId" : null,
+    "tempoTotalMs" : 13,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 22,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-10-08T15:47:13.079332800Z",
+    "origemDoRegistro" : "FOTO_ANTIGA",
+    "medidas" : { }
+  }, {
+    "tipo" : "Auditoria de Conteudo de Legendas",
+    "contextoId" : null,
+    "tempoTotalMs" : 16,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 404,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-10-08T15:47:14.108463500Z",
+    "origemDoRegistro" : "FOTO_ANTIGA",
+    "medidas" : { }
+  }, {
+    "tipo" : "Auditoria de Conteudo de Legendas",
+    "contextoId" : null,
+    "tempoTotalMs" : 8,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 12,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-10-08T15:47:14.827686100Z",
+    "origemDoRegistro" : "FOTO_ANTIGA",
+    "medidas" : { }
+  }, {
+    "tipo" : "Auditoria de Conteudo de Legendas",
+    "contextoId" : null,
+    "tempoTotalMs" : 15,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 404,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-10-08T15:47:31.222521700Z",
+    "origemDoRegistro" : "FOTO_ANTIGA",
+    "medidas" : { }
+  }, {
+    "tipo" : "Auditoria de Conteudo de Legendas",
+    "contextoId" : null,
+    "tempoTotalMs" : 48,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 4,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-10-08T17:54:34.753126600Z",
+    "origemDoRegistro" : "FOTO_ANTIGA",
+    "medidas" : { }
+  }, {
+    "tipo" : "Auditoria de Conteudo de Legendas",
+    "contextoId" : null,
+    "tempoTotalMs" : 38,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 7,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-10-08T17:54:35.941631500Z",
+    "origemDoRegistro" : "FOTO_ANTIGA",
+    "medidas" : { }
+  }, {
+    "tipo" : "Auditoria de Conteudo de Legendas",
+    "contextoId" : null,
+    "tempoTotalMs" : 1,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 1,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-10-08T17:54:36.988391400Z",
+    "origemDoRegistro" : "FOTO_ANTIGA",
+    "medidas" : { }
+  }, {
+    "tipo" : "Auditoria de Conteudo de Legendas",
+    "contextoId" : null,
+    "tempoTotalMs" : 18,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 1,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-10-08T17:54:37.583022100Z",
+    "origemDoRegistro" : "FOTO_ANTIGA",
+    "medidas" : { }
+  }, {
+    "tipo" : "Auditoria de Conteudo de Legendas",
+    "contextoId" : null,
+    "tempoTotalMs" : 3,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-10-08T17:54:37.596248600Z",
+    "origemDoRegistro" : "FOTO_ANTIGA",
+    "medidas" : { }
+  }, {
+    "tipo" : "Auditoria de Conteudo de Legendas",
+    "contextoId" : null,
+    "tempoTotalMs" : 48,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 4,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-10-08T18:07:20.501216500Z",
+    "origemDoRegistro" : "FOTO_ANTIGA",
+    "medidas" : { }
+  }, {
+    "tipo" : "Auditoria de Conteudo de Legendas",
+    "contextoId" : null,
+    "tempoTotalMs" : 32,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 7,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-10-08T18:07:21.674112200Z",
+    "origemDoRegistro" : "FOTO_ANTIGA",
+    "medidas" : { }
+  }, {
+    "tipo" : "Auditoria de Conteudo de Legendas",
+    "contextoId" : null,
+    "tempoTotalMs" : 2,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 1,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-10-08T18:07:22.707837300Z",
+    "origemDoRegistro" : "FOTO_ANTIGA",
+    "medidas" : { }
+  }, {
+    "tipo" : "Auditoria de Conteudo de Legendas",
+    "contextoId" : null,
+    "tempoTotalMs" : 17,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 1,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-10-08T18:07:23.315379900Z",
+    "origemDoRegistro" : "FOTO_ANTIGA",
+    "medidas" : { }
+  }, {
+    "tipo" : "Auditoria de Conteudo de Legendas",
+    "contextoId" : null,
+    "tempoTotalMs" : 2,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-10-08T18:07:23.347947300Z",
+    "origemDoRegistro" : "FOTO_ANTIGA",
+    "medidas" : { }
   } ]
 }

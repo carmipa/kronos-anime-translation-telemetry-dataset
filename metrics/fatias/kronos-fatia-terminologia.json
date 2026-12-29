@@ -9,10 +9,11 @@
     "itensDetectados" : 3,
     "itensCorrigidos" : 0,
     "registradoEm" : "2026-07-28T00:22:50.045431700Z",
+    "origemDoRegistro" : "EXECUCAO",
     "medidas" : {
-      "status" : "ENSAIO_COM_PENDENCIAS",
+      "falhas" : 0,
       "pulados" : 0,
-      "falhas" : 0
+      "status" : "ENSAIO_COM_PENDENCIAS"
     }
   }, {
     "tipo" : "Reforço de Terminologia",
@@ -22,10 +23,11 @@
     "itensDetectados" : 3,
     "itensCorrigidos" : 3,
     "registradoEm" : "2026-07-28T00:23:14.607734900Z",
+    "origemDoRegistro" : "EXECUCAO",
     "medidas" : {
-      "status" : "CONCLUIDO",
+      "falhas" : 0,
       "pulados" : 0,
-      "falhas" : 0
+      "status" : "CONCLUIDO"
     }
   }, {
     "tipo" : "Reforço de Terminologia (ensaio)",
@@ -35,10 +37,11 @@
     "itensDetectados" : 4,
     "itensCorrigidos" : 0,
     "registradoEm" : "2026-07-28T00:23:46.811495100Z",
+    "origemDoRegistro" : "EXECUCAO",
     "medidas" : {
-      "status" : "ENSAIO_COM_PENDENCIAS",
+      "falhas" : 0,
       "pulados" : 0,
-      "falhas" : 0
+      "status" : "ENSAIO_COM_PENDENCIAS"
     }
   }, {
     "tipo" : "Reforço de Terminologia",
@@ -48,10 +51,11 @@
     "itensDetectados" : 4,
     "itensCorrigidos" : 4,
     "registradoEm" : "2026-07-28T00:24:09.165700800Z",
+    "origemDoRegistro" : "EXECUCAO",
     "medidas" : {
-      "status" : "CONCLUIDO",
+      "falhas" : 0,
       "pulados" : 0,
-      "falhas" : 0
+      "status" : "CONCLUIDO"
     }
   }, {
     "tipo" : "Reforço de Terminologia (ensaio)",
@@ -61,10 +65,11 @@
     "itensDetectados" : 0,
     "itensCorrigidos" : 0,
     "registradoEm" : "2026-07-28T16:37:42.356250100Z",
+    "origemDoRegistro" : "EXECUCAO",
     "medidas" : {
-      "status" : "ENSAIO_SEM_PENDENCIAS",
+      "falhas" : 0,
       "pulados" : 0,
-      "falhas" : 0
+      "status" : "ENSAIO_SEM_PENDENCIAS"
     }
   }, {
     "tipo" : "Reforço de Terminologia (ensaio)",
@@ -74,10 +79,11 @@
     "itensDetectados" : 0,
     "itensCorrigidos" : 0,
     "registradoEm" : "2026-07-28T16:44:15.747026900Z",
+    "origemDoRegistro" : "EXECUCAO",
     "medidas" : {
-      "status" : "ENSAIO_SEM_PENDENCIAS",
+      "falhas" : 0,
       "pulados" : 0,
-      "falhas" : 0
+      "status" : "ENSAIO_SEM_PENDENCIAS"
     }
   }, {
     "tipo" : "Reforço de Terminologia (ensaio)",
@@ -87,10 +93,11 @@
     "itensDetectados" : 0,
     "itensCorrigidos" : 0,
     "registradoEm" : "2026-07-28T17:02:24.553673900Z",
+    "origemDoRegistro" : "EXECUCAO",
     "medidas" : {
-      "status" : "ENSAIO_SEM_PENDENCIAS",
+      "falhas" : 0,
       "pulados" : 0,
-      "falhas" : 0
+      "status" : "ENSAIO_SEM_PENDENCIAS"
     }
   }, {
     "tipo" : "Reforço de Terminologia (ensaio)",
@@ -100,10 +107,11 @@
     "itensDetectados" : 0,
     "itensCorrigidos" : 0,
     "registradoEm" : "2026-07-28T17:03:07.858042300Z",
+    "origemDoRegistro" : "EXECUCAO",
     "medidas" : {
-      "status" : "CONCLUIDO_COM_FALHAS",
+      "falhas" : 1,
       "pulados" : 0,
-      "falhas" : 1
+      "status" : "CONCLUIDO_COM_FALHAS"
     }
   }, {
     "tipo" : "Reforço de Terminologia (ensaio)",
@@ -113,10 +121,11 @@
     "itensDetectados" : 0,
     "itensCorrigidos" : 0,
     "registradoEm" : "2026-07-28T17:05:39.599105100Z",
+    "origemDoRegistro" : "EXECUCAO",
     "medidas" : {
-      "status" : "ENSAIO_SEM_PENDENCIAS",
+      "falhas" : 0,
       "pulados" : 0,
-      "falhas" : 0
+      "status" : "ENSAIO_SEM_PENDENCIAS"
     }
   }, {
     "tipo" : "Reforço de Terminologia (ensaio)",
@@ -126,10 +135,11 @@
     "itensDetectados" : 0,
     "itensCorrigidos" : 0,
     "registradoEm" : "2026-07-28T21:34:51.998675700Z",
+    "origemDoRegistro" : "EXECUCAO",
     "medidas" : {
-      "status" : "ENSAIO_SEM_PENDENCIAS",
+      "falhas" : 0,
       "pulados" : 0,
-      "falhas" : 0
+      "status" : "ENSAIO_SEM_PENDENCIAS"
     }
   }, {
     "tipo" : "Reforço de Terminologia (ensaio)",
@@ -139,10 +149,11 @@
     "itensDetectados" : 0,
     "itensCorrigidos" : 0,
     "registradoEm" : "2026-07-28T21:35:01.163083600Z",
+    "origemDoRegistro" : "EXECUCAO",
     "medidas" : {
-      "status" : "CONCLUIDO_COM_FALHAS",
+      "falhas" : 1,
       "pulados" : 0,
-      "falhas" : 1
+      "status" : "CONCLUIDO_COM_FALHAS"
     }
   }, {
     "tipo" : "Reforço de Terminologia (ensaio)",
@@ -152,10 +163,11 @@
     "itensDetectados" : 0,
     "itensCorrigidos" : 0,
     "registradoEm" : "2026-07-28T21:36:54.292601600Z",
+    "origemDoRegistro" : "EXECUCAO",
     "medidas" : {
-      "status" : "ENSAIO_SEM_PENDENCIAS",
+      "falhas" : 0,
       "pulados" : 0,
-      "falhas" : 0
+      "status" : "ENSAIO_SEM_PENDENCIAS"
     }
   }, {
     "tipo" : "Reforço de Terminologia (ensaio)",
@@ -165,10 +177,11 @@
     "itensDetectados" : 0,
     "itensCorrigidos" : 0,
     "registradoEm" : "2026-07-28T21:36:57.700925300Z",
+    "origemDoRegistro" : "EXECUCAO",
     "medidas" : {
-      "status" : "CONCLUIDO_COM_FALHAS",
+      "falhas" : 1,
       "pulados" : 0,
-      "falhas" : 1
+      "status" : "CONCLUIDO_COM_FALHAS"
     }
   }, {
     "tipo" : "Reforço de Terminologia (ensaio)",
@@ -178,10 +191,11 @@
     "itensDetectados" : 186,
     "itensCorrigidos" : 0,
     "registradoEm" : "2026-07-31T00:03:21.647252700Z",
+    "origemDoRegistro" : "EXECUCAO",
     "medidas" : {
-      "status" : "ENSAIO_COM_PENDENCIAS",
+      "falhas" : 0,
       "pulados" : 0,
-      "falhas" : 0
+      "status" : "ENSAIO_COM_PENDENCIAS"
     }
   }, {
     "tipo" : "Reforço de Terminologia (ensaio)",
@@ -191,10 +205,11 @@
     "itensDetectados" : 0,
     "itensCorrigidos" : 0,
     "registradoEm" : "2026-07-31T00:21:02.071804500Z",
+    "origemDoRegistro" : "EXECUCAO",
     "medidas" : {
-      "status" : "ENSAIO_SEM_PENDENCIAS",
+      "falhas" : 0,
       "pulados" : 0,
-      "falhas" : 0
+      "status" : "ENSAIO_SEM_PENDENCIAS"
     }
   }, {
     "tipo" : "Reforço de Terminologia (ensaio)",
@@ -204,10 +219,11 @@
     "itensDetectados" : 0,
     "itensCorrigidos" : 0,
     "registradoEm" : "2026-07-31T00:21:59.347293100Z",
+    "origemDoRegistro" : "EXECUCAO",
     "medidas" : {
-      "status" : "ENSAIO_SEM_PENDENCIAS",
+      "falhas" : 0,
       "pulados" : 0,
-      "falhas" : 0
+      "status" : "ENSAIO_SEM_PENDENCIAS"
     }
   }, {
     "tipo" : "Reforço de Terminologia (ensaio)",
@@ -217,10 +233,11 @@
     "itensDetectados" : 0,
     "itensCorrigidos" : 0,
     "registradoEm" : "2026-07-31T00:30:39.541650700Z",
+    "origemDoRegistro" : "EXECUCAO",
     "medidas" : {
-      "status" : "ENSAIO_SEM_PENDENCIAS",
+      "falhas" : 0,
       "pulados" : 0,
-      "falhas" : 0
+      "status" : "ENSAIO_SEM_PENDENCIAS"
     }
   }, {
     "tipo" : "Reforço de Terminologia (ensaio)",
@@ -230,10 +247,11 @@
     "itensDetectados" : 26,
     "itensCorrigidos" : 0,
     "registradoEm" : "2026-08-04T01:00:09.992626800Z",
+    "origemDoRegistro" : "EXECUCAO",
     "medidas" : {
-      "status" : "ENSAIO_COM_PENDENCIAS",
+      "falhas" : 0,
       "pulados" : 0,
-      "falhas" : 0
+      "status" : "ENSAIO_COM_PENDENCIAS"
     }
   }, {
     "tipo" : "Reforço de Terminologia (ensaio)",
@@ -243,10 +261,11 @@
     "itensDetectados" : 26,
     "itensCorrigidos" : 0,
     "registradoEm" : "2026-08-04T01:03:30.166507100Z",
+    "origemDoRegistro" : "EXECUCAO",
     "medidas" : {
-      "status" : "ENSAIO_COM_PENDENCIAS",
+      "falhas" : 0,
       "pulados" : 0,
-      "falhas" : 0
+      "status" : "ENSAIO_COM_PENDENCIAS"
     }
   }, {
     "tipo" : "Reforço de Terminologia (ensaio)",
@@ -256,10 +275,11 @@
     "itensDetectados" : 0,
     "itensCorrigidos" : 0,
     "registradoEm" : "2026-08-04T01:09:15.498688800Z",
+    "origemDoRegistro" : "EXECUCAO",
     "medidas" : {
-      "status" : "ENSAIO_SEM_PENDENCIAS",
+      "falhas" : 0,
       "pulados" : 0,
-      "falhas" : 0
+      "status" : "ENSAIO_SEM_PENDENCIAS"
     }
   }, {
     "tipo" : "Reforço de Terminologia (ensaio)",
@@ -269,10 +289,11 @@
     "itensDetectados" : 2,
     "itensCorrigidos" : 0,
     "registradoEm" : "2026-08-04T10:08:15.275340900Z",
+    "origemDoRegistro" : "EXECUCAO",
     "medidas" : {
-      "status" : "ENSAIO_COM_PENDENCIAS",
+      "falhas" : 0,
       "pulados" : 0,
-      "falhas" : 0
+      "status" : "ENSAIO_COM_PENDENCIAS"
     }
   }, {
     "tipo" : "Reforço de Terminologia (ensaio)",
@@ -282,10 +303,11 @@
     "itensDetectados" : 2,
     "itensCorrigidos" : 0,
     "registradoEm" : "2026-08-04T10:59:17.558891600Z",
+    "origemDoRegistro" : "EXECUCAO",
     "medidas" : {
-      "status" : "ENSAIO_COM_PENDENCIAS",
+      "falhas" : 0,
       "pulados" : 0,
-      "falhas" : 0
+      "status" : "ENSAIO_COM_PENDENCIAS"
     }
   }, {
     "tipo" : "Reforço de Terminologia (ensaio)",
@@ -295,10 +317,11 @@
     "itensDetectados" : 1,
     "itensCorrigidos" : 0,
     "registradoEm" : "2026-08-11T11:52:59.274834100Z",
+    "origemDoRegistro" : "EXECUCAO",
     "medidas" : {
-      "status" : "ENSAIO_COM_PENDENCIAS",
+      "falhas" : 0,
       "pulados" : 0,
-      "falhas" : 0
+      "status" : "ENSAIO_COM_PENDENCIAS"
     }
   }, {
     "tipo" : "Reforço de Terminologia",
@@ -308,10 +331,11 @@
     "itensDetectados" : 1,
     "itensCorrigidos" : 1,
     "registradoEm" : "2026-08-11T11:55:06.955509300Z",
+    "origemDoRegistro" : "EXECUCAO",
     "medidas" : {
-      "status" : "CONCLUIDO",
+      "falhas" : 0,
       "pulados" : 0,
-      "falhas" : 0
+      "status" : "CONCLUIDO"
     }
   } ]
 }

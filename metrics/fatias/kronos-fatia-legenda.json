@@ -2,49 +2,284 @@
   "fatia" : "legenda",
   "schemaVersion" : "2.0",
   "operacoes" : [ {
-    "tipo" : "Troca de Fontes ASS",
+    "tipo" : "Correcao de Legendas (.ass original->traduzida)",
     "contextoId" : null,
-    "tempoTotalMs" : 50,
-    "arquivosProcessados" : 2,
-    "itensDetectados" : 1,
-    "itensCorrigidos" : 1,
-    "registradoEm" : "2026-10-14T12:14:54.786903800Z",
-    "medidas" : { }
-  }, {
-    "tipo" : "Troca de Fontes ASS",
-    "contextoId" : null,
-    "tempoTotalMs" : 75,
-    "arquivosProcessados" : 15,
-    "itensDetectados" : 15,
-    "itensCorrigidos" : 15,
-    "registradoEm" : "2026-12-10T19:40:05.989789200Z",
-    "medidas" : { }
-  }, {
-    "tipo" : "Troca de Fontes ASS",
-    "contextoId" : null,
-    "tempoTotalMs" : 9,
+    "tempoTotalMs" : 12,
     "arquivosProcessados" : 1,
     "itensDetectados" : 1,
     "itensCorrigidos" : 1,
-    "registradoEm" : "2026-12-10T19:40:18.056226600Z",
+    "registradoEm" : "2026-07-03T15:04:46.195356100Z",
+    "origemDoRegistro" : "FOTO_ANTIGA",
+    "medidas" : { }
+  }, {
+    "tipo" : "Correcao de Legendas (.ass original->traduzida)",
+    "contextoId" : null,
+    "tempoTotalMs" : 13,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 1,
+    "itensCorrigidos" : 1,
+    "registradoEm" : "2026-07-03T15:06:36.684414600Z",
+    "origemDoRegistro" : "FOTO_ANTIGA",
+    "medidas" : { }
+  }, {
+    "tipo" : "Correcao de Legendas (.ass original->traduzida)",
+    "contextoId" : null,
+    "tempoTotalMs" : 71,
+    "arquivosProcessados" : 11,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-03T15:13:46.867087200Z",
+    "origemDoRegistro" : "FOTO_ANTIGA",
+    "medidas" : { }
+  }, {
+    "tipo" : "Correcao de Legendas (.ass original->traduzida)",
+    "contextoId" : null,
+    "tempoTotalMs" : 51,
+    "arquivosProcessados" : 11,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-03T15:15:17.781619200Z",
+    "origemDoRegistro" : "FOTO_ANTIGA",
+    "medidas" : { }
+  }, {
+    "tipo" : "Correcao de Legendas (.ass original->traduzida)",
+    "contextoId" : null,
+    "tempoTotalMs" : 11681,
+    "arquivosProcessados" : 15,
+    "itensDetectados" : 5,
+    "itensCorrigidos" : 5,
+    "registradoEm" : "2026-07-03T15:16:24.524344300Z",
+    "origemDoRegistro" : "FOTO_ANTIGA",
+    "medidas" : { }
+  }, {
+    "tipo" : "Correcao de Legendas (.ass original->traduzida)",
+    "contextoId" : null,
+    "tempoTotalMs" : 1638,
+    "arquivosProcessados" : 13,
+    "itensDetectados" : 9,
+    "itensCorrigidos" : 9,
+    "registradoEm" : "2026-07-03T15:17:09.743143700Z",
+    "origemDoRegistro" : "FOTO_ANTIGA",
+    "medidas" : { }
+  }, {
+    "tipo" : "Correcao de Legendas (.ass original->traduzida)",
+    "contextoId" : null,
+    "tempoTotalMs" : 13,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-03T15:17:32.275912200Z",
+    "origemDoRegistro" : "FOTO_ANTIGA",
+    "medidas" : { }
+  }, {
+    "tipo" : "Correcao de Legendas (.ass original->traduzida)",
+    "contextoId" : null,
+    "tempoTotalMs" : 21,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 1,
+    "itensCorrigidos" : 1,
+    "registradoEm" : "2026-07-03T15:19:10.890932700Z",
+    "origemDoRegistro" : "FOTO_ANTIGA",
+    "medidas" : { }
+  }, {
+    "tipo" : "Correcao de Legendas (.ass original->traduzida)",
+    "contextoId" : null,
+    "tempoTotalMs" : 1918,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 1,
+    "itensCorrigidos" : 1,
+    "registradoEm" : "2026-07-03T15:39:05.987378300Z",
+    "origemDoRegistro" : "FOTO_ANTIGA",
+    "medidas" : { }
+  }, {
+    "tipo" : "Correcao de Legendas (.ass original->traduzida)",
+    "contextoId" : null,
+    "tempoTotalMs" : 690181,
+    "arquivosProcessados" : 50,
+    "itensDetectados" : 149,
+    "itensCorrigidos" : 146,
+    "registradoEm" : "2026-07-03T15:51:08.545327600Z",
+    "origemDoRegistro" : "FOTO_ANTIGA",
+    "medidas" : { }
+  }, {
+    "tipo" : "Correcao de Legendas (.ass original->traduzida)",
+    "contextoId" : null,
+    "tempoTotalMs" : 222976,
+    "arquivosProcessados" : 47,
+    "itensDetectados" : 63,
+    "itensCorrigidos" : 63,
+    "registradoEm" : "2026-07-03T16:39:48.220634800Z",
+    "origemDoRegistro" : "FOTO_ANTIGA",
+    "medidas" : { }
+  }, {
+    "tipo" : "Correcao de Legendas (.ass original->traduzida)",
+    "contextoId" : null,
+    "tempoTotalMs" : 626938,
+    "arquivosProcessados" : 15,
+    "itensDetectados" : 119,
+    "itensCorrigidos" : 119,
+    "registradoEm" : "2026-07-03T16:54:18.249868500Z",
+    "origemDoRegistro" : "FOTO_ANTIGA",
+    "medidas" : { }
+  }, {
+    "tipo" : "Correcao de Legendas (.ass original->traduzida)",
+    "contextoId" : null,
+    "tempoTotalMs" : 218681,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 66,
+    "itensCorrigidos" : 66,
+    "registradoEm" : "2026-07-04T21:48:25.147927500Z",
+    "origemDoRegistro" : "FOTO_ANTIGA",
+    "medidas" : { }
+  }, {
+    "tipo" : "Correcao de Legendas (.ass original->traduzida)",
+    "contextoId" : null,
+    "tempoTotalMs" : 14,
+    "arquivosProcessados" : 0,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-05T03:35:29.752853600Z",
+    "origemDoRegistro" : "FOTO_ANTIGA",
+    "medidas" : { }
+  }, {
+    "tipo" : "Correcao de Legendas (.ass original->traduzida)",
+    "contextoId" : null,
+    "tempoTotalMs" : 677736,
+    "arquivosProcessados" : 13,
+    "itensDetectados" : 243,
+    "itensCorrigidos" : 243,
+    "registradoEm" : "2026-07-05T15:04:59.900544900Z",
+    "origemDoRegistro" : "FOTO_ANTIGA",
     "medidas" : { }
   }, {
     "tipo" : "Troca de Fontes ASS",
     "contextoId" : null,
-    "tempoTotalMs" : 10,
-    "arquivosProcessados" : 15,
-    "itensDetectados" : 0,
-    "itensCorrigidos" : 0,
-    "registradoEm" : "2026-12-10T19:42:20.053670300Z",
+    "tempoTotalMs" : 230,
+    "arquivosProcessados" : 13,
+    "itensDetectados" : 12,
+    "itensCorrigidos" : 12,
+    "registradoEm" : "2026-07-06T02:05:03.517769600Z",
+    "origemDoRegistro" : "FOTO_ANTIGA",
     "medidas" : { }
   }, {
     "tipo" : "Troca de Fontes ASS",
+    "contextoId" : null,
+    "tempoTotalMs" : 58,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 1,
+    "itensCorrigidos" : 2,
+    "registradoEm" : "2026-07-06T02:19:09.466124100Z",
+    "origemDoRegistro" : "FOTO_ANTIGA",
+    "medidas" : { }
+  }, {
+    "tipo" : "Correcao de Legendas (.ass original->traduzida)",
+    "contextoId" : null,
+    "tempoTotalMs" : 8,
+    "arquivosProcessados" : 0,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-06T12:12:23.721399600Z",
+    "origemDoRegistro" : "FOTO_ANTIGA",
+    "medidas" : { }
+  }, {
+    "tipo" : "Correcao de Legendas (.ass original->traduzida)",
+    "contextoId" : null,
+    "tempoTotalMs" : 8,
+    "arquivosProcessados" : 0,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-06T14:50:44.950061500Z",
+    "origemDoRegistro" : "FOTO_ANTIGA",
+    "medidas" : { }
+  }, {
+    "tipo" : "Correcao de Legendas (.ass original->traduzida)",
+    "contextoId" : null,
+    "tempoTotalMs" : 12,
+    "arquivosProcessados" : 0,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-06T16:41:07.052125700Z",
+    "origemDoRegistro" : "FOTO_ANTIGA",
+    "medidas" : { }
+  }, {
+    "tipo" : "Correcao de Legendas (.ass original->traduzida)",
+    "contextoId" : null,
+    "tempoTotalMs" : 2227,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 29,
+    "itensCorrigidos" : 29,
+    "registradoEm" : "2026-07-06T19:02:01.816998400Z",
+    "origemDoRegistro" : "FOTO_ANTIGA",
+    "medidas" : { }
+  }, {
+    "tipo" : "Correcao de Legendas (.ass original->traduzida)",
+    "contextoId" : null,
+    "tempoTotalMs" : 14,
+    "arquivosProcessados" : 0,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-06T23:55:03.149241200Z",
+    "origemDoRegistro" : "FOTO_ANTIGA",
+    "medidas" : { }
+  }, {
+    "tipo" : "Correcao de Legendas (.ass original->traduzida)",
+    "contextoId" : null,
+    "tempoTotalMs" : 13,
+    "arquivosProcessados" : 0,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-07T11:06:29.467261100Z",
+    "origemDoRegistro" : "FOTO_ANTIGA",
+    "medidas" : { }
+  }, {
+    "tipo" : "Correcao de Legendas (.ass original->traduzida)",
     "contextoId" : null,
     "tempoTotalMs" : 4,
-    "arquivosProcessados" : 1,
+    "arquivosProcessados" : 0,
     "itensDetectados" : 0,
     "itensCorrigidos" : 0,
-    "registradoEm" : "2026-12-10T19:42:42.859580300Z",
+    "registradoEm" : "2026-07-07T11:06:29.722254Z",
+    "origemDoRegistro" : "FOTO_ANTIGA",
+    "medidas" : { }
+  }, {
+    "tipo" : "Correcao de Legendas (.ass original->traduzida)",
+    "contextoId" : null,
+    "tempoTotalMs" : 5,
+    "arquivosProcessados" : 0,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-07T14:56:45.265106600Z",
+    "origemDoRegistro" : "FOTO_ANTIGA",
+    "medidas" : { }
+  }, {
+    "tipo" : "Correcao de Legendas (.ass original->traduzida)",
+    "contextoId" : null,
+    "tempoTotalMs" : 14129,
+    "arquivosProcessados" : 29,
+    "itensDetectados" : 141,
+    "itensCorrigidos" : 141,
+    "registradoEm" : "2026-07-07T22:57:49.125460300Z",
+    "origemDoRegistro" : "FOTO_ANTIGA",
+    "medidas" : { }
+  }, {
+    "tipo" : "Correcao de Legendas (.ass original->traduzida)",
+    "contextoId" : null,
+    "tempoTotalMs" : 2784,
+    "arquivosProcessados" : 28,
+    "itensDetectados" : 124,
+    "itensCorrigidos" : 124,
+    "registradoEm" : "2026-07-09T01:16:59.696139700Z",
+    "origemDoRegistro" : "FOTO_ANTIGA",
+    "medidas" : { }
+  }, {
+    "tipo" : "Correcao de Legendas (.ass original->traduzida)",
+    "contextoId" : null,
+    "tempoTotalMs" : 264,
+    "arquivosProcessados" : 11,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-09T02:33:33.199211300Z",
+    "origemDoRegistro" : "FOTO_ANTIGA",
     "medidas" : { }
   }, {
     "tipo" : "Troca de Fontes ASS",
@@ -54,6 +289,7 @@
     "itensDetectados" : 0,
     "itensCorrigidos" : 0,
     "registradoEm" : "2026-07-13T22:56:46.267842500Z",
+    "origemDoRegistro" : "EXECUCAO",
     "medidas" : { }
   }, {
     "tipo" : "Troca de Fontes ASS",
@@ -63,6 +299,7 @@
     "itensDetectados" : 12,
     "itensCorrigidos" : 12,
     "registradoEm" : "2026-07-14T23:25:42.179518500Z",
+    "origemDoRegistro" : "EXECUCAO",
     "medidas" : { }
   }, {
     "tipo" : "Correcao de Legendas (.ass original->traduzida)",
@@ -72,6 +309,7 @@
     "itensDetectados" : 0,
     "itensCorrigidos" : 0,
     "registradoEm" : "2026-07-15T00:57:54.221417700Z",
+    "origemDoRegistro" : "EXECUCAO",
     "medidas" : { }
   }, {
     "tipo" : "Correcao de Legendas (.ass original->traduzida)",
@@ -81,6 +319,77 @@
     "itensDetectados" : 3080,
     "itensCorrigidos" : 3080,
     "registradoEm" : "2026-07-15T02:15:46.176344500Z",
+    "origemDoRegistro" : "EXECUCAO",
+    "medidas" : { }
+  }, {
+    "tipo" : "Troca de Fontes ASS",
+    "contextoId" : null,
+    "tempoTotalMs" : 124,
+    "arquivosProcessados" : 15,
+    "itensDetectados" : 14,
+    "itensCorrigidos" : 14,
+    "registradoEm" : "2026-07-15T14:34:50.192313300Z",
+    "origemDoRegistro" : "FOTO_ANTIGA",
+    "medidas" : { }
+  }, {
+    "tipo" : "Troca de Fontes ASS",
+    "contextoId" : null,
+    "tempoTotalMs" : 170,
+    "arquivosProcessados" : 15,
+    "itensDetectados" : 14,
+    "itensCorrigidos" : 14,
+    "registradoEm" : "2026-07-15T16:47:00.872624800Z",
+    "origemDoRegistro" : "FOTO_ANTIGA",
+    "medidas" : { }
+  }, {
+    "tipo" : "Correcao de Legendas (.ass original->traduzida)",
+    "contextoId" : null,
+    "tempoTotalMs" : 4535900,
+    "arquivosProcessados" : 15,
+    "itensDetectados" : 2792,
+    "itensCorrigidos" : 2792,
+    "registradoEm" : "2026-07-15T18:12:31.826278800Z",
+    "origemDoRegistro" : "FOTO_ANTIGA",
+    "medidas" : { }
+  }, {
+    "tipo" : "Troca de Fontes ASS",
+    "contextoId" : null,
+    "tempoTotalMs" : 118,
+    "arquivosProcessados" : 15,
+    "itensDetectados" : 14,
+    "itensCorrigidos" : 14,
+    "registradoEm" : "2026-07-16T01:16:05.921419500Z",
+    "origemDoRegistro" : "FOTO_ANTIGA",
+    "medidas" : { }
+  }, {
+    "tipo" : "Correcao de Legendas (.ass original->traduzida)",
+    "contextoId" : null,
+    "tempoTotalMs" : 189,
+    "arquivosProcessados" : 15,
+    "itensDetectados" : 159,
+    "itensCorrigidos" : 159,
+    "registradoEm" : "2026-07-16T16:30:57.782135900Z",
+    "origemDoRegistro" : "FOTO_ANTIGA",
+    "medidas" : { }
+  }, {
+    "tipo" : "Correcao de Legendas (.ass original->traduzida)",
+    "contextoId" : null,
+    "tempoTotalMs" : 53,
+    "arquivosProcessados" : 15,
+    "itensDetectados" : 1,
+    "itensCorrigidos" : 1,
+    "registradoEm" : "2026-07-16T20:33:37.007419700Z",
+    "origemDoRegistro" : "FOTO_ANTIGA",
+    "medidas" : { }
+  }, {
+    "tipo" : "Correcao de Legendas (.ass original->traduzida)",
+    "contextoId" : null,
+    "tempoTotalMs" : 5,
+    "arquivosProcessados" : 0,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-07-16T20:38:50.166592600Z",
+    "origemDoRegistro" : "FOTO_ANTIGA",
     "medidas" : { }
   }, {
     "tipo" : "Correcao de Legendas (.ass original->traduzida)",
@@ -90,6 +399,7 @@
     "itensDetectados" : 0,
     "itensCorrigidos" : 0,
     "registradoEm" : "2026-07-20T17:16:52.827814500Z",
+    "origemDoRegistro" : "EXECUCAO",
     "medidas" : { }
   }, {
     "tipo" : "Troca de Fontes ASS",
@@ -99,6 +409,7 @@
     "itensDetectados" : 0,
     "itensCorrigidos" : 0,
     "registradoEm" : "2026-07-20T21:57:12.669060200Z",
+    "origemDoRegistro" : "EXECUCAO",
     "medidas" : { }
   }, {
     "tipo" : "Troca de Fontes ASS",
@@ -108,6 +419,7 @@
     "itensDetectados" : 0,
     "itensCorrigidos" : 0,
     "registradoEm" : "2026-07-20T23:43:59.030570300Z",
+    "origemDoRegistro" : "EXECUCAO",
     "medidas" : { }
   }, {
     "tipo" : "Achatar Estilos Decorativos",
@@ -117,6 +429,7 @@
     "itensDetectados" : 26,
     "itensCorrigidos" : 631,
     "registradoEm" : "2026-07-21T00:48:41.028095800Z",
+    "origemDoRegistro" : "EXECUCAO",
     "medidas" : {
       "alterados" : 26,
       "falas" : 631
@@ -129,6 +442,7 @@
     "itensDetectados" : 0,
     "itensCorrigidos" : 0,
     "registradoEm" : "2026-07-21T00:48:44.481067Z",
+    "origemDoRegistro" : "EXECUCAO",
     "medidas" : { }
   }, {
     "tipo" : "Achatar Estilos Decorativos",
@@ -138,6 +452,7 @@
     "itensDetectados" : 22,
     "itensCorrigidos" : 566,
     "registradoEm" : "2026-07-21T00:55:05.088606700Z",
+    "origemDoRegistro" : "EXECUCAO",
     "medidas" : {
       "alterados" : 22,
       "falas" : 566
@@ -150,6 +465,7 @@
     "itensDetectados" : 0,
     "itensCorrigidos" : 0,
     "registradoEm" : "2026-07-21T00:55:11.286429100Z",
+    "origemDoRegistro" : "EXECUCAO",
     "medidas" : { }
   }, {
     "tipo" : "Achatar Estilos Decorativos",
@@ -159,6 +475,7 @@
     "itensDetectados" : 6,
     "itensCorrigidos" : 2054,
     "registradoEm" : "2026-07-21T01:02:29.203546200Z",
+    "origemDoRegistro" : "EXECUCAO",
     "medidas" : {
       "alterados" : 6,
       "falas" : 2054
@@ -171,6 +488,7 @@
     "itensDetectados" : 0,
     "itensCorrigidos" : 0,
     "registradoEm" : "2026-07-21T01:02:31.734360900Z",
+    "origemDoRegistro" : "EXECUCAO",
     "medidas" : { }
   }, {
     "tipo" : "Troca de Fontes ASS",
@@ -180,330 +498,7 @@
     "itensDetectados" : 12,
     "itensCorrigidos" : 12,
     "registradoEm" : "2026-07-21T01:40:18.893874200Z",
-    "medidas" : { }
-  }, {
-    "tipo" : "Troca de Fontes ASS",
-    "contextoId" : null,
-    "tempoTotalMs" : 147,
-    "arquivosProcessados" : 13,
-    "itensDetectados" : 12,
-    "itensCorrigidos" : 12,
-    "registradoEm" : "2026-08-16T10:01:08.905831600Z",
-    "medidas" : { }
-  }, {
-    "tipo" : "Troca de Fontes ASS",
-    "contextoId" : null,
-    "tempoTotalMs" : 520,
-    "arquivosProcessados" : 50,
-    "itensDetectados" : 50,
-    "itensCorrigidos" : 50,
-    "registradoEm" : "2026-08-16T00:59:30.276781900Z",
-    "medidas" : { }
-  }, {
-    "tipo" : "Achatar Estilos Decorativos",
-    "contextoId" : null,
-    "tempoTotalMs" : 49,
-    "arquivosProcessados" : 1,
-    "itensDetectados" : 1,
-    "itensCorrigidos" : 174,
-    "registradoEm" : "2026-07-29T15:21:44.493766900Z",
-    "medidas" : {
-      "alterados" : 1,
-      "falas" : 174
-    }
-  }, {
-    "tipo" : "Achatar Estilos Decorativos",
-    "contextoId" : null,
-    "tempoTotalMs" : 30,
-    "arquivosProcessados" : 1,
-    "itensDetectados" : 1,
-    "itensCorrigidos" : 174,
-    "registradoEm" : "2026-07-29T16:00:53.127550900Z",
-    "medidas" : {
-      "alterados" : 1,
-      "falas" : 174
-    }
-  }, {
-    "tipo" : "Achatar Estilos Decorativos",
-    "contextoId" : null,
-    "tempoTotalMs" : 31,
-    "arquivosProcessados" : 1,
-    "itensDetectados" : 1,
-    "itensCorrigidos" : 36,
-    "registradoEm" : "2026-07-29T16:04:20.001983700Z",
-    "medidas" : {
-      "alterados" : 1,
-      "falas" : 36
-    }
-  }, {
-    "tipo" : "Achatar Estilos Decorativos",
-    "contextoId" : null,
-    "tempoTotalMs" : 892,
-    "arquivosProcessados" : 22,
-    "itensDetectados" : 22,
-    "itensCorrigidos" : 6517,
-    "registradoEm" : "2026-08-06T18:13:01.143873400Z",
-    "medidas" : {
-      "alterados" : 22,
-      "falas" : 6517
-    }
-  }, {
-    "tipo" : "Achatar Estilos Decorativos",
-    "contextoId" : null,
-    "tempoTotalMs" : 1408,
-    "arquivosProcessados" : 23,
-    "itensDetectados" : 23,
-    "itensCorrigidos" : 13232,
-    "registradoEm" : "2026-08-06T20:00:36.345979900Z",
-    "medidas" : {
-      "alterados" : 23,
-      "falas" : 13232
-    }
-  }, {
-    "tipo" : "Achatar Estilos Decorativos",
-    "contextoId" : null,
-    "tempoTotalMs" : 29,
-    "arquivosProcessados" : 6,
-    "itensDetectados" : 0,
-    "itensCorrigidos" : 0,
-    "registradoEm" : "2026-08-06T20:00:36.448763600Z",
-    "medidas" : {
-      "alterados" : 0,
-      "falas" : 0
-    }
-  }, {
-    "tipo" : "Achatar Estilos Decorativos",
-    "contextoId" : null,
-    "tempoTotalMs" : 37,
-    "arquivosProcessados" : 3,
-    "itensDetectados" : 0,
-    "itensCorrigidos" : 0,
-    "registradoEm" : "2026-08-06T20:00:36.822978400Z",
-    "medidas" : {
-      "alterados" : 0,
-      "falas" : 0
-    }
-  }, {
-    "tipo" : "Achatar Estilos Decorativos",
-    "contextoId" : null,
-    "tempoTotalMs" : 147,
-    "arquivosProcessados" : 22,
-    "itensDetectados" : 22,
-    "itensCorrigidos" : 785,
-    "registradoEm" : "2026-08-06T20:00:37.852065500Z",
-    "medidas" : {
-      "alterados" : 22,
-      "falas" : 785
-    }
-  }, {
-    "tipo" : "Achatar Estilos Decorativos",
-    "contextoId" : null,
-    "tempoTotalMs" : 16,
-    "arquivosProcessados" : 1,
-    "itensDetectados" : 1,
-    "itensCorrigidos" : 58,
-    "registradoEm" : "2026-08-06T20:00:38.652299900Z",
-    "medidas" : {
-      "alterados" : 1,
-      "falas" : 58
-    }
-  }, {
-    "tipo" : "Achatar Estilos Decorativos",
-    "contextoId" : null,
-    "tempoTotalMs" : 372,
-    "arquivosProcessados" : 49,
-    "itensDetectados" : 49,
-    "itensCorrigidos" : 19495,
-    "registradoEm" : "2026-08-06T20:00:39.914490700Z",
-    "medidas" : {
-      "alterados" : 49,
-      "falas" : 19495
-    }
-  }, {
-    "tipo" : "Achatar Estilos Decorativos",
-    "contextoId" : null,
-    "tempoTotalMs" : 576,
-    "arquivosProcessados" : 50,
-    "itensDetectados" : 50,
-    "itensCorrigidos" : 8760,
-    "registradoEm" : "2026-08-06T20:00:41.025250700Z",
-    "medidas" : {
-      "alterados" : 50,
-      "falas" : 8760
-    }
-  }, {
-    "tipo" : "Achatar Estilos Decorativos",
-    "contextoId" : null,
-    "tempoTotalMs" : 24,
-    "arquivosProcessados" : 1,
-    "itensDetectados" : 0,
-    "itensCorrigidos" : 0,
-    "registradoEm" : "2026-08-06T20:00:41.387429900Z",
-    "medidas" : {
-      "alterados" : 0,
-      "falas" : 0
-    }
-  }, {
-    "tipo" : "Achatar Estilos Decorativos",
-    "contextoId" : null,
-    "tempoTotalMs" : 235,
-    "arquivosProcessados" : 23,
-    "itensDetectados" : 22,
-    "itensCorrigidos" : 717,
-    "registradoEm" : "2026-08-06T20:00:42.513011600Z",
-    "medidas" : {
-      "alterados" : 22,
-      "falas" : 717
-    }
-  }, {
-    "tipo" : "Achatar Estilos Decorativos",
-    "contextoId" : null,
-    "tempoTotalMs" : 85,
-    "arquivosProcessados" : 6,
-    "itensDetectados" : 6,
-    "itensCorrigidos" : 2054,
-    "registradoEm" : "2026-08-06T20:00:43.273507800Z",
-    "medidas" : {
-      "alterados" : 6,
-      "falas" : 2054
-    }
-  }, {
-    "tipo" : "Achatar Estilos Decorativos",
-    "contextoId" : null,
-    "tempoTotalMs" : 126,
-    "arquivosProcessados" : 15,
-    "itensDetectados" : 15,
-    "itensCorrigidos" : 489,
-    "registradoEm" : "2026-08-06T20:00:44.230768200Z",
-    "medidas" : {
-      "alterados" : 15,
-      "falas" : 489
-    }
-  }, {
-    "tipo" : "Achatar Estilos Decorativos",
-    "contextoId" : null,
-    "tempoTotalMs" : 961,
-    "arquivosProcessados" : 1,
-    "itensDetectados" : 1,
-    "itensCorrigidos" : 2589,
-    "registradoEm" : "2026-08-06T20:00:45.985714500Z",
-    "medidas" : {
-      "alterados" : 1,
-      "falas" : 2589
-    }
-  }, {
-    "tipo" : "Achatar Estilos Decorativos",
-    "contextoId" : null,
-    "tempoTotalMs" : 25,
-    "arquivosProcessados" : 1,
-    "itensDetectados" : 1,
-    "itensCorrigidos" : 92,
-    "registradoEm" : "2026-08-06T20:00:46.075140200Z",
-    "medidas" : {
-      "alterados" : 1,
-      "falas" : 92
-    }
-  }, {
-    "tipo" : "Achatar Estilos Decorativos",
-    "contextoId" : null,
-    "tempoTotalMs" : 124,
-    "arquivosProcessados" : 13,
-    "itensDetectados" : 13,
-    "itensCorrigidos" : 1164,
-    "registradoEm" : "2026-08-06T20:00:47.014545100Z",
-    "medidas" : {
-      "alterados" : 13,
-      "falas" : 1164
-    }
-  }, {
-    "tipo" : "Achatar Estilos Decorativos",
-    "contextoId" : null,
-    "tempoTotalMs" : 483,
-    "arquivosProcessados" : 7,
-    "itensDetectados" : 7,
-    "itensCorrigidos" : 20636,
-    "registradoEm" : "2026-08-06T20:00:48.288143800Z",
-    "medidas" : {
-      "alterados" : 7,
-      "falas" : 20636
-    }
-  }, {
-    "tipo" : "Achatar Estilos Decorativos",
-    "contextoId" : null,
-    "tempoTotalMs" : 1453,
-    "arquivosProcessados" : 15,
-    "itensDetectados" : 15,
-    "itensCorrigidos" : 2634,
-    "registradoEm" : "2026-08-06T20:00:50.179320700Z",
-    "medidas" : {
-      "alterados" : 15,
-      "falas" : 2634
-    }
-  }, {
-    "tipo" : "Troca de Fontes ASS",
-    "contextoId" : null,
-    "tempoTotalMs" : 424,
-    "arquivosProcessados" : 23,
-    "itensDetectados" : 0,
-    "itensCorrigidos" : 0,
-    "registradoEm" : "2026-08-06T21:35:03.652188400Z",
-    "medidas" : { }
-  }, {
-    "tipo" : "Troca de Fontes ASS",
-    "contextoId" : null,
-    "tempoTotalMs" : 320,
-    "arquivosProcessados" : 26,
-    "itensDetectados" : 24,
-    "itensCorrigidos" : 24,
-    "registradoEm" : "2026-08-08T13:27:12.756665200Z",
-    "medidas" : { }
-  }, {
-    "tipo" : "Troca de Fontes ASS",
-    "contextoId" : null,
-    "tempoTotalMs" : 128,
-    "arquivosProcessados" : 13,
-    "itensDetectados" : 12,
-    "itensCorrigidos" : 12,
-    "registradoEm" : "2026-08-09T23:46:53.521195100Z",
-    "medidas" : { }
-  }, {
-    "tipo" : "Troca de Fontes ASS",
-    "contextoId" : null,
-    "tempoTotalMs" : 513,
-    "arquivosProcessados" : 50,
-    "itensDetectados" : 50,
-    "itensCorrigidos" : 50,
-    "registradoEm" : "2026-08-10T01:41:47.145516100Z",
-    "medidas" : { }
-  }, {
-    "tipo" : "Troca de Fontes ASS",
-    "contextoId" : null,
-    "tempoTotalMs" : 374,
-    "arquivosProcessados" : 22,
-    "itensDetectados" : 22,
-    "itensCorrigidos" : 120,
-    "registradoEm" : "2026-08-12T14:33:44.598609Z",
-    "medidas" : { }
-  }, {
-    "tipo" : "Achatar Estilos Decorativos",
-    "contextoId" : null,
-    "tempoTotalMs" : 1024,
-    "arquivosProcessados" : 22,
-    "itensDetectados" : 21,
-    "itensCorrigidos" : 0,
-    "registradoEm" : "2026-08-12T14:33:54.065293400Z",
-    "medidas" : {
-      "alterados" : 21,
-      "falas" : 0
-    }
-  }, {
-    "tipo" : "Troca de Fontes ASS",
-    "contextoId" : null,
-    "tempoTotalMs" : 346,
-    "arquivosProcessados" : 22,
-    "itensDetectados" : 22,
-    "itensCorrigidos" : 120,
-    "registradoEm" : "2026-08-13T19:14:30.868833600Z",
+    "origemDoRegistro" : "EXECUCAO",
     "medidas" : { }
   }, {
     "tipo" : "Troca de Fontes ASS",
@@ -513,6 +508,7 @@
     "itensDetectados" : 0,
     "itensCorrigidos" : 0,
     "registradoEm" : "2026-07-21T01:45:35.927507900Z",
+    "origemDoRegistro" : "EXECUCAO",
     "medidas" : { }
   }, {
     "tipo" : "Correcao de Legendas (.ass original->traduzida)",
@@ -522,6 +518,7 @@
     "itensDetectados" : 969,
     "itensCorrigidos" : 969,
     "registradoEm" : "2026-07-21T01:53:51.015996900Z",
+    "origemDoRegistro" : "EXECUCAO",
     "medidas" : { }
   }, {
     "tipo" : "Troca de Fontes ASS",
@@ -531,6 +528,7 @@
     "itensDetectados" : 0,
     "itensCorrigidos" : 0,
     "registradoEm" : "2026-07-21T02:01:09.872655200Z",
+    "origemDoRegistro" : "EXECUCAO",
     "medidas" : { }
   }, {
     "tipo" : "Troca de Fontes ASS",
@@ -540,6 +538,7 @@
     "itensDetectados" : 12,
     "itensCorrigidos" : 12,
     "registradoEm" : "2026-07-21T23:30:27.359847200Z",
+    "origemDoRegistro" : "EXECUCAO",
     "medidas" : { }
   }, {
     "tipo" : "Achatar Estilos Decorativos",
@@ -549,6 +548,7 @@
     "itensDetectados" : 7,
     "itensCorrigidos" : 393,
     "registradoEm" : "2026-07-25T11:03:42.396462Z",
+    "origemDoRegistro" : "EXECUCAO",
     "medidas" : {
       "alterados" : 7,
       "falas" : 393
@@ -561,6 +561,7 @@
     "itensDetectados" : 0,
     "itensCorrigidos" : 0,
     "registradoEm" : "2026-07-25T11:03:45.458853900Z",
+    "origemDoRegistro" : "EXECUCAO",
     "medidas" : { }
   }, {
     "tipo" : "Correcao de Legendas (.ass original->traduzida)",
@@ -570,6 +571,544 @@
     "itensDetectados" : 64,
     "itensCorrigidos" : 64,
     "registradoEm" : "2026-07-25T11:18:21.658083600Z",
+    "origemDoRegistro" : "EXECUCAO",
+    "medidas" : { }
+  }, {
+    "tipo" : "Achatar Estilos Decorativos",
+    "contextoId" : null,
+    "tempoTotalMs" : 49,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 1,
+    "itensCorrigidos" : 174,
+    "registradoEm" : "2026-07-29T15:21:44.493766900Z",
+    "origemDoRegistro" : "EXECUCAO",
+    "medidas" : {
+      "alterados" : 1,
+      "falas" : 174
+    }
+  }, {
+    "tipo" : "Achatar Estilos Decorativos",
+    "contextoId" : null,
+    "tempoTotalMs" : 30,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 1,
+    "itensCorrigidos" : 174,
+    "registradoEm" : "2026-07-29T16:00:53.127550900Z",
+    "origemDoRegistro" : "EXECUCAO",
+    "medidas" : {
+      "alterados" : 1,
+      "falas" : 174
+    }
+  }, {
+    "tipo" : "Achatar Estilos Decorativos",
+    "contextoId" : null,
+    "tempoTotalMs" : 31,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 1,
+    "itensCorrigidos" : 36,
+    "registradoEm" : "2026-07-29T16:04:20.001983700Z",
+    "origemDoRegistro" : "EXECUCAO",
+    "medidas" : {
+      "alterados" : 1,
+      "falas" : 36
+    }
+  }, {
+    "tipo" : "Achatar Estilos Decorativos",
+    "contextoId" : null,
+    "tempoTotalMs" : 892,
+    "arquivosProcessados" : 22,
+    "itensDetectados" : 22,
+    "itensCorrigidos" : 6517,
+    "registradoEm" : "2026-08-06T18:13:01.143873400Z",
+    "origemDoRegistro" : "EXECUCAO",
+    "medidas" : {
+      "alterados" : 22,
+      "falas" : 6517
+    }
+  }, {
+    "tipo" : "Achatar Estilos Decorativos",
+    "contextoId" : null,
+    "tempoTotalMs" : 1408,
+    "arquivosProcessados" : 23,
+    "itensDetectados" : 23,
+    "itensCorrigidos" : 13232,
+    "registradoEm" : "2026-08-06T20:00:36.345979900Z",
+    "origemDoRegistro" : "EXECUCAO",
+    "medidas" : {
+      "alterados" : 23,
+      "falas" : 13232
+    }
+  }, {
+    "tipo" : "Achatar Estilos Decorativos",
+    "contextoId" : null,
+    "tempoTotalMs" : 29,
+    "arquivosProcessados" : 6,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-08-06T20:00:36.448763600Z",
+    "origemDoRegistro" : "EXECUCAO",
+    "medidas" : {
+      "alterados" : 0,
+      "falas" : 0
+    }
+  }, {
+    "tipo" : "Achatar Estilos Decorativos",
+    "contextoId" : null,
+    "tempoTotalMs" : 37,
+    "arquivosProcessados" : 3,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-08-06T20:00:36.822978400Z",
+    "origemDoRegistro" : "EXECUCAO",
+    "medidas" : {
+      "alterados" : 0,
+      "falas" : 0
+    }
+  }, {
+    "tipo" : "Achatar Estilos Decorativos",
+    "contextoId" : null,
+    "tempoTotalMs" : 147,
+    "arquivosProcessados" : 22,
+    "itensDetectados" : 22,
+    "itensCorrigidos" : 785,
+    "registradoEm" : "2026-08-06T20:00:37.852065500Z",
+    "origemDoRegistro" : "EXECUCAO",
+    "medidas" : {
+      "alterados" : 22,
+      "falas" : 785
+    }
+  }, {
+    "tipo" : "Achatar Estilos Decorativos",
+    "contextoId" : null,
+    "tempoTotalMs" : 16,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 1,
+    "itensCorrigidos" : 58,
+    "registradoEm" : "2026-08-06T20:00:38.652299900Z",
+    "origemDoRegistro" : "EXECUCAO",
+    "medidas" : {
+      "alterados" : 1,
+      "falas" : 58
+    }
+  }, {
+    "tipo" : "Achatar Estilos Decorativos",
+    "contextoId" : null,
+    "tempoTotalMs" : 372,
+    "arquivosProcessados" : 49,
+    "itensDetectados" : 49,
+    "itensCorrigidos" : 19495,
+    "registradoEm" : "2026-08-06T20:00:39.914490700Z",
+    "origemDoRegistro" : "EXECUCAO",
+    "medidas" : {
+      "alterados" : 49,
+      "falas" : 19495
+    }
+  }, {
+    "tipo" : "Achatar Estilos Decorativos",
+    "contextoId" : null,
+    "tempoTotalMs" : 576,
+    "arquivosProcessados" : 50,
+    "itensDetectados" : 50,
+    "itensCorrigidos" : 8760,
+    "registradoEm" : "2026-08-06T20:00:41.025250700Z",
+    "origemDoRegistro" : "EXECUCAO",
+    "medidas" : {
+      "alterados" : 50,
+      "falas" : 8760
+    }
+  }, {
+    "tipo" : "Achatar Estilos Decorativos",
+    "contextoId" : null,
+    "tempoTotalMs" : 24,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-08-06T20:00:41.387429900Z",
+    "origemDoRegistro" : "EXECUCAO",
+    "medidas" : {
+      "alterados" : 0,
+      "falas" : 0
+    }
+  }, {
+    "tipo" : "Achatar Estilos Decorativos",
+    "contextoId" : null,
+    "tempoTotalMs" : 235,
+    "arquivosProcessados" : 23,
+    "itensDetectados" : 22,
+    "itensCorrigidos" : 717,
+    "registradoEm" : "2026-08-06T20:00:42.513011600Z",
+    "origemDoRegistro" : "EXECUCAO",
+    "medidas" : {
+      "alterados" : 22,
+      "falas" : 717
+    }
+  }, {
+    "tipo" : "Achatar Estilos Decorativos",
+    "contextoId" : null,
+    "tempoTotalMs" : 85,
+    "arquivosProcessados" : 6,
+    "itensDetectados" : 6,
+    "itensCorrigidos" : 2054,
+    "registradoEm" : "2026-08-06T20:00:43.273507800Z",
+    "origemDoRegistro" : "EXECUCAO",
+    "medidas" : {
+      "alterados" : 6,
+      "falas" : 2054
+    }
+  }, {
+    "tipo" : "Achatar Estilos Decorativos",
+    "contextoId" : null,
+    "tempoTotalMs" : 126,
+    "arquivosProcessados" : 15,
+    "itensDetectados" : 15,
+    "itensCorrigidos" : 489,
+    "registradoEm" : "2026-08-06T20:00:44.230768200Z",
+    "origemDoRegistro" : "EXECUCAO",
+    "medidas" : {
+      "alterados" : 15,
+      "falas" : 489
+    }
+  }, {
+    "tipo" : "Achatar Estilos Decorativos",
+    "contextoId" : null,
+    "tempoTotalMs" : 961,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 1,
+    "itensCorrigidos" : 2589,
+    "registradoEm" : "2026-08-06T20:00:45.985714500Z",
+    "origemDoRegistro" : "EXECUCAO",
+    "medidas" : {
+      "alterados" : 1,
+      "falas" : 2589
+    }
+  }, {
+    "tipo" : "Achatar Estilos Decorativos",
+    "contextoId" : null,
+    "tempoTotalMs" : 25,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 1,
+    "itensCorrigidos" : 92,
+    "registradoEm" : "2026-08-06T20:00:46.075140200Z",
+    "origemDoRegistro" : "EXECUCAO",
+    "medidas" : {
+      "alterados" : 1,
+      "falas" : 92
+    }
+  }, {
+    "tipo" : "Achatar Estilos Decorativos",
+    "contextoId" : null,
+    "tempoTotalMs" : 124,
+    "arquivosProcessados" : 13,
+    "itensDetectados" : 13,
+    "itensCorrigidos" : 1164,
+    "registradoEm" : "2026-08-06T20:00:47.014545100Z",
+    "origemDoRegistro" : "EXECUCAO",
+    "medidas" : {
+      "alterados" : 13,
+      "falas" : 1164
+    }
+  }, {
+    "tipo" : "Achatar Estilos Decorativos",
+    "contextoId" : null,
+    "tempoTotalMs" : 483,
+    "arquivosProcessados" : 7,
+    "itensDetectados" : 7,
+    "itensCorrigidos" : 20636,
+    "registradoEm" : "2026-08-06T20:00:48.288143800Z",
+    "origemDoRegistro" : "EXECUCAO",
+    "medidas" : {
+      "alterados" : 7,
+      "falas" : 20636
+    }
+  }, {
+    "tipo" : "Achatar Estilos Decorativos",
+    "contextoId" : null,
+    "tempoTotalMs" : 1453,
+    "arquivosProcessados" : 15,
+    "itensDetectados" : 15,
+    "itensCorrigidos" : 2634,
+    "registradoEm" : "2026-08-06T20:00:50.179320700Z",
+    "origemDoRegistro" : "EXECUCAO",
+    "medidas" : {
+      "alterados" : 15,
+      "falas" : 2634
+    }
+  }, {
+    "tipo" : "Troca de Fontes ASS",
+    "contextoId" : null,
+    "tempoTotalMs" : 424,
+    "arquivosProcessados" : 23,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-08-06T21:35:03.652188400Z",
+    "origemDoRegistro" : "EXECUCAO",
+    "medidas" : { }
+  }, {
+    "tipo" : "Troca de Fontes ASS",
+    "contextoId" : null,
+    "tempoTotalMs" : 320,
+    "arquivosProcessados" : 26,
+    "itensDetectados" : 24,
+    "itensCorrigidos" : 24,
+    "registradoEm" : "2026-08-08T13:27:12.756665200Z",
+    "origemDoRegistro" : "EXECUCAO",
+    "medidas" : { }
+  }, {
+    "tipo" : "Troca de Fontes ASS",
+    "contextoId" : null,
+    "tempoTotalMs" : 128,
+    "arquivosProcessados" : 13,
+    "itensDetectados" : 12,
+    "itensCorrigidos" : 12,
+    "registradoEm" : "2026-08-09T23:46:53.521195100Z",
+    "origemDoRegistro" : "EXECUCAO",
+    "medidas" : { }
+  }, {
+    "tipo" : "Troca de Fontes ASS",
+    "contextoId" : null,
+    "tempoTotalMs" : 513,
+    "arquivosProcessados" : 50,
+    "itensDetectados" : 50,
+    "itensCorrigidos" : 50,
+    "registradoEm" : "2026-08-10T01:41:47.145516100Z",
+    "origemDoRegistro" : "EXECUCAO",
+    "medidas" : { }
+  }, {
+    "tipo" : "Troca de Fontes ASS",
+    "contextoId" : null,
+    "tempoTotalMs" : 374,
+    "arquivosProcessados" : 22,
+    "itensDetectados" : 22,
+    "itensCorrigidos" : 120,
+    "registradoEm" : "2026-08-12T14:33:44.598609Z",
+    "origemDoRegistro" : "EXECUCAO",
+    "medidas" : { }
+  }, {
+    "tipo" : "Achatar Estilos Decorativos",
+    "contextoId" : null,
+    "tempoTotalMs" : 1024,
+    "arquivosProcessados" : 22,
+    "itensDetectados" : 21,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-08-12T14:33:54.065293400Z",
+    "origemDoRegistro" : "EXECUCAO",
+    "medidas" : {
+      "alterados" : 21,
+      "falas" : 0
+    }
+  }, {
+    "tipo" : "Troca de Fontes ASS",
+    "contextoId" : null,
+    "tempoTotalMs" : 346,
+    "arquivosProcessados" : 22,
+    "itensDetectados" : 22,
+    "itensCorrigidos" : 120,
+    "registradoEm" : "2026-08-13T19:14:30.868833600Z",
+    "origemDoRegistro" : "EXECUCAO",
+    "medidas" : { }
+  }, {
+    "tipo" : "Troca de Fontes ASS",
+    "contextoId" : null,
+    "tempoTotalMs" : 520,
+    "arquivosProcessados" : 50,
+    "itensDetectados" : 50,
+    "itensCorrigidos" : 50,
+    "registradoEm" : "2026-08-16T00:59:30.276781900Z",
+    "origemDoRegistro" : "EXECUCAO",
+    "medidas" : { }
+  }, {
+    "tipo" : "Troca de Fontes ASS",
+    "contextoId" : null,
+    "tempoTotalMs" : 147,
+    "arquivosProcessados" : 13,
+    "itensDetectados" : 12,
+    "itensCorrigidos" : 12,
+    "registradoEm" : "2026-08-16T10:01:08.905831600Z",
+    "origemDoRegistro" : "EXECUCAO",
+    "medidas" : { }
+  }, {
+    "tipo" : "Achatar Estilos Decorativos",
+    "contextoId" : null,
+    "tempoTotalMs" : 28,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 1,
+    "itensCorrigidos" : 1278,
+    "registradoEm" : "2026-10-08T15:50:02.760163100Z",
+    "origemDoRegistro" : "FOTO_ANTIGA",
+    "medidas" : {
+      "alterados" : 1,
+      "falas" : 1278
+    }
+  }, {
+    "tipo" : "Achatar Estilos Decorativos",
+    "contextoId" : null,
+    "tempoTotalMs" : 375,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 1,
+    "itensCorrigidos" : 461,
+    "registradoEm" : "2026-10-08T15:50:06.507341300Z",
+    "origemDoRegistro" : "FOTO_ANTIGA",
+    "medidas" : {
+      "alterados" : 1,
+      "falas" : 461
+    }
+  }, {
+    "tipo" : "Correcao de Legendas (.ass original->traduzida)",
+    "contextoId" : null,
+    "tempoTotalMs" : 4,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 1,
+    "itensCorrigidos" : 1,
+    "registradoEm" : "2026-10-08T15:50:53.536425500Z",
+    "origemDoRegistro" : "FOTO_ANTIGA",
+    "medidas" : { }
+  }, {
+    "tipo" : "Achatar Estilos Decorativos",
+    "contextoId" : null,
+    "tempoTotalMs" : 13,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-10-08T17:55:04.981633400Z",
+    "origemDoRegistro" : "FOTO_ANTIGA",
+    "medidas" : {
+      "alterados" : 0,
+      "falas" : 0
+    }
+  }, {
+    "tipo" : "Achatar Estilos Decorativos",
+    "contextoId" : null,
+    "tempoTotalMs" : 365,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-10-08T17:55:06.900303100Z",
+    "origemDoRegistro" : "FOTO_ANTIGA",
+    "medidas" : {
+      "alterados" : 0,
+      "falas" : 0
+    }
+  }, {
+    "tipo" : "Correcao de Legendas (.ass original->traduzida)",
+    "contextoId" : null,
+    "tempoTotalMs" : 4,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-10-08T17:55:08.137705600Z",
+    "origemDoRegistro" : "FOTO_ANTIGA",
+    "medidas" : { }
+  }, {
+    "tipo" : "Achatar Estilos Decorativos",
+    "contextoId" : null,
+    "tempoTotalMs" : 22,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 1,
+    "itensCorrigidos" : 699,
+    "registradoEm" : "2026-10-08T17:55:41.862271500Z",
+    "origemDoRegistro" : "FOTO_ANTIGA",
+    "medidas" : {
+      "alterados" : 1,
+      "falas" : 699
+    }
+  }, {
+    "tipo" : "Achatar Estilos Decorativos",
+    "contextoId" : null,
+    "tempoTotalMs" : 352,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 1,
+    "itensCorrigidos" : 396,
+    "registradoEm" : "2026-10-08T17:55:45.409386100Z",
+    "origemDoRegistro" : "FOTO_ANTIGA",
+    "medidas" : {
+      "alterados" : 1,
+      "falas" : 396
+    }
+  }, {
+    "tipo" : "Achatar Estilos Decorativos",
+    "contextoId" : null,
+    "tempoTotalMs" : 34,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 1,
+    "itensCorrigidos" : 699,
+    "registradoEm" : "2026-10-08T18:07:50.853428300Z",
+    "origemDoRegistro" : "FOTO_ANTIGA",
+    "medidas" : {
+      "alterados" : 1,
+      "falas" : 699
+    }
+  }, {
+    "tipo" : "Achatar Estilos Decorativos",
+    "contextoId" : null,
+    "tempoTotalMs" : 421,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 1,
+    "itensCorrigidos" : 143,
+    "registradoEm" : "2026-10-08T18:07:53.875171900Z",
+    "origemDoRegistro" : "FOTO_ANTIGA",
+    "medidas" : {
+      "alterados" : 1,
+      "falas" : 143
+    }
+  }, {
+    "tipo" : "Correcao de Legendas (.ass original->traduzida)",
+    "contextoId" : null,
+    "tempoTotalMs" : 4,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-10-08T18:07:56.076859500Z",
+    "origemDoRegistro" : "FOTO_ANTIGA",
+    "medidas" : { }
+  }, {
+    "tipo" : "Troca de Fontes ASS",
+    "contextoId" : null,
+    "tempoTotalMs" : 50,
+    "arquivosProcessados" : 2,
+    "itensDetectados" : 1,
+    "itensCorrigidos" : 1,
+    "registradoEm" : "2026-10-14T12:14:54.786903800Z",
+    "origemDoRegistro" : "EXECUCAO",
+    "medidas" : { }
+  }, {
+    "tipo" : "Troca de Fontes ASS",
+    "contextoId" : null,
+    "tempoTotalMs" : 75,
+    "arquivosProcessados" : 15,
+    "itensDetectados" : 15,
+    "itensCorrigidos" : 15,
+    "registradoEm" : "2026-12-10T19:40:05.989789200Z",
+    "origemDoRegistro" : "EXECUCAO",
+    "medidas" : { }
+  }, {
+    "tipo" : "Troca de Fontes ASS",
+    "contextoId" : null,
+    "tempoTotalMs" : 9,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 1,
+    "itensCorrigidos" : 1,
+    "registradoEm" : "2026-12-10T19:40:18.056226600Z",
+    "origemDoRegistro" : "EXECUCAO",
+    "medidas" : { }
+  }, {
+    "tipo" : "Troca de Fontes ASS",
+    "contextoId" : null,
+    "tempoTotalMs" : 10,
+    "arquivosProcessados" : 15,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-12-10T19:42:20.053670300Z",
+    "origemDoRegistro" : "EXECUCAO",
+    "medidas" : { }
+  }, {
+    "tipo" : "Troca de Fontes ASS",
+    "contextoId" : null,
+    "tempoTotalMs" : 4,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 0,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-12-10T19:42:42.859580300Z",
+    "origemDoRegistro" : "EXECUCAO",
     "medidas" : { }
   } ]
 }

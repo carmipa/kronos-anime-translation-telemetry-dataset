@@ -2,6 +2,20 @@
   "fatia" : "outros",
   "schemaVersion" : "2.0",
   "operacoes" : [ {
+    "tipo" : "Karaokê Simples (simulação)",
+    "contextoId" : null,
+    "tempoTotalMs" : 1804,
+    "arquivosProcessados" : 26,
+    "itensDetectados" : 50,
+    "itensCorrigidos" : 0,
+    "registradoEm" : "2026-08-08T20:30:32.208283100Z",
+    "origemDoRegistro" : "EXECUCAO",
+    "medidas" : {
+      "arquivosSemMudanca" : 0,
+      "camadasInvertidas" : 0,
+      "estilosNaoReconhecidos" : 50
+    }
+  }, {
     "tipo" : "Falas sem tradução",
     "contextoId" : null,
     "tempoTotalMs" : 43,
@@ -9,6 +23,7 @@
     "itensDetectados" : 1,
     "itensCorrigidos" : 1,
     "registradoEm" : "2026-12-25T18:26:24.302788100Z",
+    "origemDoRegistro" : "EXECUCAO",
     "medidas" : { }
   }, {
     "tipo" : "Falas sem tradução",
@@ -18,6 +33,7 @@
     "itensDetectados" : 1,
     "itensCorrigidos" : 1,
     "registradoEm" : "2026-12-25T18:26:30.021949800Z",
+    "origemDoRegistro" : "EXECUCAO",
     "medidas" : { }
   }, {
     "tipo" : "Falas sem tradução",
@@ -27,6 +43,7 @@
     "itensDetectados" : 1,
     "itensCorrigidos" : 1,
     "registradoEm" : "2026-12-25T18:26:34.221518600Z",
+    "origemDoRegistro" : "EXECUCAO",
     "medidas" : { }
   }, {
     "tipo" : "Falas sem tradução",
@@ -36,6 +53,7 @@
     "itensDetectados" : 1,
     "itensCorrigidos" : 1,
     "registradoEm" : "2026-12-25T18:26:38.430637600Z",
+    "origemDoRegistro" : "EXECUCAO",
     "medidas" : { }
   }, {
     "tipo" : "Falas sem tradução",
@@ -45,6 +63,7 @@
     "itensDetectados" : 2,
     "itensCorrigidos" : 2,
     "registradoEm" : "2026-12-25T18:26:43.638790Z",
+    "origemDoRegistro" : "EXECUCAO",
     "medidas" : { }
   }, {
     "tipo" : "Falas sem tradução",
@@ -54,6 +73,7 @@
     "itensDetectados" : 1,
     "itensCorrigidos" : 1,
     "registradoEm" : "2026-12-25T18:26:47.808595600Z",
+    "origemDoRegistro" : "EXECUCAO",
     "medidas" : { }
   }, {
     "tipo" : "Falas sem tradução",
@@ -63,6 +83,7 @@
     "itensDetectados" : 2,
     "itensCorrigidos" : 2,
     "registradoEm" : "2026-12-25T18:26:52.010847500Z",
+    "origemDoRegistro" : "EXECUCAO",
     "medidas" : { }
   }, {
     "tipo" : "Falas sem tradução",
@@ -72,6 +93,7 @@
     "itensDetectados" : 1,
     "itensCorrigidos" : 1,
     "registradoEm" : "2026-12-25T18:26:58.895269300Z",
+    "origemDoRegistro" : "EXECUCAO",
     "medidas" : { }
   }, {
     "tipo" : "Falas sem tradução",
@@ -81,6 +103,7 @@
     "itensDetectados" : 2,
     "itensCorrigidos" : 2,
     "registradoEm" : "2026-12-25T18:27:03.076393500Z",
+    "origemDoRegistro" : "EXECUCAO",
     "medidas" : { }
   }, {
     "tipo" : "Falas sem tradução",
@@ -90,6 +113,7 @@
     "itensDetectados" : 1,
     "itensCorrigidos" : 1,
     "registradoEm" : "2026-12-25T18:27:07.273854200Z",
+    "origemDoRegistro" : "EXECUCAO",
     "medidas" : { }
   }, {
     "tipo" : "Falas sem tradução",
@@ -99,6 +123,7 @@
     "itensDetectados" : 1,
     "itensCorrigidos" : 1,
     "registradoEm" : "2026-12-25T18:27:12.448459800Z",
+    "origemDoRegistro" : "EXECUCAO",
     "medidas" : { }
   }, {
     "tipo" : "Falas sem tradução",
@@ -108,6 +133,7 @@
     "itensDetectados" : 1,
     "itensCorrigidos" : 1,
     "registradoEm" : "2026-12-25T18:27:16.615636200Z",
+    "origemDoRegistro" : "EXECUCAO",
     "medidas" : { }
   }, {
     "tipo" : "Falas sem tradução",
@@ -117,6 +143,7 @@
     "itensDetectados" : 1,
     "itensCorrigidos" : 1,
     "registradoEm" : "2026-12-25T18:27:20.807214500Z",
+    "origemDoRegistro" : "EXECUCAO",
     "medidas" : { }
   }, {
     "tipo" : "Falas sem tradução",
@@ -126,6 +153,7 @@
     "itensDetectados" : 1,
     "itensCorrigidos" : 1,
     "registradoEm" : "2026-12-25T18:27:26.000332800Z",
+    "origemDoRegistro" : "EXECUCAO",
     "medidas" : { }
   }, {
     "tipo" : "Falas sem tradução",
@@ -135,6 +163,7 @@
     "itensDetectados" : 1,
     "itensCorrigidos" : 1,
     "registradoEm" : "2026-12-25T18:27:30.161943800Z",
+    "origemDoRegistro" : "EXECUCAO",
     "medidas" : { }
   }, {
     "tipo" : "Falas sem tradução",
@@ -144,6 +173,7 @@
     "itensDetectados" : 1,
     "itensCorrigidos" : 1,
     "registradoEm" : "2026-12-25T18:27:36.738354700Z",
+    "origemDoRegistro" : "EXECUCAO",
     "medidas" : { }
   }, {
     "tipo" : "Falas sem tradução",
@@ -153,6 +183,7 @@
     "itensDetectados" : 2,
     "itensCorrigidos" : 2,
     "registradoEm" : "2026-12-25T18:27:41.893392400Z",
+    "origemDoRegistro" : "EXECUCAO",
     "medidas" : { }
   }, {
     "tipo" : "Falas sem tradução",
@@ -162,6 +193,7 @@
     "itensDetectados" : 3,
     "itensCorrigidos" : 3,
     "registradoEm" : "2026-12-25T18:27:46.084507500Z",
+    "origemDoRegistro" : "EXECUCAO",
     "medidas" : { }
   }, {
     "tipo" : "Falas sem tradução",
@@ -171,6 +203,7 @@
     "itensDetectados" : 1,
     "itensCorrigidos" : 1,
     "registradoEm" : "2026-12-25T18:27:50.255047100Z",
+    "origemDoRegistro" : "EXECUCAO",
     "medidas" : { }
   }, {
     "tipo" : "Falas sem tradução",
@@ -180,6 +213,7 @@
     "itensDetectados" : 1,
     "itensCorrigidos" : 1,
     "registradoEm" : "2026-12-25T18:27:55.411468500Z",
+    "origemDoRegistro" : "EXECUCAO",
     "medidas" : { }
   }, {
     "tipo" : "Falas sem tradução",
@@ -189,6 +223,7 @@
     "itensDetectados" : 2,
     "itensCorrigidos" : 2,
     "registradoEm" : "2026-12-25T18:27:59.611138900Z",
+    "origemDoRegistro" : "EXECUCAO",
     "medidas" : { }
   }, {
     "tipo" : "Falas sem tradução",
@@ -198,6 +233,7 @@
     "itensDetectados" : 1,
     "itensCorrigidos" : 1,
     "registradoEm" : "2026-12-25T18:28:03.774716800Z",
+    "origemDoRegistro" : "EXECUCAO",
     "medidas" : { }
   }, {
     "tipo" : "Falas sem tradução",
@@ -207,6 +243,7 @@
     "itensDetectados" : 3,
     "itensCorrigidos" : 3,
     "registradoEm" : "2026-12-25T18:28:08.988138800Z",
+    "origemDoRegistro" : "EXECUCAO",
     "medidas" : { }
   }, {
     "tipo" : "Falas sem tradução",
@@ -216,6 +253,7 @@
     "itensDetectados" : 1,
     "itensCorrigidos" : 1,
     "registradoEm" : "2026-12-25T18:28:13.169338400Z",
+    "origemDoRegistro" : "EXECUCAO",
     "medidas" : { }
   }, {
     "tipo" : "Falas sem tradução",
@@ -225,6 +263,7 @@
     "itensDetectados" : 2,
     "itensCorrigidos" : 2,
     "registradoEm" : "2026-12-25T18:28:19.790312800Z",
+    "origemDoRegistro" : "EXECUCAO",
     "medidas" : { }
   }, {
     "tipo" : "Falas sem tradução",
@@ -234,6 +273,7 @@
     "itensDetectados" : 4,
     "itensCorrigidos" : 4,
     "registradoEm" : "2026-12-25T18:28:24.995439600Z",
+    "origemDoRegistro" : "EXECUCAO",
     "medidas" : { }
   }, {
     "tipo" : "Falas sem tradução",
@@ -243,6 +283,7 @@
     "itensDetectados" : 1,
     "itensCorrigidos" : 1,
     "registradoEm" : "2026-12-25T18:28:29.197720100Z",
+    "origemDoRegistro" : "EXECUCAO",
     "medidas" : { }
   }, {
     "tipo" : "Falas sem tradução",
@@ -252,6 +293,7 @@
     "itensDetectados" : 4,
     "itensCorrigidos" : 4,
     "registradoEm" : "2026-12-25T18:28:33.384468500Z",
+    "origemDoRegistro" : "EXECUCAO",
     "medidas" : { }
   }, {
     "tipo" : "Falas sem tradução",
@@ -261,6 +303,7 @@
     "itensDetectados" : 2,
     "itensCorrigidos" : 2,
     "registradoEm" : "2026-12-25T18:28:38.567969400Z",
+    "origemDoRegistro" : "EXECUCAO",
     "medidas" : { }
   }, {
     "tipo" : "Falas sem tradução",
@@ -270,6 +313,7 @@
     "itensDetectados" : 11,
     "itensCorrigidos" : 11,
     "registradoEm" : "2026-12-25T18:28:42.741382100Z",
+    "origemDoRegistro" : "EXECUCAO",
     "medidas" : { }
   }, {
     "tipo" : "Falas sem tradução",
@@ -279,6 +323,7 @@
     "itensDetectados" : 3,
     "itensCorrigidos" : 3,
     "registradoEm" : "2026-12-25T18:28:49.294393100Z",
+    "origemDoRegistro" : "EXECUCAO",
     "medidas" : { }
   }, {
     "tipo" : "Falas sem tradução",
@@ -288,19 +333,7 @@
     "itensDetectados" : 6,
     "itensCorrigidos" : 6,
     "registradoEm" : "2026-12-25T18:28:56.855578300Z",
+    "origemDoRegistro" : "EXECUCAO",
     "medidas" : { }
-  }, {
-    "tipo" : "Karaokê Simples (simulação)",
-    "contextoId" : null,
-    "tempoTotalMs" : 1804,
-    "arquivosProcessados" : 26,
-    "itensDetectados" : 50,
-    "itensCorrigidos" : 0,
-    "registradoEm" : "2026-08-08T20:30:32.208283100Z",
-    "medidas" : {
-      "arquivosSemMudanca" : 0,
-      "estilosNaoReconhecidos" : 50,
-      "camadasInvertidas" : 0
-    }
   } ]
 }
