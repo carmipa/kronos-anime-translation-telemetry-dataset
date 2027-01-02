@@ -1,7 +1,7 @@
 {
   "dataset" : "kronos-anime-translation-telemetry-dataset",
   "versaoFormato" : 3,
-  "geradoEm" : "2027-01-02T02:04:59.358327600Z",
+  "geradoEm" : "2027-01-02T02:06:30.270053Z",
   "descricao" : "Métricas operacionais de tradução de legendas de anime com LLM 100% local (LM Studio). Sem texto de legenda, nome de arquivo ou caminho — apenas métricas.",
   "ambienteExecucao" : {
     "cpu" : "Intel(R) Core(TM) i9-14900HX",
