@@ -4798,5 +4798,137 @@
       "status" : "CONCLUIDO",
       "syncMs" : 0
     }
+  }, {
+    "tipo" : "Extracao de Legendas (PGS)",
+    "contextoId" : null,
+    "tempoTotalMs" : 10435,
+    "arquivosProcessados" : 12,
+    "itensDetectados" : 24,
+    "itensCorrigidos" : 12,
+    "registradoEm" : "2026-12-29T13:28:57.869653700Z",
+    "versao" : "5c772d22c7-alterado",
+    "rodada" : "r20261229T132847-54df47",
+    "origemDoRegistro" : "EXECUCAO",
+    "medidas" : {
+      "extraidas" : 12,
+      "faixas" : 24,
+      "falhas" : 0,
+      "jaExistiam" : 0,
+      "semFaixa" : 0,
+      "timeouts" : 0
+    }
+  }, {
+    "tipo" : "Extracao de Legendas (PGS)",
+    "contextoId" : null,
+    "tempoTotalMs" : 9335,
+    "arquivosProcessados" : 12,
+    "itensDetectados" : 24,
+    "itensCorrigidos" : 12,
+    "registradoEm" : "2026-12-29T13:29:25.387152400Z",
+    "versao" : "5c772d22c7-alterado",
+    "rodada" : "r20261229T132916-8164a0",
+    "origemDoRegistro" : "EXECUCAO",
+    "medidas" : {
+      "extraidas" : 12,
+      "faixas" : 24,
+      "falhas" : 0,
+      "jaExistiam" : 0,
+      "semFaixa" : 0,
+      "timeouts" : 0
+    }
+  }, {
+    "tipo" : "Extracao de Legendas (PGS)",
+    "contextoId" : null,
+    "tempoTotalMs" : 10062,
+    "arquivosProcessados" : 12,
+    "itensDetectados" : 24,
+    "itensCorrigidos" : 12,
+    "registradoEm" : "2026-12-29T13:29:36.257929100Z",
+    "versao" : "5c772d22c7-alterado",
+    "rodada" : "r20261229T132926-0c30a2",
+    "origemDoRegistro" : "EXECUCAO",
+    "medidas" : {
+      "extraidas" : 12,
+      "faixas" : 24,
+      "falhas" : 0,
+      "jaExistiam" : 0,
+      "semFaixa" : 0,
+      "timeouts" : 0
+    }
+  }, {
+    "tipo" : "Leitura de legendas em imagem (OCR)",
+    "contextoId" : "logh_die_neue_these",
+    "tempoTotalMs" : 606819,
+    "arquivosProcessados" : 36,
+    "itensDetectados" : 628,
+    "itensCorrigidos" : 246,
+    "registradoEm" : "2026-12-29T13:39:44.373422400Z",
+    "versao" : "5c772d22c7-alterado",
+    "rodada" : "r20261229T132937-d9c873",
+    "origemDoRegistro" : "EXECUCAO",
+    "medidas" : { }
+  }, {
+    "tipo" : "Remux (mkvmerge)",
+    "contextoId" : null,
+    "tempoTotalMs" : 174214,
+    "arquivosProcessados" : 110,
+    "itensDetectados" : 110,
+    "itensCorrigidos" : 110,
+    "registradoEm" : "2026-12-29T22:25:46.234409Z",
+    "versao" : "831942f9b2",
+    "rodada" : "r20261229T222252-ce5bd1",
+    "origemDoRegistro" : "EXECUCAO",
+    "medidas" : {
+      "ambiguos" : 0,
+      "existentes" : 0,
+      "falhas" : 0,
+      "fonteVietnamita" : 0,
+      "legendaParcial" : 0,
+      "semLegenda" : 0,
+      "status" : "CONCLUIDO",
+      "syncMs" : 0
+    }
+  }, {
+    "tipo" : "Remux (mkvmerge)",
+    "contextoId" : null,
+    "tempoTotalMs" : 94493,
+    "arquivosProcessados" : 48,
+    "itensDetectados" : 48,
+    "itensCorrigidos" : 48,
+    "registradoEm" : "2026-12-29T23:00:48.142638500Z",
+    "versao" : "831942f9b2",
+    "rodada" : "r20261229T225913-2210b7",
+    "origemDoRegistro" : "EXECUCAO",
+    "medidas" : {
+      "ambiguos" : 0,
+      "existentes" : 0,
+      "falhas" : 0,
+      "fonteVietnamita" : 0,
+      "legendaParcial" : 0,
+      "semLegenda" : 0,
+      "status" : "CONCLUIDO",
+      "syncMs" : 0
+    }
+  }, {
+    "tipo" : "Remux (mkvmerge)",
+    "contextoId" : null,
+    "tempoTotalMs" : 45937,
+    "arquivosProcessados" : 1,
+    "itensDetectados" : 1,
+    "itensCorrigidos" : 1,
+    "registradoEm" : "2026-12-30T13:09:29.362818500Z",
+    "versao" : "831942f9b2",
+    "rodada" : "r20261230T130843-c1776a",
+    "origemDoRegistro" : "EXECUCAO",
+    "medidas" : {
+      "ambiguos" : 0,
+      "existentes" : 0,
+      "falhas" : 0,
+      "fonteVietnamita" : 0,
+      "legendaParcial" : 0,
+      "semLegenda" : 0,
+      "status" : "CONCLUIDO",
+      "syncMs" : 0
+    }
   } ]
 }
